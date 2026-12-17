@@ -32,19 +32,19 @@ Every category can be switched off, and any site can be allowed, from the extens
 
 ## Support the project
 
-AI Blocker will stay free. The work that never ends is keeping the rules current: every time a site redesigns its AI feature, a rule has to be found, tested and shipped again. Donations pay for that time.
+Web for Humans will stay free. The work that never ends is keeping the rules current: every time a site redesigns its AI feature, a rule has to be found, tested and shipped again. Donations pay for that time.
 
-**[Support AI Blocker on Ko-fi](https://ko-fi.com/aurelienmontigny)**
+**[Support Web for Humans on Ko-fi](https://ko-fi.com/aurelienmontigny)**
 
 You can also help without spending anything:
 
 - starring the repository, which helps other people find it;
-- [reporting](https://github.com/aurelienmontigny/AI-blocker/issues) an AI feature that is not blocked, or a rule that broke;
+- [reporting](https://github.com/aurelienmontigny/web-for-humans/issues) an AI feature that is not blocked, or a rule that broke;
 - telling people who would want this.
 
 ## Privacy
 
-AI Blocker collects nothing and makes no network requests of its own. Details in [PRIVACY.md](PRIVACY.md).
+Web for Humans collects nothing and makes no network requests of its own. Details in [PRIVACY.md](PRIVACY.md).
 
 ## Install from source
 
@@ -87,4 +87,4 @@ scripts/build.mjs          builds both targets, generates the network rulesets
 
 Copyright (C) 2026 Aurélien Montigny <aurelien@lcars.fr>
 
-AI Blocker is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It is distributed without any warranty. See [LICENSE](LICENSE) for the full text.
+Web for Humans is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It is distributed without any warranty. See [LICENSE](LICENSE) for the full text.

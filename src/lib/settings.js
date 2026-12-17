@@ -10,7 +10,7 @@
     ads: 'Ads for AI products (experimental)',
   };
 
-  const HOME_URL = 'https://github.com/aurelienmontigny/AI-blocker';
+  const HOME_URL = 'https://github.com/aurelienmontigny/web-for-humans';
   const SUPPORT_URL = 'https://ko-fi.com/aurelienmontigny';
 
   const DEFAULTS = {

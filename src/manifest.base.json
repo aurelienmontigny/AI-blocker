@@ -1,9 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "AI Blocker",
+  "name": "Web for Humans: AI Blocker",
+  "short_name": "Web for Humans",
   "version": "0.1.0",
   "description": "Blocks AI features in sites, AI tool websites, calls to AI APIs and content labelled as made with AI.",
-  "homepage_url": "https://github.com/aurelienmontigny/AI-blocker",
+  "homepage_url": "https://github.com/aurelienmontigny/web-for-humans",
   "icons": {
     "16": "icons/16.png",
     "32": "icons/32.png",
@@ -12,14 +13,13 @@
   },
   "permissions": [
     "declarativeNetRequest",
-    "storage",
-    "activeTab"
+    "storage"
   ],
   "host_permissions": [
     "<all_urls>"
   ],
   "action": {
-    "default_title": "AI Blocker",
+    "default_title": "Web for Humans",
     "default_popup": "popup/popup.html",
     "default_icon": {
       "16": "icons/16.png",
