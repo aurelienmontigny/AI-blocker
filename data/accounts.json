@@ -103,20 +103,20 @@
     },
     {
       "platform": "x",
-      "name": "xAI",
-      "handle": "xai",
+      "name": "SpaceX Super Intelligence",
+      "handle": "SpaceXSI",
       "kind": "company",
       "added": "2026-12-17",
-      "checked": null
+      "checked": "2026-12-17"
     },
     {
       "platform": "x",
       "name": "Grok",
       "handle": "grok",
       "kind": "product",
-      "owner": "xAI",
+      "owner": "SpaceX",
       "added": "2026-12-17",
-      "checked": null
+      "checked": "2026-12-17"
     },
     {
       "platform": "x",
@@ -196,7 +196,7 @@
       "handle": "udiomusic",
       "kind": "company",
       "added": "2026-12-17",
-      "checked": null
+      "checked": "2026-12-17"
     },
     {
       "platform": "x",
