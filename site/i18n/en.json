@@ -146,6 +146,7 @@
   "m.out_p2": "Private individuals are not listed at all. Using an AI tool does not put anyone on a list.",
   "m.why_h": "Every entry carries its reason",
   "m.why_p": "Each entry records what it is, why it is there and when it was added. The data files are public in the <a href='{repo}'>project repository</a>, with their full history, so anyone can check a change.",
+  "m.why_p2": "An account is published only once it has been matched to the company: either the company's own website links to it, or the profile is verified by the platform and links back to that website. The page that served as proof is recorded with the entry.",
   "m.cor_h": "Corrections, removal and right of reply",
   "m.cor_p1": "If you run an account or site that is listed and you think the entry is wrong, write to <a href='mailto:aurelien@lcars.fr'>aurelien@lcars.fr</a> or open an <a href='{issues}'>issue on GitHub</a>. Say which entry and what is inaccurate.",
   "m.cor_p2": "A mistaken entry is removed. An entry that is accurate but that you want to answer can carry your reply next to it. Requests are answered by a person.",

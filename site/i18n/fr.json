@@ -142,6 +142,7 @@
   "m.out_p2": "Les particuliers ne sont pas listés du tout. Utiliser un outil d'IA ne met personne sur une liste.",
   "m.why_h": "Chaque entrée porte sa raison",
   "m.why_p": "Chaque entrée indique ce qu'elle est, pourquoi elle est là et quand elle a été ajoutée. Les fichiers de données sont publics dans le <a href='{repo}'>dépôt du projet</a>, avec tout leur historique : chacun peut vérifier un changement.",
+  "m.why_p2": "Un compte n'est publié qu'une fois rattaché à l'entreprise : soit le site de l'entreprise renvoie vers lui, soit le profil est certifié par la plateforme et renvoie vers ce site. La page qui a servi de preuve est enregistrée avec l'entrée.",
   "m.cor_h": "Corrections, retrait et droit de réponse",
   "m.cor_p1": "Si vous gérez un compte ou un site listé et que vous pensez que l'entrée est fausse, écrivez à <a href='mailto:aurelien@lcars.fr'>aurelien@lcars.fr</a> ou ouvrez un <a href='{issues}'>ticket sur GitHub</a>. Indiquez l'entrée concernée et ce qui est inexact.",
   "m.cor_p2": "Une entrée erronée est retirée. Une entrée exacte à laquelle vous souhaitez répondre peut afficher votre réponse à côté d'elle. Une personne répond aux demandes.",

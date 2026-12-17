@@ -1,5 +1,5 @@
 {
-  "_comment": "Accounts listed on the Block page. Rules for inclusion: the Method page. kind is 'company', 'product' (with 'owner') or 'division' (the AI arm of 'owner'); the displayed reason is built from it in each language. 'checked' is the date the profile was opened and confirmed as the official account (verified badge and a link to the company's own site), or null if that is still pending. Unchecked entries are NOT published.",
+  "_comment": "Accounts listed on the Block page. Rules for inclusion: the Method page. kind is 'company', 'product' (with 'owner') or 'division' (the AI arm of 'owner'); the displayed reason is built from it in each language. 'url' is only set when the profile address is not the platform's usual /handle form. 'source' is the company's own page that links to the account. 'checked' is the date the account was confirmed as official (linked from the company's own site, or a verified profile linking back to that site), or null if that is still pending. Unchecked entries are NOT published.",
   "platforms": {
     "x": {
       "name": "X",
@@ -219,6 +219,307 @@
       "name": "Synthesia",
       "handle": "synthesiaIO",
       "kind": "company",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "OpenAI",
+      "handle": "openai",
+      "kind": "company",
+      "source": "https://openai.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "Google DeepMind",
+      "handle": "googledeepmind",
+      "kind": "company",
+      "source": "https://deepmind.google/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "Perplexity",
+      "handle": "perplexity",
+      "kind": "company",
+      "source": "https://www.perplexity.ai/hub",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "Runway",
+      "handle": "runwayapp",
+      "kind": "company",
+      "source": "https://runwayml.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "Pika",
+      "handle": "pika_labs",
+      "kind": "company",
+      "source": "https://pika.art/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "Luma AI",
+      "handle": "lumalabsai",
+      "kind": "company",
+      "source": "https://lumalabs.ai/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "ElevenLabs",
+      "handle": "elevenlabs",
+      "kind": "company",
+      "source": "https://elevenlabs.io/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "Character.AI",
+      "handle": "characterai",
+      "kind": "company",
+      "source": "https://linktr.ee/character_ai",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "HeyGen",
+      "handle": "heygen_official",
+      "kind": "company",
+      "source": "https://www.heygen.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "instagram",
+      "name": "Udio",
+      "handle": "udiomusic",
+      "kind": "company",
+      "source": "https://www.udio.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "tiktok",
+      "name": "OpenAI",
+      "handle": "openai",
+      "kind": "company",
+      "source": "https://openai.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "tiktok",
+      "name": "Luma AI",
+      "handle": "lumalabsai",
+      "kind": "company",
+      "source": "https://lumalabs.ai/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "tiktok",
+      "name": "ElevenLabs",
+      "handle": "elevenlabs",
+      "kind": "company",
+      "source": "https://elevenlabs.io/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "tiktok",
+      "name": "Character.AI",
+      "handle": "characterai",
+      "kind": "company",
+      "source": "https://linktr.ee/character_ai",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "tiktok",
+      "name": "HeyGen",
+      "handle": "heygen.com",
+      "kind": "company",
+      "source": "https://www.heygen.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "tiktok",
+      "name": "Udio",
+      "handle": "udiomusic",
+      "kind": "company",
+      "source": "https://www.udio.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "OpenAI",
+      "handle": "OpenAI",
+      "url": "https://www.youtube.com/OpenAI",
+      "kind": "company",
+      "source": "https://openai.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Anthropic",
+      "handle": "anthropic-ai",
+      "kind": "company",
+      "source": "https://www.anthropic.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Google DeepMind",
+      "handle": "googledeepmind",
+      "kind": "company",
+      "source": "https://deepmind.google/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "AI at Meta",
+      "handle": "aiatmeta",
+      "kind": "division",
+      "owner": "Meta",
+      "source": "https://ai.meta.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Mistral",
+      "handle": "MistralAIOfficial",
+      "kind": "company",
+      "source": "https://mistral.ai/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Perplexity",
+      "url": "https://www.youtube.com/channel/UCYqxnCFtaC4-iC_bwt2bRLg",
+      "kind": "company",
+      "source": "https://www.perplexity.ai/hub",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Stability AI",
+      "handle": "Stability_AI",
+      "kind": "company",
+      "source": "https://stability.ai/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Runway",
+      "handle": "runwayml",
+      "url": "https://www.youtube.com/runwayml",
+      "kind": "company",
+      "source": "https://runwayml.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Pika",
+      "handle": "pika_labs",
+      "kind": "company",
+      "source": "https://pika.art/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Luma AI",
+      "handle": "lumalabsai",
+      "kind": "company",
+      "source": "https://lumalabs.ai/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "ElevenLabs",
+      "handle": "elevenlabs",
+      "kind": "company",
+      "source": "https://elevenlabs.io/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Character.AI",
+      "url": "https://www.youtube.com/channel/UCGacRFAnHX9LJaDe56qVGnQ",
+      "kind": "company",
+      "source": "https://linktr.ee/character_ai",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "HeyGen",
+      "handle": "heygen_official",
+      "kind": "company",
+      "source": "https://www.heygen.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "youtube",
+      "name": "Synthesia",
+      "url": "https://www.youtube.com/channel/UC0Rqs6pyPoGaMT5HFMFdslg",
+      "kind": "company",
+      "source": "https://www.synthesia.io/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "facebook",
+      "name": "AI at Meta",
+      "handle": "AIatMeta",
+      "kind": "division",
+      "owner": "Meta",
+      "source": "https://ai.meta.com/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "facebook",
+      "name": "Pika",
+      "handle": "pikalabs",
+      "kind": "company",
+      "source": "https://pika.art/",
+      "added": "2026-12-17",
+      "checked": "2026-12-17"
+    },
+    {
+      "platform": "facebook",
+      "name": "ElevenLabs",
+      "handle": "elevenlabsio",
+      "kind": "company",
+      "source": "https://elevenlabs.io/",
       "added": "2026-12-17",
       "checked": "2026-12-17"
     }

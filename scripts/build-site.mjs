@@ -80,7 +80,7 @@ ${formats.map((f) => `        <li>${t(`b.fmt_${f.key}`)} <code>${SITE}/lists/${s
       <table>
         <thead><tr><th>${t('b.th_account')}</th><th>${t('b.th_handle')}</th><th>${t('b.th_why')}</th></tr></thead>
         <tbody>
-${p.rows.map((a) => `          <tr><td>${esc(a.name)}</td><td><a href="${esc(p.url.replace('{handle}', a.handle))}" rel="noopener nofollow">@${esc(a.handle)}</a></td><td>${reason(a)}${a.checked ? '' : ` <span class="note">${t('b.draft')}</span>`}</td></tr>`).join('\n')}
+${p.rows.map((a) => `          <tr><td>${esc(a.name)}</td><td><a href="${esc(a.url ?? p.url.replace('{handle}', a.handle))}" rel="noopener nofollow">${a.handle ? `@${esc(a.handle)}` : esc(p.name)}</a></td><td>${reason(a)}${a.checked ? '' : ` <span class="note">${t('b.draft')}</span>`}</td></tr>`).join('\n')}
         </tbody>
       </table>`).join('\n');
   const accountsHtml = shown.length ? `${platformNav}\n${tables}` : `${platformNav}\n      <p class="text">${t('b.acc_empty')}</p>`;

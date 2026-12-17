@@ -146,6 +146,7 @@
   "m.out_p2": "Los particulares no se incluyen en absoluto. Usar una herramienta de IA no pone a nadie en una lista.",
   "m.why_h": "Cada entrada lleva su motivo",
   "m.why_p": "Cada entrada indica qué es, por qué está ahí y cuándo se añadió. Los archivos de datos son públicos en el <a href='{repo}'>repositorio del proyecto</a>, con todo su historial, para que cualquiera pueda comprobar un cambio.",
+  "m.why_p2": "Una cuenta solo se publica cuando se ha vinculado con la empresa: o bien el sitio web de la empresa enlaza a ella, o bien el perfil está verificado por la plataforma y enlaza a ese sitio. La página que sirvió de prueba queda registrada con la entrada.",
   "m.cor_h": "Correcciones, retirada y derecho de réplica",
   "m.cor_p1": "Si gestionas una cuenta o un sitio que figura en una lista y crees que la entrada es errónea, escribe a <a href='mailto:aurelien@lcars.fr'>aurelien@lcars.fr</a> o abre una <a href='{issues}'>incidencia en GitHub</a>. Indica qué entrada y qué es inexacto.",
   "m.cor_p2": "Una entrada errónea se retira. Una entrada exacta a la que quieras responder puede mostrar tu réplica junto a ella. Las peticiones las responde una persona.",

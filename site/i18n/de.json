@@ -146,6 +146,7 @@
   "m.out_p2": "Privatpersonen werden gar nicht gelistet. Wer ein KI-Werkzeug benutzt, landet dadurch auf keiner Liste.",
   "m.why_h": "Jeder Eintrag trägt seinen Grund",
   "m.why_p": "Jeder Eintrag hält fest, was er ist, warum er dort steht und wann er hinzugefügt wurde. Die Datendateien sind im <a href='{repo}'>Repository des Projekts</a> öffentlich, mit ihrer gesamten Historie, sodass jeder eine Änderung nachprüfen kann.",
+  "m.why_p2": "Ein Konto wird erst veröffentlicht, wenn es dem Unternehmen zugeordnet ist: Entweder verlinkt die eigene Website des Unternehmens darauf, oder das Profil ist von der Plattform verifiziert und verlinkt zurück auf diese Website. Die Seite, die als Beleg diente, wird mit dem Eintrag gespeichert.",
   "m.cor_h": "Korrekturen, Entfernung und Recht auf Gegendarstellung",
   "m.cor_p1": "Wenn du ein gelistetes Konto oder eine gelistete Website betreibst und den Eintrag für falsch hältst, schreibe an <a href='mailto:aurelien@lcars.fr'>aurelien@lcars.fr</a> oder eröffne ein <a href='{issues}'>Issue auf GitHub</a>. Nenne den Eintrag und was daran nicht stimmt.",
   "m.cor_p2": "Ein fehlerhafter Eintrag wird entfernt. Ein zutreffender Eintrag, auf den du antworten möchtest, kann deine Erwiderung neben sich tragen. Anfragen beantwortet ein Mensch.",
