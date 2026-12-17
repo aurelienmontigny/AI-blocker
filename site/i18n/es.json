@@ -70,6 +70,7 @@
   "b.th_why": "Por qué está en la lista",
   "b.reason_company": "Cuenta oficial de la empresa de IA {name}",
   "b.reason_product": "Cuenta oficial de {name}, producto de IA de {owner}",
+  "b.reason_division": "Cuenta oficial de IA de {owner}",
   "b.draft": "Borrador: aún sin revisar.",
   "b.web_h": "Sitios web",
   "b.web_lede": "Las mismas listas que usa la extensión, en formatos que entienden otros bloqueadores. Suscríbete una vez y recibes las actualizaciones.",

@@ -70,6 +70,7 @@
   "b.th_why": "Why it is listed",
   "b.reason_company": "Official account of the AI company {name}",
   "b.reason_product": "Official account of {name}, an AI product of {owner}",
+  "b.reason_division": "Official AI account of {owner}",
   "b.draft": "Draft: not checked yet.",
   "b.web_h": "Websites",
   "b.web_lede": "The same lists the extension uses, in formats other blockers understand. Subscribe once and you get the updates.",

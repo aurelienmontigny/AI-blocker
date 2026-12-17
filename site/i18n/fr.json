@@ -67,6 +67,7 @@
   "b.th_why": "Pourquoi il est listé",
   "b.reason_company": "Compte officiel de l'entreprise d'IA {name}",
   "b.reason_product": "Compte officiel de {name}, produit d'IA de {owner}",
+  "b.reason_division": "Compte officiel de {owner} consacré à l'IA",
   "b.draft": "Brouillon : pas encore vérifié.",
   "b.web_h": "Sites web",
   "b.web_lede": "Les mêmes listes que l'extension, dans des formats que d'autres bloqueurs comprennent. Abonnez-vous une fois et vous recevez les mises à jour.",

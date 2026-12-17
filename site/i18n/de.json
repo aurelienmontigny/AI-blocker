@@ -70,6 +70,7 @@
   "b.th_why": "Warum es gelistet ist",
   "b.reason_company": "Offizielles Konto des KI-Unternehmens {name}",
   "b.reason_product": "Offizielles Konto von {name}, einem KI-Produkt von {owner}",
+  "b.reason_division": "Offizielles KI-Konto von {owner}",
   "b.draft": "Entwurf: noch nicht geprüft.",
   "b.web_h": "Websites",
   "b.web_lede": "Dieselben Listen, die die Erweiterung nutzt, in Formaten, die andere Blocker verstehen. Einmal abonnieren, und die Aktualisierungen kommen von selbst.",

@@ -72,7 +72,7 @@ ${formats.map((f) => `        <li>${t(`b.fmt_${f.key}`)} <code>${SITE}/lists/${s
       </ul>`).join('\n');
 
   const byPlatform = Object.entries(platforms).map(([id, p]) => ({ id, ...p, rows: shown.filter((a) => a.platform === id) }));
-  const reason = (a) => esc(fill(t(a.kind === 'product' ? 'b.reason_product' : 'b.reason_company'), { name: a.name, owner: a.owner }));
+  const reason = (a) => esc(fill(t({ product: 'b.reason_product', division: 'b.reason_division' }[a.kind] ?? 'b.reason_company'), { name: a.name, owner: a.owner }));
   const platformNav = `      <ul class="platforms">\n${byPlatform.map((p) => (p.rows.length
     ? `        <li><a href="#${p.id}">${esc(p.name)} ${p.rows.length}</a></li>`
     : `        <li><span>${esc(p.name)}, ${t('b.acc_checking')}</span></li>`)).join('\n')}\n      </ul>`;
