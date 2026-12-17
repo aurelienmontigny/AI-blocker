@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const draft = process.argv.includes('--draft');
-const SITE = 'https://webforhumans.org';
+const SITE = 'https://www.webforhumans.org';
 const REPO = 'https://github.com/aurelienmontigny/web-for-humans';
 const KOFI = 'https://ko-fi.com/aurelienmontigny';
 const LANGS = ['en', 'fr', 'es', 'de']; // the first one is served at the root

@@ -65,7 +65,7 @@ Licensed under GPL-3.0. Code, issues and roadmap: https://github.com/aurelienmon
 Web for Humans is funded by donations. If it is useful to you, there is a "Support development" link in the popup.
 ```
 
-**Homepage URL:** https://webforhumans.org (use the GitHub address until the site is live)
+**Homepage URL:** https://www.webforhumans.org (use the GitHub address until the site is live)
 
 **Support URL:** https://github.com/aurelienmontigny/web-for-humans/issues
 
@@ -128,7 +128,7 @@ Takes AI out of your browsing: AI answers in search results, AI tool websites, c
 
 **Privacy policy:** paste the contents of `PRIVACY.md`.
 
-**Homepage:** https://webforhumans.org (or the GitHub address until the site is live)
+**Homepage:** https://www.webforhumans.org (or the GitHub address until the site is live)
 
 **Support site:** https://github.com/aurelienmontigny/web-for-humans/issues
 

@@ -9,7 +9,7 @@
           "value": "(www\\.)?webforhumans\\.fr"
         }
       ],
-      "destination": "https://webforhumans.org/fr/",
+      "destination": "https://www.webforhumans.org/fr/",
       "permanent": false
     },
     {
@@ -20,7 +20,7 @@
           "value": "(www\\.)?webforhumans\\.fr"
         }
       ],
-      "destination": "https://webforhumans.org/fr/$1",
+      "destination": "https://www.webforhumans.org/fr/$1",
       "permanent": false
     }
   ],
