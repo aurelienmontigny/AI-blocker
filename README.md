@@ -1,4 +1,4 @@
-# AI Blocker
+# Web For Humans, an AI Blocker
 
 A browser extension for Chrome and Firefox that takes AI out of your browsing: AI answers in search results, AI tool websites, calls to AI services, and content that platforms label as made with AI.
 
