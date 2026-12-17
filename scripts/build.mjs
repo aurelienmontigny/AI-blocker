@@ -1,6 +1,6 @@
 // Builds dist/chrome and dist/firefox from src/. No dependencies.
 // Usage: node scripts/build.mjs [--check]   (--check validates without writing)
-import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -66,6 +66,15 @@ const dnr = {
   ],
 };
 
+// Overwrites files in place, so a browser that has dist/ loaded never sees a file disappear.
+function copyDir(from, to) {
+  mkdirSync(to, { recursive: true });
+  for (const entry of readdirSync(from, { withFileTypes: true })) {
+    if (entry.isDirectory()) copyDir(join(from, entry.name), join(to, entry.name));
+    else if (!/^manifest\.[a-z]+\.json$/.test(entry.name)) writeFileSync(join(to, entry.name), readFileSync(join(from, entry.name)));
+  }
+}
+
 const base = readJson(join(src, 'manifest.base.json'));
 const version = readJson(join(root, 'package.json')).version;
 
@@ -74,7 +83,7 @@ for (const target of ['chrome', 'firefox']) {
   if (check) continue;
   const out = join(root, 'dist', target);
   mkdirSync(join(out, 'rules/dnr'), { recursive: true });
-  cpSync(src, out, { recursive: true, filter: (path) => !/manifest\.[a-z]+\.json$/.test(path) });
+  copyDir(src, out);
   writeFileSync(join(out, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   for (const [id, rules] of Object.entries(dnr)) {
     writeFileSync(join(out, 'rules/dnr', `${id}.json`), JSON.stringify(rules, null, 2) + '\n');

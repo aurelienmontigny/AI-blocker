@@ -8,7 +8,7 @@
   let timer = null;
 
   function hide(el, ruleId) {
-    if (!el || el.hasAttribute(ATTR)) return;
+    if (!el || el.closest(`[${ATTR}]`)) return; // already hidden, itself or through an ancestor
     el.setAttribute(ATTR, ruleId);
     hidden++;
   }

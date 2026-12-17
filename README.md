@@ -50,4 +50,4 @@ scripts/build.mjs          builds both targets, generates the network rulesets
 ## Adding rules
 
 - **A site or API to block:** add the domain to `src/rules/domains.json`. A domain covers its subdomains.
-- **An element to hide:** add a rule to `src/rules/cosmetic.json`. Use `selectors` to hide matches directly, or `text` to find a label by its text and hide the `closest` ancestor. Rules marked `"verified": false` have not yet been checked against the live site.
+- **An element to hide:** add a rule to `src/rules/cosmetic.json`. Use `selectors` to hide matches directly, or `text` to find a label by its text and hide the `closest` ancestor. `verified` holds the date the rule was last checked against the live site, or `false` if it never was.

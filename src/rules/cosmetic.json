@@ -1,58 +1,122 @@
 {
-  "_comment": "Curated cosmetic rules. category: features | labeled. hosts: '*', 'example.com' or 'google.*'. 'selectors' hides matches directly; 'text' finds a label by its text and hides the 'closest' ancestor. verified:false means the rule is a starting point not yet checked against the live site.",
+  "_comment": "Curated cosmetic rules. category: features | labeled. hosts: '*', 'example.com' or 'google.*'. 'selectors' hides matches directly; 'text' finds a label by its text and hides the 'closest' ancestor. 'verified' is the date the rule was last checked against the live site, or false if it never was.",
   "adContainers": [
-    "[data-text-ad]", "[aria-label='Sponsored']", "[aria-label='Ads']", ".sponsored", ".ad-container", "ins.adsbygoogle"
+    "[data-text-ad]",
+    "[aria-label='Sponsored']",
+    "[aria-label='Ads']",
+    ".sponsored",
+    ".ad-container",
+    "ins.adsbygoogle"
   ],
   "rules": [
     {
       "id": "google-ai-overview",
       "category": "features",
-      "hosts": ["google.*"],
-      "verified": false,
+      "hosts": [
+        "google.*"
+      ],
+      "verified": "2026-12-17",
+      "selectors": [
+        "#eKIzJc"
+      ],
       "text": {
         "selector": "h1, h2, [role='heading']",
-        "patterns": ["AI Overview", "Aperçu IA", "Aperçu généré par IA"],
-        "closest": "div[data-hveid], #rso > div"
+        "patterns": [
+          "AI Overview",
+          "Aperçu IA"
+        ],
+        "closest": "div[data-hveid]"
       }
     },
     {
-      "id": "bing-copilot-answer",
+      "id": "google-ai-mode-tab",
       "category": "features",
-      "hosts": ["bing.com"],
-      "verified": false,
-      "selectors": ["#b_sydConvCont", "#copilot_answer_container", ".b_sydTigerCont"]
+      "hosts": [
+        "google.*"
+      ],
+      "verified": "2026-12-17",
+      "selectors": [
+        "div[role='listitem']:has(a[href*='udm=50'])"
+      ]
     },
     {
-      "id": "duckduckgo-ai-assist",
+      "id": "bing-ai-overview",
       "category": "features",
-      "hosts": ["duckduckgo.com"],
-      "verified": false,
-      "selectors": ["[data-testid='duckassist']"]
+      "hosts": [
+        "bing.com"
+      ],
+      "verified": "2026-12-17",
+      "selectors": [
+        "li.b_ans:has(> #copans_container)",
+        "#copans_container",
+        "#b-scopeListItem-copilotsearch"
+      ]
+    },
+    {
+      "id": "duckduckgo-search-assist",
+      "category": "features",
+      "hosts": [
+        "duckduckgo.com"
+      ],
+      "verified": "2026-12-17",
+      "selectors": [
+        "div:has(> [data-react-module-id='wikinlp'])",
+        "[data-testid='duckbar'] li:has(a[href*='assist='])",
+        "[data-testid='duckbar'] li:has(a[href*='ia=chat'])"
+      ]
     },
     {
       "id": "meta-ai-info-label",
       "category": "labeled",
-      "hosts": ["instagram.com", "facebook.com", "threads.net", "threads.com"],
+      "hosts": [
+        "instagram.com",
+        "facebook.com",
+        "threads.net",
+        "threads.com"
+      ],
       "verified": false,
-      "text": { "selector": "span", "patterns": ["AI info", "Infos sur l'IA"], "closest": "article" }
+      "text": {
+        "selector": "span",
+        "patterns": [
+          "AI info",
+          "Infos sur l'IA"
+        ],
+        "closest": "article"
+      }
     },
     {
       "id": "tiktok-ai-generated-label",
       "category": "labeled",
-      "hosts": ["tiktok.com"],
+      "hosts": [
+        "tiktok.com"
+      ],
       "verified": false,
       "text": {
         "selector": "span, p",
-        "patterns": ["AI-generated", "Creator labeled as AI-generated", "Généré par IA"],
+        "patterns": [
+          "AI-generated",
+          "Creator labeled as AI-generated",
+          "Généré par IA"
+        ],
         "closest": "article, [data-e2e='recommend-list-item-container']"
       }
     },
     {
       "id": "pinterest-ai-modified-label",
       "category": "labeled",
-      "hosts": ["pinterest.com", "pinterest.fr"],
+      "hosts": [
+        "pinterest.com",
+        "pinterest.fr"
+      ],
       "verified": false,
-      "text": { "selector": "span, div", "patterns": ["AI modified", "Modifié par IA"], "closest": "[data-test-id='pin']" }
+      "text": {
+        "selector": "span, div",
+        "patterns": [
+          "AI modified",
+          "Modifié par IA"
+        ],
+        "closest": "[data-test-id='pin']"
+      }
     }
   ]
 }
