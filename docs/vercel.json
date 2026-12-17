@@ -2,14 +2,25 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "(www\\.)?webforhumans\\.fr"
         }
       ],
-      "destination": "https://webforhumans.org/fr/:path*",
+      "destination": "https://webforhumans.org/fr/",
+      "permanent": false
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?webforhumans\\.fr"
+        }
+      ],
+      "destination": "https://webforhumans.org/fr/$1",
       "permanent": false
     }
   ],
