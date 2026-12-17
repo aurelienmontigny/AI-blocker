@@ -1,0 +1,18 @@
+{
+  "_comment": "Curated lists. A domain also covers its subdomains. scripts/build.mjs turns 'tools' and 'apis' into declarativeNetRequest rulesets.",
+  "tools": [
+    "chatgpt.com", "chat.openai.com", "sora.com", "claude.ai", "gemini.google.com", "aistudio.google.com",
+    "notebooklm.google.com", "copilot.microsoft.com", "perplexity.ai", "grok.com", "chat.mistral.ai",
+    "chat.deepseek.com", "meta.ai", "poe.com", "pi.ai", "character.ai", "replika.com", "phind.com",
+    "midjourney.com", "leonardo.ai", "ideogram.ai", "civitai.com", "runwayml.com", "pika.art", "lumalabs.ai",
+    "suno.com", "udio.com", "elevenlabs.io", "heygen.com", "synthesia.io", "jasper.ai", "copy.ai",
+    "writesonic.com", "quillbot.com", "gamma.app", "lovable.dev", "bolt.new", "v0.dev", "v0.app"
+  ],
+  "companies": ["openai.com", "anthropic.com", "mistral.ai", "x.ai", "deepseek.com", "stability.ai", "cohere.com"],
+  "apis": [
+    "api.openai.com", "api.anthropic.com", "generativelanguage.googleapis.com", "api.mistral.ai", "api.cohere.com",
+    "api.cohere.ai", "api.perplexity.ai", "api.x.ai", "api.deepseek.com", "api.groq.com", "openrouter.ai",
+    "api.together.xyz", "api.replicate.com", "api-inference.huggingface.co", "api.stability.ai",
+    "api.elevenlabs.io", "api.fireworks.ai"
+  ]
+}

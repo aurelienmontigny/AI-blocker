@@ -1,0 +1,10 @@
+{
+  "background": { "scripts": ["lib/settings.js", "background/background.js"] },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ai-blocker@lcars.fr",
+      "strict_min_version": "121.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}

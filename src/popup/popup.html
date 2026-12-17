@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>AI Blocker</h1>
+    <label class="switch" title="Turn AI Blocker on or off">
+      <input type="checkbox" id="enabled"><span></span>
+    </label>
+  </header>
+  <section id="site">
+    <span id="host"></span>
+    <button id="allow" type="button"></button>
+  </section>
+  <ul id="categories"></ul>
+  <footer><a href="#" id="options">Settings</a></footer>
+  <script src="../lib/settings.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

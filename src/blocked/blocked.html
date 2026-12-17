@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Blocked by AI Blocker</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { display: grid; place-items: center; min-height: 100vh; margin: 0; font: 15px/1.5 system-ui, sans-serif; text-align: center; }
+    main { max-width: 420px; padding: 24px; }
+    img { width: 64px; height: 64px; }
+    button { font: inherit; padding: 6px 14px; margin: 4px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="../icons/128.png" alt="">
+    <h1>This AI tool is blocked</h1>
+    <p>AI Blocker stopped this page from loading. You can allow the site in the settings.</p>
+    <button id="back" type="button">Go back</button>
+    <button id="options" type="button">Settings</button>
+  </main>
+  <script src="../lib/settings.js"></script>
+  <script src="blocked.js"></script>
+</body>
+</html>
