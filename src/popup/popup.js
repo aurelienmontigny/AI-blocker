@@ -1,5 +1,5 @@
 (async () => {
-  const { api, CATEGORIES, getSettings, saveSettings, hostInList, cleanHost } = globalThis.AIB;
+  const { api, SUPPORT_URL, CATEGORIES, getSettings, saveSettings, hostInList, cleanHost } = globalThis.AIB;
   const $ = (id) => document.getElementById(id);
   let settings = await getSettings();
 
@@ -44,6 +44,8 @@
     await saveSettings({ allowlist: settings.allowlist });
     render();
   });
+
+  $('support').href = SUPPORT_URL;
 
   $('options').addEventListener('click', (e) => {
     e.preventDefault();

@@ -1,36 +1,70 @@
 # AI Blocker
 
-Browser extension for Chrome and Firefox that blocks AI content, using curated rules and blocklists.
+A browser extension for Chrome and Firefox that takes AI out of your browsing: AI answers in search results, AI tool websites, calls to AI services, and content that platforms label as made with AI.
 
-## What it blocks
+It is free, open source, and collects no data. It is also an early work in progress, maintained by one person.
 
-| Category | How | Where the rules live |
+## What it does today
+
+| Category | What happens | Status |
 | --- | --- | --- |
-| AI tool websites | Navigation is redirected to a "blocked" page | `tools` in `src/rules/domains.json` |
-| Calls to AI APIs | Network requests are blocked | `apis` in `src/rules/domains.json` |
-| AI features inside sites | Page elements are hidden | `src/rules/cosmetic.json`, category `features` |
-| Content labelled as made with AI | Posts carrying the platform label are hidden | `src/rules/cosmetic.json`, category `labeled` |
-| Ads for AI products (experimental) | Ad containers linking to AI domains are hidden | `adContainers` in `src/rules/cosmetic.json` |
+| AI answers in search engines | Google's AI Overview and AI Mode, Bing's AI Overview and DuckDuckGo's Search Assist are hidden | Working, checked on 17 December 2026 |
+| AI tool websites | 39 sites (chatbots, image, video and voice generators) are replaced by a "blocked" page | Working |
+| Calls to AI services | Requests from any page to 17 AI APIs are blocked | Working |
+| Content labelled as made with AI | Posts carrying the platform's AI label on Instagram, Facebook, Threads, TikTok and Pinterest are hidden | Experimental, not yet verified |
+| Ads for AI products | Ad blocks that link to AI companies are hidden | Experimental |
 
-Each category can be switched off in the popup, and any site can be allowed.
+Every category can be switched off, and any site can be allowed, from the extension's popup.
 
-## Build
+## What it does not do yet
+
+- It cannot detect AI-generated text or images that nobody has labelled. It relies on curated lists and on the labels platforms add themselves.
+- It only knows the sites in its lists. Many AI features on other sites are not covered yet.
+- It is not on the Chrome Web Store or Firefox Add-ons yet. For now it has to be installed by hand (see below).
+- Sites change their pages often, and a rule that works today can stop working next month.
+
+## Roadmap
+
+1. Publish on the Chrome Web Store and Firefox Add-ons.
+2. Verify and fix the social media rules.
+3. Cover more AI features built into everyday sites (search, shopping, mail, office tools).
+4. Regular rule updates, with a simple way for users to report a rule that broke.
+
+## Support the project
+
+AI Blocker will stay free. The work that never ends is keeping the rules current: every time a site redesigns its AI feature, a rule has to be found, tested and shipped again. Donations pay for that time.
+
+A donation page is being set up and will be linked here. Until then, you can help by:
+
+- starring the repository, which helps other people find it;
+- [reporting](https://github.com/aurelienmontigny/AI-blocker/issues) an AI feature that is not blocked, or a rule that broke;
+- telling people who would want this.
+
+## Privacy
+
+AI Blocker collects nothing and makes no network requests of its own. Details in [PRIVACY.md](PRIVACY.md).
+
+## Install from source
 
 Requires Node 18 or later, no dependencies.
 
 ```sh
 npm run build    # writes dist/chrome and dist/firefox
-npm run check    # validates the rule files without building
 ```
-
-## Load it in a browser
 
 - **Chrome:** open `chrome://extensions`, turn on Developer mode, click "Load unpacked", pick `dist/chrome`.
 - **Firefox:** open `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on", pick `dist/firefox/manifest.json`.
 
 After changing anything in `src/`, rebuild and reload the extension.
 
-## Layout
+## Contributing rules
+
+The blocking rules are plain JSON, and `npm run check` validates them.
+
+- **A site or API to block:** add the domain to `src/rules/domains.json`. A domain covers its subdomains.
+- **An element to hide:** add a rule to `src/rules/cosmetic.json`. Use `selectors` to hide matches directly, or `text` to find a label by its text and hide the `closest` ancestor. `verified` holds the date the rule was last checked against the live site, or `false` if it never was.
+
+## Project layout
 
 ```
 src/
@@ -41,13 +75,14 @@ src/
   content/                 hides page elements matched by cosmetic rules
   popup/  options/         user interface
   blocked/                 page shown in place of a blocked AI tool
-  lib/settings.js          shared settings and host matching helpers
+  lib/settings.js          shared settings, links and host matching helpers
   rules/domains.json       curated domain lists
   rules/cosmetic.json      curated element hiding rules
 scripts/build.mjs          builds both targets, generates the network rulesets
 ```
 
-## Adding rules
+## License
 
-- **A site or API to block:** add the domain to `src/rules/domains.json`. A domain covers its subdomains.
-- **An element to hide:** add a rule to `src/rules/cosmetic.json`. Use `selectors` to hide matches directly, or `text` to find a label by its text and hide the `closest` ancestor. `verified` holds the date the rule was last checked against the live site, or `false` if it never was.
+Copyright (C) 2026 Aurélien Montigny <aurelien@lcars.fr>
+
+AI Blocker is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It is distributed without any warranty. See [LICENSE](LICENSE) for the full text.

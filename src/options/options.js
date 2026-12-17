@@ -1,8 +1,9 @@
 (async () => {
-  const { getSettings, saveSettings, cleanHost } = globalThis.AIB;
+  const { SUPPORT_URL, getSettings, saveSettings, cleanHost } = globalThis.AIB;
   const area = document.getElementById('allowlist');
   const status = document.getElementById('status');
 
+  document.getElementById('support').href = SUPPORT_URL;
   area.value = (await getSettings()).allowlist.join('\n');
 
   document.getElementById('save').addEventListener('click', async () => {

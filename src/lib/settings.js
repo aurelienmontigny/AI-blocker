@@ -10,6 +10,9 @@
     ads: 'Ads for AI products (experimental)',
   };
 
+  const HOME_URL = 'https://github.com/aurelienmontigny/AI-blocker';
+  const SUPPORT_URL = HOME_URL + '#support-the-project';
+
   const DEFAULTS = {
     enabled: true,
     categories: { features: true, labeled: true, tools: true, apis: true, ads: true },
@@ -46,5 +49,5 @@
   const cleanHost = (value) =>
     String(value || '').trim().toLowerCase().replace(/^[a-z]+:\/\//, '').replace(/[/:?#].*$/, '').replace(/^www\./, '');
 
-  globalThis.AIB = { api, CATEGORIES, DEFAULTS, getSettings, saveSettings, hostMatches, hostInList, cleanHost };
+  globalThis.AIB = { api, HOME_URL, SUPPORT_URL, CATEGORIES, DEFAULTS, getSettings, saveSettings, hostMatches, hostInList, cleanHost };
 })();

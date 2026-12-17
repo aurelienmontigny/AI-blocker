@@ -7,5 +7,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check"
-  }
+  },
+  "license": "GPL-3.0-or-later",
+  "author": "Aurélien Montigny <aurelien@lcars.fr>"
 }
