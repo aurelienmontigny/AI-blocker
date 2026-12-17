@@ -34,7 +34,7 @@
     {
       "platform": "x",
       "name": "ChatGPT",
-      "handle": "ChatGPTapp",
+      "handle": "ChatGPT",
       "kind": "product",
       "owner": "OpenAI",
       "added": "2026-12-17",
@@ -85,7 +85,7 @@
     {
       "platform": "x",
       "name": "Microsoft Copilot",
-      "handle": "Copilot",
+      "handle": "MSFTCopilot",
       "kind": "product",
       "owner": "Microsoft",
       "added": "2026-12-17",
@@ -94,7 +94,7 @@
     {
       "platform": "x",
       "name": "Meta AI",
-      "handle": "MetaAI",
+      "handle": "AIatMeta",
       "kind": "product",
       "owner": "Meta",
       "added": "2026-12-17",
@@ -184,7 +184,7 @@
     {
       "platform": "x",
       "name": "ElevenLabs",
-      "handle": "elevenlabsio",
+      "handle": "ElevenLabs",
       "kind": "company",
       "added": "2026-12-17",
       "checked": null
@@ -208,7 +208,7 @@
     {
       "platform": "x",
       "name": "HeyGen",
-      "handle": "HeyGen_Official",
+      "handle": "HeyGen",
       "kind": "company",
       "added": "2026-12-17",
       "checked": null
