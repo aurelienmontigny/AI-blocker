@@ -1,0 +1,146 @@
+<div class="hero short">
+  <img src="{root}img/insomnie.webp" alt="{{a.ins}}" width="1200" height="1800">
+  <div class="wrap">
+    <h1>{{b.h1}}</h1>
+    <p class="say">{{b.say}}</p>
+  </div>
+  <p class="credit">{cap:Insomnie 1|Les belles Dystopies|2024}</p>
+</div>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>{{b.how_h}}</h2>
+      <ol class="steps">
+        <li><b>{{b.s1_t}}</b>{{b.s1_d}}</li>
+        <li><b>{{b.s2_t}}</b>{{b.s2_d}}</li>
+        <li><b>{{b.s3_t}}</b>{{b.s3_d}}</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="accounts">
+    <div class="wrap">
+      <h2>{{b.acc_h}}</h2>
+      <p class="lede text">{{b.acc_lede}}</p>
+{accounts}
+      <p class="text after-rows">{{b.acc_rules}}</p>
+    </div>
+  </section>
+
+  <section id="sites">
+    <div class="wrap">
+      <h2>{{b.web_h}}</h2>
+      <p class="lede text">{{b.web_lede}}</p>
+{sites}
+      <div class="text">
+        <h3 class="gap">{{b.ub_h}}</h3>
+        <p>{{b.ub_p}}</p>
+        <h3>{{b.net_h}}</h3>
+        <p>{{b.net_p}}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="settings">
+    <div class="wrap">
+      <h2>{{b.cfg_h}}</h2>
+      <p class="lede text">{{b.cfg_lede}}</p>
+
+      <details>
+        <summary>Google Search <span>{{b.g_s}}</span></summary>
+        <div class="inside">
+          <h3>{{b.g_h1}}</h3>
+          <ol>
+            <li>{{b.g_1}}</li>
+            <li>{{b.g_2}}</li>
+          </ol>
+          <h3>{{b.g_h2}}</h3>
+          <p>{{b.g_p}}</p>
+          <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
+          <p>{{b.g_chrome}}</p>
+        </div>
+      </details>
+      <details>
+        <summary>DuckDuckGo <span>{{b.d_s}}</span></summary>
+        <div class="inside">
+          <h3>{{b.d_h1}}</h3>
+          <p>{{b.d_p}}</p>
+          <h3>{{b.d_h2}}</h3>
+          <ol>
+            <li>{{b.d_1}}</li>
+            <li>{{b.d_2}}</li>
+            <li>{{b.d_3}}</li>
+          </ol>
+        </div>
+      </details>
+      <details>
+        <summary>Firefox <span>{{b.f_s}}</span></summary>
+        <div class="inside">
+          <ol>
+            <li>{{b.f_1}}</li>
+            <li>{{b.f_2}}</li>
+            <li>{{b.f_3}}</li>
+          </ol>
+          <p>{{b.f_p}}</p>
+        </div>
+      </details>
+      <details>
+        <summary>Chrome <span>{{b.c_s}}</span></summary>
+        <div class="inside">
+          <ol>
+            <li>{{b.c_1}}</li>
+            <li>{{b.c_2}}</li>
+            <li>{{b.c_3}}</li>
+          </ol>
+          <p>{{b.c_p}}</p>
+        </div>
+      </details>
+      <details>
+        <summary>Bing <span>{{b.bi_s}}</span></summary>
+        <div class="inside">
+          <p>{{b.bi_p}}</p>
+        </div>
+      </details>
+      <p class="credit">{{b.checked}}</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>{{b.is_h}}</h2>
+      <div class="does">
+        <div>
+          <h3>{{b.does_h}}</h3>
+          <ul>
+            <li>{{b.does1}}</li>
+            <li>{{b.does2}}</li>
+            <li>{{b.does3}}</li>
+            <li>{{b.does4}}</li>
+          </ul>
+        </div>
+        <div class="not">
+          <h3>{{b.not_h}}</h3>
+          <ul>
+            <li>{{b.not1}}</li>
+            <li>{{b.not2}}</li>
+            <li>{{b.not3}}</li>
+            <li>{{b.not4}}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <img src="{root}img/late-shift.webp" alt="" width="2000" height="1333" loading="lazy">
+    <div class="wrap">
+      <div class="text">
+        <h2>{{b.band_h}}</h2>
+        <p class="lede">{{b.band_lede}}</p>
+        <div class="actions"><a class="button lit" href="{kofi}">{{c.kofi_btn}}</a></div>
+      </div>
+    </div>
+    <p class="credit">{cap:Late shift|Backroom Colors|2020}</p>
+  </div>
+</main>

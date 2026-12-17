@@ -8,7 +8,14 @@
 <meta property="og:title" content="Web for Humans: block AI in your browser">
 <meta property="og:description" content="A free, open source AI blocker for Chrome and Firefox, lists of AI accounts and sites to block, and the reasons behind it.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://webforhumans.org/">
 <meta property="og:image" content="https://webforhumans.org/img/card.jpg">
+<link rel="canonical" href="https://webforhumans.org/">
+<link rel="alternate" hreflang="en" href="https://webforhumans.org/">
+<link rel="alternate" hreflang="fr" href="https://webforhumans.org/fr/">
+<link rel="alternate" hreflang="es" href="https://webforhumans.org/es/">
+<link rel="alternate" hreflang="de" href="https://webforhumans.org/de/">
+<link rel="alternate" hreflang="x-default" href="https://webforhumans.org/">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -16,14 +23,24 @@
 <header class="nav">
   <div class="wrap">
     <a href="./" class="brand">Web for Humans</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="./" aria-current="page">Home</a></li>
-        <li><a href="block.html">Block</a></li>
-        <li><a href="method.html">Method</a></li>
-        <li><a href="https://ko-fi.com/aurelienmontigny">Support</a></li>
-      </ul>
-    </nav>
+    <div class="menus">
+      <nav aria-label="Web for Humans">
+        <ul>
+          <li><a href="./" aria-current="page">Home</a></li>
+          <li><a href="block.html">Block</a></li>
+          <li><a href="method.html">Method</a></li>
+          <li><a href="https://ko-fi.com/aurelienmontigny">Support</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Language">
+        <ul class="langs">
+          <li><a href="./" lang="en" hreflang="en" title="English" aria-current="true">EN</a></li>
+          <li><a href="fr/" lang="fr" hreflang="fr" title="Français">FR</a></li>
+          <li><a href="es/" lang="es" hreflang="es" title="Español">ES</a></li>
+          <li><a href="de/" lang="de" hreflang="de" title="Deutsch">DE</a></li>
+        </ul>
+      </nav>
+    </div>
   </div>
 </header>
 <div class="hero">
@@ -64,11 +81,11 @@
         <p class="lede">An AI blocker for Chrome and Firefox. Each kind of blocking can be switched off on its own, and any site can be allowed again in one click.</p>
         <dl class="rows">
           <div><dt>AI answers in search results</dt><dd>Google's AI Overview and AI Mode, Bing's AI Overview, DuckDuckGo's Search Assist. You get the list of links back.</dd></div>
-          <div><dt>AI tool websites</dt><dd>Chatbots and image, video and voice generators are replaced by a plain "blocked" page.</dd></div>
+          <div><dt>AI tool websites</dt><dd>Chatbots and image, video and voice generators are replaced by a plain “blocked” page.</dd></div>
           <div><dt>Calls to AI services</dt><dd>When a page quietly sends a request to an AI provider in the background, the request is stopped.</dd></div>
           <div><dt>Posts labelled as made with AI</dt><dd>Posts that Instagram, Facebook, Threads, TikTok or Pinterest mark as AI-made are hidden.<span class="note">Experimental: not yet verified on the live sites.</span></dd></div>
         </dl>
-        <p style="margin-top:1.5rem">It is early work, made by one person. It is not in the browser stores yet: the submission is in progress, and until then it installs by hand.</p>
+        <p class="after-rows">It is early work, made by one person, and its interface is in English for now. It is not in the browser stores yet: the submission is in progress, and until then it installs by hand.</p>
         <div class="actions">
           <a class="button lit" href="https://github.com/aurelienmontigny/web-for-humans#install-from-source">Install from GitHub</a>
           <a class="button" href="block.html#settings">Block without installing</a>
@@ -94,6 +111,7 @@
     <p class="credit">Late shift, from Backroom Colors, 2020</p>
   </div>
 </main>
+
 <footer>
   <div class="wrap">
     <p>Web for Humans is made by Aurélien Montigny. Code under the GPL-3.0 licence, photographs © Aurélien Montigny, all rights reserved.</p>
@@ -101,4 +119,5 @@
     <p>This site uses no cookies, no scripts and no trackers, and loads nothing from other sites.</p>
   </div>
 </footer>
-</body></html>
+</body>
+</html>

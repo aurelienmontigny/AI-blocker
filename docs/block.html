@@ -8,7 +8,14 @@
 <meta property="og:title" content="Block AI: accounts, sites and settings | Web for Humans">
 <meta property="og:description" content="Lists of AI company accounts and AI sites to block, and the settings that switch AI off in Google, DuckDuckGo, Firefox and Chrome.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://webforhumans.org/block">
 <meta property="og:image" content="https://webforhumans.org/img/card.jpg">
+<link rel="canonical" href="https://webforhumans.org/block">
+<link rel="alternate" hreflang="en" href="https://webforhumans.org/block">
+<link rel="alternate" hreflang="fr" href="https://webforhumans.org/fr/block">
+<link rel="alternate" hreflang="es" href="https://webforhumans.org/es/block">
+<link rel="alternate" hreflang="de" href="https://webforhumans.org/de/block">
+<link rel="alternate" hreflang="x-default" href="https://webforhumans.org/block">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -16,14 +23,24 @@
 <header class="nav">
   <div class="wrap">
     <a href="./" class="brand">Web for Humans</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="./">Home</a></li>
-        <li><a href="block.html" aria-current="page">Block</a></li>
-        <li><a href="method.html">Method</a></li>
-        <li><a href="https://ko-fi.com/aurelienmontigny">Support</a></li>
-      </ul>
-    </nav>
+    <div class="menus">
+      <nav aria-label="Web for Humans">
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="block.html" aria-current="page">Block</a></li>
+          <li><a href="method.html">Method</a></li>
+          <li><a href="https://ko-fi.com/aurelienmontigny">Support</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Language">
+        <ul class="langs">
+          <li><a href="block.html" lang="en" hreflang="en" title="English" aria-current="true">EN</a></li>
+          <li><a href="fr/block.html" lang="fr" hreflang="fr" title="Français">FR</a></li>
+          <li><a href="es/block.html" lang="es" hreflang="es" title="Español">ES</a></li>
+          <li><a href="de/block.html" lang="de" hreflang="de" title="Deutsch">DE</a></li>
+        </ul>
+      </nav>
+    </div>
   </div>
 </header>
 <div class="hero short">
@@ -42,7 +59,7 @@
       <ol class="steps">
         <li><b>Pick what bothers you</b>Company accounts in your feed, AI sites in your results, or the AI features built into your browser and search engine.</li>
         <li><b>Block it yourself</b>Open an account and block it, subscribe to a list in the blocker you already use, or flip a setting. Nothing here acts on your behalf.</li>
-        <li><b>Tell us what is missing</b>The lists are written by hand. <a href="https://github.com/aurelienmontigny/web-for-humans/issues">Suggest an entry or report a mistake</a>, and read <a href="method.html">how entries are chosen</a>.</li>
+        <li><b>Tell us what is missing</b>The lists are written by hand. <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>Suggest an entry or report a mistake</a>, and read <a href='method.html'>how entries are chosen</a>.</li>
       </ol>
     </div>
   </section>
@@ -51,7 +68,6 @@
     <div class="wrap">
       <h2>Accounts</h2>
       <p class="lede text">Official accounts of AI companies and products. Open one, then use the platform's own Block or Mute.</p>
-<!-- accounts:start -->
       <ul class="platforms">
         <li><span>X, being checked</span></li>
         <li><span>Instagram, being checked</span></li>
@@ -60,8 +76,7 @@
         <li><span>YouTube, being checked</span></li>
       </ul>
       <p class="text">The first account lists are being checked by hand and will appear here.</p>
-<!-- accounts:end -->
-      <p class="text" style="margin-top:1.5rem">No individuals are listed for "looking like AI". An account is only added when it belongs to an AI company or product, or says itself that its content is generated. <a href="method.html">The rules, and how to ask for a correction.</a></p>
+      <p class="text after-rows">No individuals are listed for “looking like AI”. An account is only added when it belongs to an AI company or product, or says itself that its content is generated. <a href='method.html'>The rules, and how to ask for a correction.</a></p>
     </div>
   </section>
 
@@ -69,24 +84,22 @@
     <div class="wrap">
       <h2>Websites</h2>
       <p class="lede text">The same lists the extension uses, in formats other blockers understand. Subscribe once and you get the updates.</p>
-<!-- sites:start -->
-      <h3 style="margin-top:2rem">AI tool websites</h3>
+      <h3 class="gap">AI tool websites</h3>
       <p class="text">Chatbots and image, video and voice generators. 39 entries, updated 2026-12-17.</p>
       <ul class="files">
         <li>uBlock Origin <code>https://webforhumans.org/lists/ai-tools.ublock.txt</code> <a href="lists/ai-tools.ublock.txt">Open</a></li>
         <li>hosts <code>https://webforhumans.org/lists/ai-tools.hosts.txt</code> <a href="lists/ai-tools.hosts.txt">Open</a></li>
         <li>plain domains <code>https://webforhumans.org/lists/ai-tools.domains.txt</code> <a href="lists/ai-tools.domains.txt">Open</a></li>
       </ul>
-      <h3 style="margin-top:2rem">AI services called by pages</h3>
+      <h3 class="gap">AI services called by pages</h3>
       <p class="text">Addresses that pages contact in the background to reach an AI provider. 17 entries, updated 2026-12-17.</p>
       <ul class="files">
         <li>uBlock Origin <code>https://webforhumans.org/lists/ai-services.ublock.txt</code> <a href="lists/ai-services.ublock.txt">Open</a></li>
         <li>hosts <code>https://webforhumans.org/lists/ai-services.hosts.txt</code> <a href="lists/ai-services.hosts.txt">Open</a></li>
         <li>plain domains <code>https://webforhumans.org/lists/ai-services.domains.txt</code> <a href="lists/ai-services.domains.txt">Open</a></li>
       </ul>
-<!-- sites:end -->
       <div class="text">
-        <h3 style="margin-top:2rem">In uBlock Origin</h3>
+        <h3 class="gap">In uBlock Origin</h3>
         <p>Open its dashboard, go to Filter lists, then Import at the bottom, and paste the address of a uBlock list.</p>
         <h3>On a whole network</h3>
         <p>Pi-hole, AdGuard Home and most filtering DNS services accept the hosts or plain domain versions.</p>
@@ -117,7 +130,7 @@
         <summary>DuckDuckGo <span>It has a version with no AI at all</span></summary>
         <div class="inside">
           <h3>The quick way</h3>
-          <p>Search from <a href="https://noai.duckduckgo.com">noai.duckduckgo.com</a>. Same search, every AI feature off, and AI-generated images filtered out of image results.</p>
+          <p>Search from <a href='https://noai.duckduckgo.com'>noai.duckduckgo.com</a>. Same search, every AI feature off, and AI-generated images filtered out of image results.</p>
           <h3>Or pick what to turn off</h3>
           <ol>
             <li>Open the menu at the top right and choose <strong>Settings</strong>.</li>
@@ -151,7 +164,7 @@
       <details>
         <summary>Bing <span>No setting that we know of</span></summary>
         <div class="inside">
-          <p>We have not found a setting that removes Bing's AI Overview. This is one of the cases the <a href="./#extension">extension</a> exists for. If you know of one, <a href="https://github.com/aurelienmontigny/web-for-humans/issues">tell us</a>.</p>
+          <p>We have not found a setting that removes Bing's AI Overview. This is one of the cases the <a href='./#extension'>extension</a> exists for. If you know of one, <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>tell us</a>.</p>
         </div>
       </details>
       <p class="credit">Steps last checked in December 2026.</p>
@@ -175,7 +188,7 @@
           <h3>It does not</h3>
           <ul>
             <li>Block anything from your accounts for you, or ask for your passwords.</li>
-            <li>List people because their work "looks generated".</li>
+            <li>List people because their work “looks generated”.</li>
             <li>Call for contacting, reporting or harassing anyone on the lists.</li>
             <li>Collect anything about who visits or what they block.</li>
           </ul>
@@ -196,6 +209,7 @@
     <p class="credit">Late shift, from Backroom Colors, 2020</p>
   </div>
 </main>
+
 <footer>
   <div class="wrap">
     <p>Web for Humans is made by Aurélien Montigny. Code under the GPL-3.0 licence, photographs © Aurélien Montigny, all rights reserved.</p>
@@ -203,4 +217,5 @@
     <p>This site uses no cookies, no scripts and no trackers, and loads nothing from other sites.</p>
   </div>
 </footer>
-</body></html>
+</body>
+</html>

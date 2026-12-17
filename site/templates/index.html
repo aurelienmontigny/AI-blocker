@@ -1,0 +1,68 @@
+<div class="hero">
+  <img src="{root}img/pit-stop.webp" alt="{{a.pit}}" width="2000" height="1325">
+  <div class="wrap">
+    <h1>Web for Humans</h1>
+    <p class="say">{{i.say}}</p>
+    <div class="actions">
+      <a class="button lit" href="block.html">{{i.cta1}}</a>
+      <a class="button" href="#extension">{{i.cta2}}</a>
+    </div>
+  </div>
+  <p class="credit">{cap:Pit Stop|Les belles Dystopies|2023}</p>
+</div>
+
+<main>
+  <section id="why">
+    <div class="wrap split">
+      <div class="text">
+        <h2>{{i.why_h}}</h2>
+        <p class="lede">{{i.why_lede}}</p>
+        <p>{{i.why_p1}}</p>
+        <p>{{i.why_p2}}</p>
+        <p>{{i.why_p3}}</p>
+        <p>Aurélien Montigny</p>
+      </div>
+      <figure>
+        <img src="{root}img/amphisbene.webp" alt="{{a.amph}}" width="1100" height="1650" loading="lazy">
+        <figcaption class="credit">{cap:Amphisbène|Les belles Dystopies|2023}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="extension">
+    <div class="wrap split flip">
+      <div class="text">
+        <h2>{{i.ext_h}}</h2>
+        <p class="lede">{{i.ext_lede}}</p>
+        <dl class="rows">
+          <div><dt>{{i.ext1_t}}</dt><dd>{{i.ext1_d}}</dd></div>
+          <div><dt>{{i.ext2_t}}</dt><dd>{{i.ext2_d}}</dd></div>
+          <div><dt>{{i.ext3_t}}</dt><dd>{{i.ext3_d}}</dd></div>
+          <div><dt>{{i.ext4_t}}</dt><dd>{{i.ext4_d}}<span class="note">{{i.ext4_note}}</span></dd></div>
+        </dl>
+        <p class="after-rows">{{i.ext_status}}</p>
+        <div class="actions">
+          <a class="button lit" href="{repo}#install-from-source">{{i.ext_install}}</a>
+          <a class="button" href="block.html#settings">{{i.ext_nosetup}}</a>
+        </div>
+      </div>
+      <figure>
+        <img src="{root}img/elysee.webp" alt="{{a.ely}}" width="1100" height="1650" loading="lazy">
+        <figcaption class="credit">{cap:Elysée|Backroom Colors|2021}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="band" id="support">
+    <img src="{root}img/late-shift.webp" alt="{{a.late}}" width="2000" height="1333" loading="lazy">
+    <div class="wrap">
+      <div class="text">
+        <h2>{{i.sup_h}}</h2>
+        <p class="lede">{{i.sup_lede}}</p>
+        <p>{{i.sup_p}}</p>
+        <div class="actions"><a class="button lit" href="{kofi}">{{c.kofi_btn}}</a></div>
+      </div>
+    </div>
+    <p class="credit">{cap:Late shift|Backroom Colors|2020}</p>
+  </div>
+</main>

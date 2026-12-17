@@ -1,5 +1,5 @@
 {
-  "_comment": "Accounts listed on the Block page. Rules for inclusion: docs/method.html. 'checked' is the date a human opened the profile and confirmed it is the official account, or null if nobody has yet. Unchecked entries are NOT published.",
+  "_comment": "Accounts listed on the Block page. Rules for inclusion: the Method page. kind is 'company' or 'product' (with 'owner'); the displayed reason is built from it in each language. 'checked' is the date a human opened the profile and confirmed it is the official account, or null if nobody has yet. Unchecked entries are NOT published.",
   "platforms": {
     "x": {
       "name": "X",
@@ -27,7 +27,7 @@
       "platform": "x",
       "name": "OpenAI",
       "handle": "OpenAI",
-      "reason": "Official account of the AI company OpenAI",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -35,7 +35,8 @@
       "platform": "x",
       "name": "ChatGPT",
       "handle": "ChatGPTapp",
-      "reason": "Official account of ChatGPT, an AI product of OpenAI",
+      "kind": "product",
+      "owner": "OpenAI",
       "added": "2026-12-17",
       "checked": null
     },
@@ -43,7 +44,7 @@
       "platform": "x",
       "name": "Anthropic",
       "handle": "AnthropicAI",
-      "reason": "Official account of the AI company Anthropic",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -51,7 +52,8 @@
       "platform": "x",
       "name": "Claude",
       "handle": "claudeai",
-      "reason": "Official account of Claude, an AI product of Anthropic",
+      "kind": "product",
+      "owner": "Anthropic",
       "added": "2026-12-17",
       "checked": null
     },
@@ -59,7 +61,7 @@
       "platform": "x",
       "name": "Google DeepMind",
       "handle": "GoogleDeepMind",
-      "reason": "Official account of the AI company Google DeepMind",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -67,7 +69,8 @@
       "platform": "x",
       "name": "Google Gemini",
       "handle": "GeminiApp",
-      "reason": "Official account of Google Gemini, an AI product of Google",
+      "kind": "product",
+      "owner": "Google",
       "added": "2026-12-17",
       "checked": null
     },
@@ -75,7 +78,7 @@
       "platform": "x",
       "name": "Google AI",
       "handle": "GoogleAI",
-      "reason": "Official account of the AI company Google AI",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -83,7 +86,8 @@
       "platform": "x",
       "name": "Microsoft Copilot",
       "handle": "Copilot",
-      "reason": "Official account of Microsoft Copilot, an AI product of Microsoft",
+      "kind": "product",
+      "owner": "Microsoft",
       "added": "2026-12-17",
       "checked": null
     },
@@ -91,7 +95,8 @@
       "platform": "x",
       "name": "Meta AI",
       "handle": "MetaAI",
-      "reason": "Official account of Meta AI, an AI product of Meta",
+      "kind": "product",
+      "owner": "Meta",
       "added": "2026-12-17",
       "checked": null
     },
@@ -99,7 +104,7 @@
       "platform": "x",
       "name": "xAI",
       "handle": "xai",
-      "reason": "Official account of the AI company xAI",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -107,7 +112,8 @@
       "platform": "x",
       "name": "Grok",
       "handle": "grok",
-      "reason": "Official account of Grok, an AI product of xAI",
+      "kind": "product",
+      "owner": "xAI",
       "added": "2026-12-17",
       "checked": null
     },
@@ -115,7 +121,7 @@
       "platform": "x",
       "name": "Mistral AI",
       "handle": "MistralAI",
-      "reason": "Official account of the AI company Mistral AI",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -123,7 +129,7 @@
       "platform": "x",
       "name": "Perplexity",
       "handle": "perplexity_ai",
-      "reason": "Official account of the AI company Perplexity",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -131,7 +137,7 @@
       "platform": "x",
       "name": "DeepSeek",
       "handle": "deepseek_ai",
-      "reason": "Official account of the AI company DeepSeek",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -139,7 +145,7 @@
       "platform": "x",
       "name": "Midjourney",
       "handle": "midjourney",
-      "reason": "Official account of the AI company Midjourney",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -147,7 +153,7 @@
       "platform": "x",
       "name": "Stability AI",
       "handle": "StabilityAI",
-      "reason": "Official account of the AI company Stability AI",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -155,7 +161,7 @@
       "platform": "x",
       "name": "Runway",
       "handle": "runwayml",
-      "reason": "Official account of the AI company Runway",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -163,7 +169,7 @@
       "platform": "x",
       "name": "Pika",
       "handle": "pika_labs",
-      "reason": "Official account of the AI company Pika",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -171,7 +177,7 @@
       "platform": "x",
       "name": "Luma AI",
       "handle": "LumaLabsAI",
-      "reason": "Official account of the AI company Luma AI",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -179,7 +185,7 @@
       "platform": "x",
       "name": "ElevenLabs",
       "handle": "elevenlabsio",
-      "reason": "Official account of the AI company ElevenLabs",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -187,7 +193,7 @@
       "platform": "x",
       "name": "Udio",
       "handle": "udiomusic",
-      "reason": "Official account of the AI company Udio",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -195,7 +201,7 @@
       "platform": "x",
       "name": "Character.AI",
       "handle": "character_ai",
-      "reason": "Official account of the AI company Character.AI",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -203,7 +209,7 @@
       "platform": "x",
       "name": "HeyGen",
       "handle": "HeyGen_Official",
-      "reason": "Official account of the AI company HeyGen",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     },
@@ -211,7 +217,7 @@
       "platform": "x",
       "name": "Synthesia",
       "handle": "synthesiaIO",
-      "reason": "Official account of the AI company Synthesia",
+      "kind": "company",
       "added": "2026-12-17",
       "checked": null
     }

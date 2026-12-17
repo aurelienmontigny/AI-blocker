@@ -68,12 +68,19 @@ The blocking rules are plain JSON, and `npm run check` validates them.
 
 ## The site and the public lists
 
-`docs/` is the project site (webforhumans.org): a home page, a Block page with lists of accounts and websites, and a Method page with the inclusion rules. It is plain HTML with no scripts.
+`docs/` is the project site (webforhumans.org), in English, French, Spanish and German: a home page, a Block page with lists of accounts and websites, and a Method page with the inclusion rules. It is plain HTML with no scripts.
+
+The pages in `docs/` are generated. Edit the sources instead, then rebuild:
+
+- `site/templates/*.html`: the structure of each page, shared by all languages.
+- `site/i18n/<language>.json`: the text, one file per language. English is the reference; a key missing from another language falls back to English and the build says so.
 
 ```sh
-npm run site             # regenerates docs/lists/ and the list sections of docs/block.html
+npm run site             # rebuilds every page in every language, and docs/lists/
 npm run site -- --draft  # same, but also shows accounts nobody has checked yet (preview only)
 ```
+
+To add a language, copy `site/i18n/en.json`, translate it, and add its code to `LANGS` in `scripts/build-site.mjs`.
 
 Accounts live in `data/accounts.json`. An account is only published once a human has opened the profile and set its `checked` date.
 
