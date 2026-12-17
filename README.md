@@ -66,6 +66,17 @@ The blocking rules are plain JSON, and `npm run check` validates them.
 - **A site or API to block:** add the domain to `src/rules/domains.json`. A domain covers its subdomains.
 - **An element to hide:** add a rule to `src/rules/cosmetic.json`. Use `selectors` to hide matches directly, or `text` to find a label by its text and hide the `closest` ancestor. `verified` holds the date the rule was last checked against the live site, or `false` if it never was.
 
+## The site and the public lists
+
+`docs/` is the project site (webforhumans.org): a home page, a Block page with lists of accounts and websites, and a Method page with the inclusion rules. It is plain HTML with no scripts.
+
+```sh
+npm run site             # regenerates docs/lists/ and the list sections of docs/block.html
+npm run site -- --draft  # same, but also shows accounts nobody has checked yet (preview only)
+```
+
+Accounts live in `data/accounts.json`. An account is only published once a human has opened the profile and set its `checked` date.
+
 ## Project layout
 
 ```
@@ -88,3 +99,5 @@ scripts/build.mjs          builds both targets, generates the network rulesets
 Copyright (C) 2026 Aurélien Montigny <aurelien@lcars.fr>
 
 Web for Humans is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It is distributed without any warranty. See [LICENSE](LICENSE) for the full text.
+
+The photographs in `docs/img/` are not covered by this licence: they are by Aurélien Montigny, all rights reserved. The fonts in `docs/fonts/` are Barlow, under the SIL Open Font License.

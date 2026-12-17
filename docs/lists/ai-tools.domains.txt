@@ -1,0 +1,45 @@
+# Title: Web for Humans - AI tool websites
+# Homepage: https://webforhumans.org/block.html
+# Last modified: 2026-12-17
+# Entries: 39
+# License: GPL-3.0-or-later
+
+aistudio.google.com
+bolt.new
+character.ai
+chat.deepseek.com
+chat.mistral.ai
+chat.openai.com
+chatgpt.com
+civitai.com
+claude.ai
+copilot.microsoft.com
+copy.ai
+elevenlabs.io
+gamma.app
+gemini.google.com
+grok.com
+heygen.com
+ideogram.ai
+jasper.ai
+leonardo.ai
+lovable.dev
+lumalabs.ai
+meta.ai
+midjourney.com
+notebooklm.google.com
+perplexity.ai
+phind.com
+pi.ai
+pika.art
+poe.com
+quillbot.com
+replika.com
+runwayml.com
+sora.com
+suno.com
+synthesia.io
+udio.com
+v0.app
+v0.dev
+writesonic.com

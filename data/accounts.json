@@ -1,0 +1,219 @@
+{
+  "_comment": "Accounts listed on the Block page. Rules for inclusion: docs/method.html. 'checked' is the date a human opened the profile and confirmed it is the official account, or null if nobody has yet. Unchecked entries are NOT published.",
+  "platforms": {
+    "x": {
+      "name": "X",
+      "url": "https://x.com/{handle}"
+    },
+    "instagram": {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/{handle}/"
+    },
+    "facebook": {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/{handle}"
+    },
+    "tiktok": {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@{handle}"
+    },
+    "youtube": {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@{handle}"
+    }
+  },
+  "accounts": [
+    {
+      "platform": "x",
+      "name": "OpenAI",
+      "handle": "OpenAI",
+      "reason": "Official account of the AI company OpenAI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "ChatGPT",
+      "handle": "ChatGPTapp",
+      "reason": "Official account of ChatGPT, an AI product of OpenAI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Anthropic",
+      "handle": "AnthropicAI",
+      "reason": "Official account of the AI company Anthropic",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Claude",
+      "handle": "claudeai",
+      "reason": "Official account of Claude, an AI product of Anthropic",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Google DeepMind",
+      "handle": "GoogleDeepMind",
+      "reason": "Official account of the AI company Google DeepMind",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Google Gemini",
+      "handle": "GeminiApp",
+      "reason": "Official account of Google Gemini, an AI product of Google",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Google AI",
+      "handle": "GoogleAI",
+      "reason": "Official account of the AI company Google AI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Microsoft Copilot",
+      "handle": "Copilot",
+      "reason": "Official account of Microsoft Copilot, an AI product of Microsoft",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Meta AI",
+      "handle": "MetaAI",
+      "reason": "Official account of Meta AI, an AI product of Meta",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "xAI",
+      "handle": "xai",
+      "reason": "Official account of the AI company xAI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Grok",
+      "handle": "grok",
+      "reason": "Official account of Grok, an AI product of xAI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Mistral AI",
+      "handle": "MistralAI",
+      "reason": "Official account of the AI company Mistral AI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Perplexity",
+      "handle": "perplexity_ai",
+      "reason": "Official account of the AI company Perplexity",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "DeepSeek",
+      "handle": "deepseek_ai",
+      "reason": "Official account of the AI company DeepSeek",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Midjourney",
+      "handle": "midjourney",
+      "reason": "Official account of the AI company Midjourney",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Stability AI",
+      "handle": "StabilityAI",
+      "reason": "Official account of the AI company Stability AI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Runway",
+      "handle": "runwayml",
+      "reason": "Official account of the AI company Runway",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Pika",
+      "handle": "pika_labs",
+      "reason": "Official account of the AI company Pika",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Luma AI",
+      "handle": "LumaLabsAI",
+      "reason": "Official account of the AI company Luma AI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "ElevenLabs",
+      "handle": "elevenlabsio",
+      "reason": "Official account of the AI company ElevenLabs",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Udio",
+      "handle": "udiomusic",
+      "reason": "Official account of the AI company Udio",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Character.AI",
+      "handle": "character_ai",
+      "reason": "Official account of the AI company Character.AI",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "HeyGen",
+      "handle": "HeyGen_Official",
+      "reason": "Official account of the AI company HeyGen",
+      "added": "2026-12-17",
+      "checked": null
+    },
+    {
+      "platform": "x",
+      "name": "Synthesia",
+      "handle": "synthesiaIO",
+      "reason": "Official account of the AI company Synthesia",
+      "added": "2026-12-17",
+      "checked": null
+    }
+  ]
+}

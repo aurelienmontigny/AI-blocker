@@ -1,0 +1,23 @@
+# Title: Web for Humans - AI services called by pages
+# Homepage: https://webforhumans.org/block.html
+# Last modified: 2026-12-17
+# Entries: 17
+# License: GPL-3.0-or-later
+
+api-inference.huggingface.co
+api.anthropic.com
+api.cohere.ai
+api.cohere.com
+api.deepseek.com
+api.elevenlabs.io
+api.fireworks.ai
+api.groq.com
+api.mistral.ai
+api.openai.com
+api.perplexity.ai
+api.replicate.com
+api.stability.ai
+api.together.xyz
+api.x.ai
+generativelanguage.googleapis.com
+openrouter.ai

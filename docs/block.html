@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block AI: accounts, sites and settings | Web for Humans</title>
+<meta name="description" content="Lists of AI company accounts and AI sites to block, and the settings that switch AI off in Google, DuckDuckGo, Firefox and Chrome.">
+<meta property="og:title" content="Block AI: accounts, sites and settings | Web for Humans">
+<meta property="og:description" content="Lists of AI company accounts and AI sites to block, and the settings that switch AI off in Google, DuckDuckGo, Firefox and Chrome.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://webforhumans.org/img/card.jpg">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a href="./" class="brand">Web for Humans</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="block.html" aria-current="page">Block</a></li>
+        <li><a href="method.html">Method</a></li>
+        <li><a href="https://ko-fi.com/aurelienmontigny">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="hero short">
+  <img src="img/insomnie.webp" alt="Blue and red city lights, out of focus, reflected in a wet pavement." width="1200" height="1800">
+  <div class="wrap">
+    <h1>Block</h1>
+    <p class="say">Accounts, websites and settings. You do the blocking, from your own account and your own browser. We keep the lists.</p>
+  </div>
+  <p class="credit">Insomnie 1, from Les belles Dystopies, 2024</p>
+</div>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><b>Pick what bothers you</b>Company accounts in your feed, AI sites in your results, or the AI features built into your browser and search engine.</li>
+        <li><b>Block it yourself</b>Open an account and block it, subscribe to a list in the blocker you already use, or flip a setting. Nothing here acts on your behalf.</li>
+        <li><b>Tell us what is missing</b>The lists are written by hand. <a href="https://github.com/aurelienmontigny/web-for-humans/issues">Suggest an entry or report a mistake</a>, and read <a href="method.html">how entries are chosen</a>.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="accounts">
+    <div class="wrap">
+      <h2>Accounts</h2>
+      <p class="lede text">Official accounts of AI companies and products. Open one, then use the platform's own Block or Mute.</p>
+<!-- accounts:start -->
+      <ul class="platforms">
+        <li><span>X, being checked</span></li>
+        <li><span>Instagram, being checked</span></li>
+        <li><span>Facebook, being checked</span></li>
+        <li><span>TikTok, being checked</span></li>
+        <li><span>YouTube, being checked</span></li>
+      </ul>
+      <p class="text">The first account lists are being checked by hand and will appear here.</p>
+<!-- accounts:end -->
+      <p class="text" style="margin-top:1.5rem">No individuals are listed for "looking like AI". An account is only added when it belongs to an AI company or product, or says itself that its content is generated. <a href="method.html">The rules, and how to ask for a correction.</a></p>
+    </div>
+  </section>
+
+  <section id="sites">
+    <div class="wrap">
+      <h2>Websites</h2>
+      <p class="lede text">The same lists the extension uses, in formats other blockers understand. Subscribe once and you get the updates.</p>
+<!-- sites:start -->
+      <h3 style="margin-top:2rem">AI tool websites</h3>
+      <p class="text">Chatbots and image, video and voice generators. 39 entries, updated 2026-12-17.</p>
+      <ul class="files">
+        <li>uBlock Origin <code>https://webforhumans.org/lists/ai-tools.ublock.txt</code> <a href="lists/ai-tools.ublock.txt">Open</a></li>
+        <li>hosts <code>https://webforhumans.org/lists/ai-tools.hosts.txt</code> <a href="lists/ai-tools.hosts.txt">Open</a></li>
+        <li>plain domains <code>https://webforhumans.org/lists/ai-tools.domains.txt</code> <a href="lists/ai-tools.domains.txt">Open</a></li>
+      </ul>
+      <h3 style="margin-top:2rem">AI services called by pages</h3>
+      <p class="text">Addresses that pages contact in the background to reach an AI provider. 17 entries, updated 2026-12-17.</p>
+      <ul class="files">
+        <li>uBlock Origin <code>https://webforhumans.org/lists/ai-services.ublock.txt</code> <a href="lists/ai-services.ublock.txt">Open</a></li>
+        <li>hosts <code>https://webforhumans.org/lists/ai-services.hosts.txt</code> <a href="lists/ai-services.hosts.txt">Open</a></li>
+        <li>plain domains <code>https://webforhumans.org/lists/ai-services.domains.txt</code> <a href="lists/ai-services.domains.txt">Open</a></li>
+      </ul>
+<!-- sites:end -->
+      <div class="text">
+        <h3 style="margin-top:2rem">In uBlock Origin</h3>
+        <p>Open its dashboard, go to Filter lists, then Import at the bottom, and paste the address of a uBlock list.</p>
+        <h3>On a whole network</h3>
+        <p>Pi-hole, AdGuard Home and most filtering DNS services accept the hosts or plain domain versions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="settings">
+    <div class="wrap">
+      <h2>Settings that already exist</h2>
+      <p class="lede text">No extension needed for these. They are just not advertised. Menu names move between versions, so yours may differ slightly.</p>
+
+      <details>
+        <summary>Google Search <span>Get results without the AI Overview</span></summary>
+        <div class="inside">
+          <h3>For one search</h3>
+          <ol>
+            <li>Run your search as usual.</li>
+            <li>In the row of tabs under the search box, choose <strong>Web</strong>. It is sometimes tucked under <strong>More</strong>.</li>
+          </ol>
+          <h3>For every search</h3>
+          <p>The Web tab simply adds <code>udm=14</code> to the address. Make your browser do it each time by adding a search engine with this address and setting it as the default:</p>
+          <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
+          <p>In Chrome: Settings, Search engine, Manage search engines and site search, Add.</p>
+        </div>
+      </details>
+      <details>
+        <summary>DuckDuckGo <span>It has a version with no AI at all</span></summary>
+        <div class="inside">
+          <h3>The quick way</h3>
+          <p>Search from <a href="https://noai.duckduckgo.com">noai.duckduckgo.com</a>. Same search, every AI feature off, and AI-generated images filtered out of image results.</p>
+          <h3>Or pick what to turn off</h3>
+          <ol>
+            <li>Open the menu at the top right and choose <strong>Settings</strong>.</li>
+            <li>Open <strong>AI Features</strong>.</li>
+            <li>Set <strong>Search Assist</strong> to <strong>Never</strong>, turn off <strong>Duck.ai</strong>, and turn on <strong>Hide AI-Generated Images</strong>.</li>
+          </ol>
+        </div>
+      </details>
+      <details>
+        <summary>Firefox <span>One switch for the browser's own AI features</span></summary>
+        <div class="inside">
+          <ol>
+            <li>Open <strong>Settings</strong>.</li>
+            <li>Choose <strong>AI Controls</strong> on the left.</li>
+            <li>Turn on <strong>Block AI enhancements</strong>.</li>
+          </ol>
+          <p>This covers the sidebar chatbot, link previews, tab group suggestions and the AI features Firefox adds later. Needs Firefox 148 or newer on a computer.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Chrome <span>No master switch, so it takes three stops</span></summary>
+        <div class="inside">
+          <ol>
+            <li>Open <strong>Settings</strong>, then <strong>AI innovations</strong>, then <strong>Gemini in Chrome</strong>, and turn off each option, including the one that shares the current tab.</li>
+            <li>Still in Settings, open <strong>System</strong> and turn off <strong>On-device AI</strong>. This also removes the AI model Chrome downloaded to your computer.</li>
+            <li>Right-click the address bar and untick <strong>Always show AI Mode shortcuts</strong>.</li>
+          </ol>
+          <p>Some of these only appear where Google has rolled the feature out.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Bing <span>No setting that we know of</span></summary>
+        <div class="inside">
+          <p>We have not found a setting that removes Bing's AI Overview. This is one of the cases the <a href="./#extension">extension</a> exists for. If you know of one, <a href="https://github.com/aurelienmontigny/web-for-humans/issues">tell us</a>.</p>
+        </div>
+      </details>
+      <p class="credit">Steps last checked in December 2026.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>What this is, and is not</h2>
+      <div class="does">
+        <div>
+          <h3>It does</h3>
+          <ul>
+            <li>List company and product accounts, with the reason for each entry.</li>
+            <li>Publish its lists openly, so anyone can check or reuse them.</li>
+            <li>Correct or remove an entry on a justified request.</li>
+            <li>Leave every decision to you.</li>
+          </ul>
+        </div>
+        <div class="not">
+          <h3>It does not</h3>
+          <ul>
+            <li>Block anything from your accounts for you, or ask for your passwords.</li>
+            <li>List people because their work "looks generated".</li>
+            <li>Call for contacting, reporting or harassing anyone on the lists.</li>
+            <li>Collect anything about who visits or what they block.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <img src="img/late-shift.webp" alt="" width="2000" height="1333" loading="lazy">
+    <div class="wrap">
+      <div class="text">
+        <h2>Lists are checked by hand</h2>
+        <p class="lede">That takes time, and nobody upstairs pays for it.</p>
+        <div class="actions"><a class="button lit" href="https://ko-fi.com/aurelienmontigny">Support on Ko-fi</a></div>
+      </div>
+    </div>
+    <p class="credit">Late shift, from Backroom Colors, 2020</p>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Web for Humans is made by Aurélien Montigny. Code under the GPL-3.0 licence, photographs © Aurélien Montigny, all rights reserved.</p>
+    <p><a href="block.html">Block</a>, <a href="method.html">method and corrections</a>, <a href="method.html#legal">legal notice</a>, <a href="https://github.com/aurelienmontigny/web-for-humans">code on GitHub</a>, <a href="https://ko-fi.com/aurelienmontigny">support on Ko-fi</a>.</p>
+    <p>This site uses no cookies, no scripts and no trackers, and loads nothing from other sites.</p>
+  </div>
+</footer>
+</body></html>
