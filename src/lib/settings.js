@@ -11,7 +11,7 @@
   };
 
   const HOME_URL = 'https://github.com/aurelienmontigny/AI-blocker';
-  const SUPPORT_URL = HOME_URL + '#support-the-project';
+  const SUPPORT_URL = 'https://ko-fi.com/aurelienmontigny';
 
   const DEFAULTS = {
     enabled: true,

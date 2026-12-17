@@ -34,7 +34,9 @@ Every category can be switched off, and any site can be allowed, from the extens
 
 AI Blocker will stay free. The work that never ends is keeping the rules current: every time a site redesigns its AI feature, a rule has to be found, tested and shipped again. Donations pay for that time.
 
-A donation page is being set up and will be linked here. Until then, you can help by:
+**[Support AI Blocker on Ko-fi](https://ko-fi.com/aurelienmontigny)**
+
+You can also help without spending anything:
 
 - starring the repository, which helps other people find it;
 - [reporting](https://github.com/aurelienmontigny/AI-blocker/issues) an AI feature that is not blocked, or a rule that broke;
