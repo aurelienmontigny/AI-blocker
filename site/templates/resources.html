@@ -1,0 +1,44 @@
+<div class="hero short">
+  <img src="{root}img/amphisbene.webp" alt="{{a.amph}}" width="1100" height="1650" fetchpriority="high">
+  <div class="wrap">
+    <h1>{{r.h1}}</h1>
+    <p class="say">{{r.say}}</p>
+    <div class="actions">
+      <a class="button" href="#creators">{{r.cre_h}}</a>
+      <a class="button" href="#tools">{{r.tool_h}}</a>
+    </div>
+  </div>
+  <p class="credit">{cap:Amphisbène|Les belles Dystopies|2023}</p>
+</div>
+
+<main id="main">
+  <section id="creators">
+    <div class="wrap">
+      <h2>{{r.cre_h}}</h2>
+      <p class="lede text">{{r.cre_lede}}</p>
+{creators}
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <h2>{{r.tool_h}}</h2>
+      <p class="lede text">{{r.tool_lede}}</p>
+{tools}
+      <p class="text after-rows">{{r.tool_lists}}</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>{{r.rule_h}}</h2>
+      <ul class="text plain">
+        <li>{{r.rule1}}</li>
+        <li>{{r.rule2}}</li>
+        <li>{{r.rule3}}</li>
+      </ul>
+      <p class="text">{{r.rule_add}}</p>
+      <p class="credit">{{r.checked}}</p>
+    </div>
+  </section>
+</main>

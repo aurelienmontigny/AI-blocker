@@ -57,6 +57,34 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/block"/>
   </url>
   <url>
+    <loc>https://www.webforhumans.org/resources</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/resources"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/resources"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/resources"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/resources"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/fr/resources</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/resources"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/resources"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/resources"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/resources"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/es/resources</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/resources"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/resources"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/resources"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/resources"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/de/resources</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/resources"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/resources"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/resources"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/resources"/>
+  </url>
+  <url>
     <loc>https://www.webforhumans.org/method</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/method"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/method"/>

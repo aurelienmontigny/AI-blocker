@@ -145,17 +145,27 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
   .nav { animation: nav-in linear both; animation-timeline: scroll(root); animation-range: 0 10rem; }
   @keyframes nav-in { from { background-color: rgba(8, 10, 19, 0); -webkit-backdrop-filter: blur(0); backdrop-filter: blur(0); } }
 }
+@media (max-width: 60rem) {   /* five links and four languages do not fit beside the name: the mark alone leads home */
+  .brand span, .nav li.home { display: none; }
+  .brand { flex: none; }   /* it must not be squeezed by the links */
+  .nav .wrap { flex-wrap: nowrap; gap: .5rem .8rem; }
+  .nav .menus { flex: 1; min-width: 0; flex-wrap: wrap; justify-content: space-between; gap: .1rem .8rem; }
+  .nav ul { row-gap: .15rem; }
+}
 @media (max-width: 44rem) {
   html { scroll-padding-top: 6.25rem; }   /* the bar may take two lines here */
-  .brand span, .nav li.home { display: none; }  /* on a phone the mark is the way home, and the bar fits on one line */
-  .nav .wrap { flex-wrap: nowrap; gap: .5rem .8rem; width: min(100% - 2rem, 68rem); }
-  .nav .menus { flex: 1; flex-wrap: wrap; justify-content: space-between; gap: .1rem .8rem; }
-  .nav ul { flex-wrap: nowrap; gap: .4rem .9rem; }
+  .nav .wrap { width: min(100% - 2rem, 68rem); }
+  .nav ul { column-gap: .9rem; }
   .nav a { font-size: 1.1rem; }
   .nav .langs { gap: .6rem; }
   .nav .langs a { font-size: .95rem; }
   .hero.short .actions { gap: .5rem; }
   .hero.short .button { font-size: 1.2rem; padding: .5em .8em .55em; }
+}
+@media (max-width: 26rem) {   /* the narrowest phones: a little tighter, and the last link may drop to a line of its own */
+  .nav a { font-size: 1.02rem; letter-spacing: .01em; }
+  .nav ul { column-gap: .6rem; }
+  .nav .langs a { font-size: .9rem; }
 }
 
 /* --- accounts: one closed block per platform -------------------------------------------------------- */
@@ -197,3 +207,9 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 .others dt { font-weight: 600; color: #fff; }
 .others dd { margin: .15rem 0 0; }
 .group { margin-top: .9rem; }   /* each group of settings closes with its own line */
+
+/* --- resources: one row per person or tool ---------------------------------------------------------- */
+.links .work { margin-left: .4rem; font-weight: 400; color: var(--fog); }   /* the name of their show, blog or newsletter */
+.tag { display: inline-block; margin-left: .4rem; padding: 0 .35rem; border: 1px solid var(--line); font: 500 .8rem/1.5 var(--display); letter-spacing: .08em; color: rgba(234, 223, 196, .75); vertical-align: .1em; }
+.plain { margin: 0 0 1.1em; padding-left: 1.2rem; }
+.plain li { margin-bottom: .45rem; }

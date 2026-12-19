@@ -1,0 +1,195 @@
+{
+  "_comment": "People and tools linked from the Resources page. One line of description per entry lives in site/i18n (key r.e_<id>). Creators are grouped by the language they publish in, tools by what they are for.",
+  "updated": "2026-12-19",
+  "creatorGroups": [
+    "cre_en",
+    "cre_fr"
+  ],
+  "toolGroups": [
+    "browse",
+    "find",
+    "work",
+    "site",
+    "leave",
+    "local"
+  ],
+  "entries": [
+    {
+      "id": "zitron",
+      "group": "cre_en",
+      "name": "Ed Zitron",
+      "work": "Where's Your Ed At",
+      "url": "https://www.wheresyoured.at/"
+    },
+    {
+      "id": "doctorow",
+      "group": "cre_en",
+      "name": "Cory Doctorow",
+      "work": "Pluralistic",
+      "url": "https://pluralistic.net/"
+    },
+    {
+      "id": "maiht3k",
+      "group": "cre_en",
+      "name": "Emily M. Bender & Alex Hanna",
+      "work": "Mystery AI Hype Theater 3000",
+      "url": "https://www.dair-institute.org/maiht3k/"
+    },
+    {
+      "id": "marx",
+      "group": "cre_en",
+      "name": "Paris Marx",
+      "work": "Tech Won't Save Us",
+      "url": "https://techwontsave.us/"
+    },
+    {
+      "id": "merchant",
+      "group": "cre_en",
+      "name": "Brian Merchant",
+      "work": "Blood in the Machine",
+      "url": "https://www.bloodinthemachine.com/"
+    },
+    {
+      "id": "jordan",
+      "group": "cre_en",
+      "name": "Benn Jordan",
+      "url": "https://www.youtube.com/@BennJordan"
+    },
+    {
+      "id": "brockwell",
+      "group": "cre_en",
+      "name": "Naomi Brockwell",
+      "work": "NBTV",
+      "url": "https://www.nbtv.media/"
+    },
+    {
+      "id": "ploum",
+      "group": "cre_fr",
+      "name": "Ploum",
+      "url": "https://ploum.net/"
+    },
+    {
+      "id": "gee",
+      "group": "cre_fr",
+      "name": "Gee",
+      "work": "Grise Bouille",
+      "url": "https://grisebouille.net/"
+    },
+    {
+      "id": "sebsauvage",
+      "group": "cre_fr",
+      "name": "sebsauvage",
+      "url": "https://sebsauvage.net/links/"
+    },
+    {
+      "id": "derrac",
+      "group": "cre_fr",
+      "name": "Louis Derrac",
+      "url": "https://louisderrac.com/"
+    },
+    {
+      "id": "korben",
+      "group": "cre_fr",
+      "name": "Korben",
+      "url": "https://korben.info/"
+    },
+    {
+      "id": "ublock",
+      "group": "browse",
+      "name": "uBlock Origin",
+      "url": "https://github.com/gorhill/uBlock"
+    },
+    {
+      "id": "ublacklist",
+      "group": "browse",
+      "name": "uBlacklist",
+      "url": "https://github.com/iorate/ublacklist"
+    },
+    {
+      "id": "slopevader",
+      "group": "browse",
+      "name": "Slop Evader",
+      "url": "https://tegabrain.com/Slop-Evader"
+    },
+    {
+      "id": "genai",
+      "group": "browse",
+      "name": "Alerte sur les sites GenAI",
+      "url": "https://next.ink/260035/alerte-sur-les-sites-genai-disponible-sur-safari-et-recense-20-000-sites-aux-contenus-ia/",
+      "tag": "FR"
+    },
+    {
+      "id": "marginalia",
+      "group": "find",
+      "name": "Marginalia Search",
+      "url": "https://marginalia-search.com/"
+    },
+    {
+      "id": "smallweb",
+      "group": "find",
+      "name": "Kagi Small Web",
+      "url": "https://kagi.com/smallweb"
+    },
+    {
+      "id": "glaze",
+      "group": "work",
+      "name": "Glaze",
+      "url": "https://glaze.cs.uchicago.edu/"
+    },
+    {
+      "id": "nightshade",
+      "group": "work",
+      "name": "Nightshade",
+      "url": "https://nightshade.cs.uchicago.edu/whatis.html"
+    },
+    {
+      "id": "anubis",
+      "group": "site",
+      "name": "Anubis",
+      "url": "https://anubis.techaro.lol/"
+    },
+    {
+      "id": "airobots",
+      "group": "site",
+      "name": "ai.robots.txt",
+      "url": "https://github.com/ai-robots-txt/ai.robots.txt"
+    },
+    {
+      "id": "degoogle",
+      "group": "leave",
+      "name": "Dégooglisons Internet",
+      "url": "https://degooglisons-internet.org/fr/",
+      "tag": "FR"
+    },
+    {
+      "id": "privacyguides",
+      "group": "leave",
+      "name": "Privacy Guides",
+      "url": "https://www.privacyguides.org/en/"
+    },
+    {
+      "id": "llamacpp",
+      "group": "local",
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "id": "jan",
+      "group": "local",
+      "name": "Jan",
+      "url": "https://jan.ai/"
+    },
+    {
+      "id": "ollama",
+      "group": "local",
+      "name": "Ollama",
+      "url": "https://ollama.com/"
+    },
+    {
+      "id": "lmstudio",
+      "group": "local",
+      "name": "LM Studio",
+      "url": "https://lmstudio.ai/"
+    }
+  ]
+}

@@ -18,7 +18,7 @@ const PHOTO = 'https://aurelienvpm.com'; // Aurélien's photography site: photo 
 const PRINTS = `${PHOTO}/salons-tirages`;
 const ext = local ? '.html' : ''; // the host serves /block for block.html; linking there directly saves a redirect on every click
 const LANGS = ['en', 'fr', 'es', 'de']; // the first one is served at the root
-const PAGES = [{ id: 'index', key: 'i', nav: 'c.home' }, { id: 'block', key: 'b', nav: 'c.block' }, { id: 'method', key: 'm', nav: 'c.method' }];
+const PAGES = [{ id: 'index', key: 'i', nav: 'c.home' }, { id: 'block', key: 'b', nav: 'c.block' }, { id: 'resources', key: 'r', nav: 'c.resources' }, { id: 'method', key: 'm', nav: 'c.method' }];
 
 const read = (p) => readFileSync(join(root, p), 'utf8');
 const readJson = (p) => JSON.parse(read(p));
@@ -30,6 +30,7 @@ const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k]
 const domains = readJson('src/rules/domains.json');
 const { platforms, accounts } = readJson('data/accounts.json');
 const crawlers = readJson('data/ai-crawlers.json');
+const resources = readJson('data/resources.json');
 const en = readJson('site/i18n/en.json');
 
 // --- public lists (the same for every language) -----------------------------------------------
@@ -78,7 +79,7 @@ const cleanUrl = (lang, page) => `${SITE}/${dir(lang)}${page === 'index' ? '' : 
 for (const lang of LANGS) {
   const strings = lang === 'en' ? en : readJson(`site/i18n/${lang}.json`);
   const rel = lang === LANGS[0] ? '' : '../'; // path back to the site root, so the pages work from any folder
-  const vars = { root: rel, repo: REPO, issues: `${REPO}/issues`, kofi: KOFI, photo: PHOTO, prints: PRINTS, block: `block${ext}`, method: `method${ext}` };
+  const vars = { root: rel, repo: REPO, issues: `${REPO}/issues`, kofi: KOFI, photo: PHOTO, prints: PRINTS, block: `block${ext}`, method: `method${ext}`, resources: `resources${ext}` };
   const t = (key) => {
     let s = strings[key];
     if (s == null) { missing.push(`${lang}: ${key}`); s = en[key] ?? key; }
@@ -109,10 +110,21 @@ ${p.rows.map((a) => `            <tr><td>${esc(a.name)}</td><td><a href="${esc(a
       </details>` : `      <p class="platform waiting">${esc(p.name)} <span>${t('b.acc_checking')}</span></p>`)).join('\n');
   const accountsHtml = `      <div class="platforms">\n${blocks}\n      </div>${shown.length ? '' : `\n      <p class="text">${t('b.acc_empty')}</p>`}`;
 
+  // Resources: creators by the language they publish in (the page's own language first), tools by what they are for.
+  const row = (e) => `          <div><dt><a href="${esc(e.url)}">${esc(e.name)}</a>${e.work ? ` <span class="work">${esc(e.work)}</span>` : ''}${e.tag ? ` <span class="tag">${esc(e.tag)}</span>` : ''}</dt><dd>${t(`r.e_${e.id}`)}</dd></div>`;
+  const group = (g) => `      <div class="text">
+        <h3 class="gap">${t(`r.g_${g}`)}</h3>${en[`r.g_${g}_p`] ? `\n        <p>${t(`r.g_${g}_p`)}</p>` : ''}
+        <dl class="others links">
+${resources.entries.filter((e) => e.group === g).map(row).join('\n')}
+        </dl>
+      </div>`;
+  const creatorsHtml = [...resources.creatorGroups].sort((a, b) => (b === `cre_${lang}`) - (a === `cre_${lang}`)).map(group).join('\n');
+  const toolsHtml = resources.toolGroups.map(group).join('\n');
+
   for (const page of PAGES) {
     const file = page.id === 'index' ? '' : `${page.id}${ext}`;
     const href = (id) => (id === 'index' ? './' : `${id}${ext}`);
-    const body = render(read(`site/templates/${page.id}.html`)).replace('{accounts}', accountsHtml).replace('{sites}', sitesHtml);
+    const body = render(read(`site/templates/${page.id}.html`)).replace('{accounts}', accountsHtml).replace('{sites}', sitesHtml).replace('{creators}', creatorsHtml).replace('{tools}', toolsHtml);
     const alternates = [...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${cleanUrl(l, page.id)}">`),
       `<link rel="alternate" hreflang="x-default" href="${cleanUrl(LANGS[0], page.id)}">`].join('\n');
     const html = `<!doctype html>
@@ -157,6 +169,7 @@ ${body}
   <div class="wrap">
     <ul class="foot">
       <li><a href="${href('block')}">${t('c.block')}</a></li>
+      <li><a href="${href('resources')}">${t('c.resources')}</a></li>
       <li><a href="${href('method')}">${t('f.method')}</a></li>
       <li><a href="${href('method')}#legal">${t('f.legal')}</a></li>
       <li><a href="${REPO}">${t('f.code')}</a></li>
@@ -231,6 +244,6 @@ Disallow: /
 Sitemap: ${SITE}/sitemap.xml
 `);
 
-console.log(`site: ${LANGS.length} languages x ${PAGES.length} pages, ${shown.length} accounts published${draft ? ' (DRAFT, includes unchecked)' : ''}, ${sets.map((s) => `${s.list.length} ${s.id}`).join(', ')}, ${blocked.length} AI crawlers asked to stay out`);
+console.log(`site: ${LANGS.length} languages x ${PAGES.length} pages, ${shown.length} accounts published${draft ? ' (DRAFT, includes unchecked)' : ''}, ${sets.map((s) => `${s.list.length} ${s.id}`).join(', ')}, ${blocked.length} AI crawlers asked to stay out, ${resources.entries.length} resources`);
 if (missing.length) console.log(`warning: ${missing.length} missing translations (English used instead):\n  ${[...new Set(missing)].join('\n  ')}`);
 if (unchecked.length) console.log(`note: ${unchecked.length} accounts are waiting for a human check (set "checked" to a date in data/accounts.json)`);

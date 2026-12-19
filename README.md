@@ -77,7 +77,7 @@ The blocking rules are plain JSON, and `npm run check` validates them.
 
 ## The site and the public lists
 
-`docs/` is the project site (webforhumans.org), in English, French, Spanish and German: a home page, a Block page with lists of accounts and websites, and a Method page with the inclusion rules. It is plain HTML with no scripts.
+`docs/` is the project site (webforhumans.org), in English, French, Spanish and German: a home page, a Block page with lists of accounts and websites, a Resources page with creators and tools (`data/resources.json`), and a Method page with the inclusion rules. It is plain HTML with no scripts.
 
 The pages in `docs/` are generated. Edit the sources instead, then rebuild:
 
