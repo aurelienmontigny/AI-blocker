@@ -4,13 +4,18 @@
   <meta charset="utf-8">
   <title>Blocked by Web for Humans</title>
   <style>
-    :root { color-scheme: light dark; }
-    body { display: grid; place-items: center; min-height: 100vh; margin: 0; font: 15px/1.5 system-ui, sans-serif; text-align: center; }
-    main { max-width: 420px; padding: 24px; }
-    img { width: 64px; height: 64px; }
-    .support { margin-top: 28px; font-size: 13px; opacity: .75; }
+    :root { color-scheme: dark; }
+    body { display: grid; place-items: center; min-height: 100vh; margin: 0; background: #080a13; color: #eadfc4; font: 16px/1.55 system-ui, sans-serif; text-align: center; }
+    main { max-width: 440px; padding: 24px; }
+    img { width: 96px; height: 96px; }
+    h1 { margin: .5em 0 .3em; font-size: 2rem; font-weight: 300; color: #ffb81f; }
+    p { margin: 0 0 1.4em; }
+    .support { margin: 34px 0 0; font-size: 13px; opacity: .7; }
     a { color: inherit; }
-    button { font: inherit; padding: 6px 14px; margin: 4px; cursor: pointer; }
+    button { font: inherit; padding: .55em 1.2em; margin: 4px; cursor: pointer; background: none; color: #ffb81f; border: 1px solid #ffb81f; }
+    #back { background: #ffb81f; color: #080a13; }
+    button:hover { background: #fff; border-color: #fff; color: #080a13; }
+    :focus-visible { outline: 2px solid #3cc4ee; outline-offset: 3px; }
   </style>
 </head>
 <body>
@@ -20,7 +25,7 @@
     <p>Web for Humans stopped this page from loading. You can allow the site in the settings.</p>
     <button id="back" type="button">Go back</button>
     <button id="options" type="button">Settings</button>
-    <p class="support"><a id="support" target="_blank" rel="noopener">Support Web for Humans's development</a></p>
+    <p class="support"><a id="support" target="_blank" rel="noopener">Support the development of Web for Humans</a></p>
   </main>
   <script src="../lib/settings.js"></script>
   <script src="blocked.js"></script>

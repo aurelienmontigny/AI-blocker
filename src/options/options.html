@@ -4,11 +4,17 @@
   <meta charset="utf-8">
   <title>Web for Humans settings</title>
   <style>
-    :root { color-scheme: light dark; }
-    body { max-width: 560px; margin: 40px auto; padding: 0 16px; font: 14px/1.5 system-ui, sans-serif; }
-    textarea { width: 100%; min-height: 160px; box-sizing: border-box; font: 13px/1.5 ui-monospace, monospace; padding: 8px; }
-    button { font: inherit; padding: 6px 14px; margin-top: 8px; }
-    #status { margin-left: 8px; opacity: .7; }
+    :root { color-scheme: dark; }
+    html { background: #080a13; }
+    body { max-width: 560px; margin: 40px auto; padding: 0 16px; color: #eadfc4; font: 15px/1.55 system-ui, sans-serif; }
+    h1 { font-size: 2.2rem; font-weight: 300; color: #ffb81f; margin: 0 0 .6em; }
+    h2 { font-size: 1.15rem; font-weight: 600; color: #fff; margin: 2em 0 .3em; }
+    a { color: #ffb81f; }
+    textarea { width: 100%; min-height: 160px; box-sizing: border-box; font: 13px/1.5 ui-monospace, monospace; padding: 8px; background: #11142a; color: #eadfc4; border: 1px solid rgba(234, 223, 196, .25); }
+    button { font: inherit; padding: .45em 1.2em; margin-top: 8px; cursor: pointer; background: #ffb81f; color: #080a13; border: 1px solid #ffb81f; }
+    button:hover { background: #fff; border-color: #fff; }
+    :focus-visible { outline: 2px solid #3cc4ee; outline-offset: 3px; }
+    #status { margin-left: 10px; opacity: .8; }
   </style>
 </head>
 <body>
@@ -19,6 +25,8 @@
   <button id="save" type="button">Save</button><span id="status" role="status"></span>
   <h2>Support the project</h2>
   <p>Web for Humans is free, open source and a work in progress. Keeping the blocking rules up to date takes regular work. <a id="support" target="_blank" rel="noopener">Support it on Ko-fi</a>.</p>
+  <h2>More ways to block AI</h2>
+  <p>Lists of AI accounts and sites to block, and the settings that switch AI off in your browser and search engine, are on <a id="home" target="_blank" rel="noopener">webforhumans.org</a>.</p>
   <script src="../lib/settings.js"></script>
   <script src="options.js"></script>
 </body>

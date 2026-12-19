@@ -71,7 +71,8 @@ api.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
   if (message?.type === 'report' && sender.tab?.id != null) {
     const text = message.count > 0 ? String(Math.min(message.count, 999)) : '';
-    api.action.setBadgeBackgroundColor({ color: '#c0392b', tabId: sender.tab.id });
+    api.action.setBadgeBackgroundColor({ color: '#ffb81f', tabId: sender.tab.id });
+    api.action.setBadgeTextColor?.({ color: '#080a13', tabId: sender.tab.id });
     api.action.setBadgeText({ text, tabId: sender.tab.id });
   }
   return false;
