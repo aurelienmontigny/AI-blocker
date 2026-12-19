@@ -1,14 +1,14 @@
-# Publishing Web for Humans 0.1.0
+# Publishing Web for Humans 0.1.1
 
-Everything needed to submit version 0.1.0 to the Chrome Web Store and to Firefox Add-ons:
+Everything needed to submit version 0.1.1 to the Chrome Web Store and to Firefox Add-ons:
 the files, each step in order, and the text to paste into every field.
 
 ## Files
 
 | File | Use |
 | --- | --- |
-| `release/web-for-humans-chrome-0.1.0.zip` | Chrome Web Store upload |
-| `release/web-for-humans-firefox-0.1.0.zip` | Firefox Add-ons upload |
+| `release/web-for-humans-chrome-0.1.1.zip` | Chrome Web Store upload |
+| `release/web-for-humans-firefox-0.1.1.zip` | Firefox Add-ons upload |
 | `store/icon-128.png` | Chrome: store icon |
 | `store/screenshot-1-popup.png` | Both stores, screenshot 1 |
 | `store/screenshot-2-search.png` | Both stores, screenshot 2 (an illustration, not a capture) |
@@ -26,7 +26,7 @@ a search page, at 1280x800, can replace it later.
 ## How this release was checked
 
 - Chrome package: loaded in headless Chrome for Testing 158 and run through
-  `scripts/test-chrome.py` (36 checks, all passing on 17 December 2026).
+  `scripts/test-chrome.py` (36 checks, all passing on 19 December 2026).
 - Firefox package: `web-ext lint` reports 0 errors and 1 warning about Firefox for Android,
   which this version does not target. It has not been run in Firefox by the test, so do the
   two minute check below before submitting.
@@ -36,7 +36,7 @@ a search page, at 1280x800, can replace it later.
 ## Step 0: two minute check in Firefox
 
 1. Open `about:debugging#/runtime/this-firefox`.
-2. Click "Load Temporary Add-on..." and choose `release/web-for-humans-firefox-0.1.0.zip`.
+2. Click "Load Temporary Add-on..." and choose `release/web-for-humans-firefox-0.1.1.zip`.
 3. Open `https://chatgpt.com`. The amber page "This AI tool is blocked" appears.
 4. Search Google for `how does photosynthesis work`. No AI Overview, no "AI Mode" tab.
 5. Click the toolbar icon. The popup opens. Untick "AI tool websites", reload chatgpt.com:
@@ -69,7 +69,12 @@ If one of these fails, stop and fix it before submitting. The same check works i
 ### B. Upload
 
 1. Dashboard, "Add new item".
-2. "Choose file": `release/web-for-humans-chrome-0.1.0.zip`, then "Upload".
+2. "Choose file": `release/web-for-humans-chrome-0.1.1.zip`, then "Upload".
+
+If version 0.1.0 was already uploaded (as a draft or in review), do not add a new item: open the
+existing one, go to "Package", click "Upload new package" and choose the 0.1.1 zip. The texts you
+entered stay. On the "Store listing" tab, replace the store icon, the four screenshots and the two
+promo tiles with the files now in `store/`, which carry the new logo.
 
 ### C. Store listing tab
 
@@ -206,7 +211,8 @@ No account or setup needed.
 1. Open https://addons.mozilla.org/developers/ and click "Submit Your First Add-on".
 2. Accept the distribution agreement if asked.
 3. "How to distribute this version": choose "On this site", then "Continue".
-4. "Select a file": `release/web-for-humans-firefox-0.1.0.zip`.
+4. "Select a file": `release/web-for-humans-firefox-0.1.1.zip`.
+   If 0.1.0 was already submitted there, use "Upload New Version" on the add-on's page instead of a new submission.
 5. Validation: expect 0 errors and 1 warning about Firefox for Android. The warning is harmless.
 6. Compatibility: keep "Firefox" ticked, leave "Firefox for Android" unticked. "Continue".
 7. Source code question: answer No. The package contains no minified, bundled or

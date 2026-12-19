@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Web for Humans: AI Blocker",
   "short_name": "Web for Humans",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Blocks AI features in sites, AI tool websites, calls to AI APIs and content labelled as made with AI.",
   "homepage_url": "https://www.webforhumans.org/",
   "icons": {
