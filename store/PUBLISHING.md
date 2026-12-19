@@ -10,6 +10,7 @@ the files, each step in order, and the text to paste into every field.
 | `release/web-for-humans-chrome-0.1.1.zip` | Chrome Web Store upload |
 | `release/web-for-humans-firefox-0.1.1.zip` | Firefox Add-ons upload |
 | `store/icon-128.png` | Chrome: store icon |
+| `store/icon-firefox-128.png` | Firefox: add-on icon, edge to edge (`store/icon-512.png` is the same, larger) |
 | `store/screenshot-1-popup.png` | Both stores, screenshot 1 |
 | `store/screenshot-2-search.png` | Both stores, screenshot 2 (an illustration, not a capture) |
 | `store/screenshot-3-blocked-page.png` | Both stores, screenshot 3 |
@@ -261,7 +262,7 @@ Click "Submit Version".
 
 ### D. After submitting, on the add-on's page in the Developer Hub
 
-- "Edit Product Page", Images: add the four screenshots.
+- "Edit Product Page", Images: set the icon to `store/icon-firefox-128.png` (the same mark, without the empty margin Chrome asks for) and add the four screenshots.
 - "Edit Product Page", Additional details: Homepage `https://www.webforhumans.org/`,
   Contributions URL `https://ko-fi.com/aurelienmontigny`.
 
