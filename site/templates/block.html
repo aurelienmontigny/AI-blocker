@@ -45,6 +45,13 @@
         <p>{{b.ub_one}}</p>
         <h3>{{b.net_h}}</h3>
         <p>{{b.net_p}}</p>
+        <h3 class="gap">{{b.oth_h}}</h3>
+        <p>{{b.oth_p}}</p>
+        <dl class="others">
+          <div><dt>EasyList – AI Widgets</dt><dd>{{b.oth_easy}}</dd></div>
+          <div><dt><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">Huge AI Blocklist</a></dt><dd>{{b.oth_huge}}</dd></div>
+          <div><dt><a href="https://github.com/Stevoisiak/Stevos-AI-Blocklist">Stevo's AI Blocklist</a></dt><dd>{{b.oth_stevo}}</dd></div>
+        </dl>
       </div>
     </div>
   </section>
@@ -54,62 +61,114 @@
       <h2>{{b.cfg_h}}</h2>
       <p class="lede text">{{b.cfg_lede}}</p>
 
-      <details>
-        <summary>Google Search <span>{{b.g_s}}</span></summary>
-        <div class="inside">
-          <h3>{{b.g_h1}}</h3>
-          <ol>
-            <li>{{b.g_1}}</li>
-            <li>{{b.g_2}}</li>
-          </ol>
-          <h3>{{b.g_h2}}</h3>
-          <p>{{b.g_p}}</p>
-          <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
-          <p>{{b.g_chrome}}</p>
-        </div>
-      </details>
-      <details>
-        <summary>DuckDuckGo <span>{{b.d_s}}</span></summary>
-        <div class="inside">
-          <h3>{{b.d_h1}}</h3>
-          <p>{{b.d_p}}</p>
-          <h3>{{b.d_h2}}</h3>
-          <ol>
-            <li>{{b.d_1}}</li>
-            <li>{{b.d_2}}</li>
-            <li>{{b.d_3}}</li>
-          </ol>
-        </div>
-      </details>
-      <details>
-        <summary>Firefox <span>{{b.f_s}}</span></summary>
-        <div class="inside">
-          <ol>
-            <li>{{b.f_1}}</li>
-            <li>{{b.f_2}}</li>
-            <li>{{b.f_3}}</li>
-          </ol>
-          <p>{{b.f_p}}</p>
-        </div>
-      </details>
-      <details>
-        <summary>Chrome <span>{{b.c_s}}</span></summary>
-        <div class="inside">
-          <ol>
-            <li>{{b.c_1}}</li>
-            <li>{{b.c_2}}</li>
-            <li>{{b.c_3}}</li>
-          </ol>
-          <p>{{b.c_p}}</p>
-        </div>
-      </details>
-      <details>
-        <summary>Bing <span>{{b.bi_s}}</span></summary>
-        <div class="inside">
-          <p>{{b.bi_p}}</p>
-        </div>
-      </details>
-      <p class="credit">{{b.checked}}</p>
+      <h3 class="gap">{{b.cfg_g1}}</h3>
+      <div class="group">
+        <details>
+          <summary>Google Search <span>{{b.g_s}}</span></summary>
+          <div class="inside">
+            <h3>{{b.g_h1}}</h3>
+            <ol>
+              <li>{{b.g_1}}</li>
+              <li>{{b.g_2}}</li>
+            </ol>
+            <h3>{{b.g_h2}}</h3>
+            <p>{{b.g_p}}</p>
+            <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
+            <p>{{b.g_chrome}}</p>
+          </div>
+        </details>
+        <details>
+          <summary>DuckDuckGo <span>{{b.d_s}}</span></summary>
+          <div class="inside">
+            <h3>{{b.d_h1}}</h3>
+            <p>{{b.d_p}}</p>
+            <h3>{{b.d_h2}}</h3>
+            <ol>
+              <li>{{b.d_1}}</li>
+              <li>{{b.d_2}}</li>
+              <li>{{b.d_3}}</li>
+            </ol>
+          </div>
+        </details>
+        <details>
+          <summary>Firefox <span>{{b.f_s}}</span></summary>
+          <div class="inside">
+            <ol>
+              <li>{{b.f_1}}</li>
+              <li>{{b.f_2}}</li>
+              <li>{{b.f_3}}</li>
+            </ol>
+            <p>{{b.f_p}}</p>
+          </div>
+        </details>
+        <details>
+          <summary>Chrome <span>{{b.c_s}}</span></summary>
+          <div class="inside">
+            <ol>
+              <li>{{b.c_1}}</li>
+              <li>{{b.c_2}}</li>
+              <li>{{b.c_3}}</li>
+            </ol>
+            <p>{{b.c_p}}</p>
+          </div>
+        </details>
+        <details>
+          <summary>Bing <span>{{b.bi_s}}</span></summary>
+          <div class="inside">
+            <p>{{b.bi_p}}</p>
+          </div>
+        </details>
+        <p class="credit">{{b.checked}}</p>
+      </div>
+
+      <h3 class="gap">{{b.cfg_g2}}</h3>
+      <p class="text">{{b.cfg_g2_p}}</p>
+      <div class="group">
+        <details>
+          <summary>Pinterest <span>{{b.pi_s}}</span></summary>
+          <div class="inside">
+            <h3>{{b.pi_h1}}</h3>
+            <ol>
+              <li>{{b.pi_1}}</li>
+              <li>{{b.pi_2}}</li>
+              <li>{{b.pi_3}}</li>
+            </ol>
+            <h3>{{b.pi_h2}}</h3>
+            <p>{{b.pi_p}}</p>
+            <p>{{b.pi_note}}</p>
+          </div>
+        </details>
+        <details>
+          <summary>ArtStation <span>{{b.as_s}}</span></summary>
+          <div class="inside">
+            <p>{{b.as_p}}</p>
+            <ol>
+              <li>{{b.as_1}}</li>
+              <li>{{b.as_2}}</li>
+              <li>{{b.as_3}}</li>
+            </ol>
+            <p>{{b.as_note}}</p>
+          </div>
+        </details>
+        <details>
+          <summary>pixiv <span>{{b.px_s}}</span></summary>
+          <div class="inside">
+            <ol>
+              <li>{{b.px_1}}</li>
+              <li>{{b.px_2}}</li>
+            </ol>
+            <p>{{b.px_p}}</p>
+          </div>
+        </details>
+        <details>
+          <summary>Deezer <span>{{b.dz_s}}</span></summary>
+          <div class="inside">
+            <p>{{b.dz_p1}}</p>
+            <p>{{b.dz_p2}}</p>
+          </div>
+        </details>
+        <p class="credit">{{b.checked2}}</p>
+      </div>
     </div>
   </section>
 

@@ -25,7 +25,7 @@
 <link rel="preload" href="../fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=3b41b924">
+<link rel="stylesheet" href="../style.css?v=7497a06d">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
@@ -210,6 +210,13 @@
         <p>Plus rapide : la <a href='https://github.com/aurelienmontigny/web-for-humans#subscribe-to-the-lists'>page GitHub du projet</a> propose un lien « Subscribe » pour chaque liste. uBlock Origin ne réagit à ces liens que sur quelques sites, dont GitHub.</p>
         <h3>Sur tout un réseau</h3>
         <p>Pi-hole, AdGuard Home et la plupart des DNS filtrants acceptent les versions hosts ou domaines seuls.</p>
+        <h3 class="gap">Des listes faites par d'autres</h3>
+        <p>Pour ce que les nôtres ne couvrent pas. Nous n'avons pas écrit ces listes et nous ne les vérifions pas : leurs auteurs décident de ce qui y entre, et c'est à eux qu'il faut signaler une erreur.</p>
+        <dl class="others">
+          <div><dt>EasyList – AI Widgets</dt><dd>Déjà présente dans uBlock Origin, mais désactivée. Dans son tableau de bord, ouvrez Listes de filtres, cherchez-la dans la rubrique des nuisances (Annoyances) et cochez-la. Elle masque les encarts « demander à l'IA » et les résumés par IA que les sites ajoutent à leurs propres pages.</dd></div>
+          <div><dt><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">Huge AI Blocklist</a></dt><dd>Une liste tenue par laylavish et des bénévoles : plus d'un millier de sites qui publient des images générées, retirés des résultats d'images de Google, Bing et DuckDuckGo. Pour uBlock Origin et uBlacklist. Sa page propose un lien d'abonnement en un clic.</dd></div>
+          <div><dt><a href="https://github.com/Stevoisiak/Stevos-AI-Blocklist">Stevo's AI Blocklist</a></dt><dd>Masque les fonctions IA intégrées aux grands sites, comme les résumés de YouTube, les résumés d'avis d'Amazon, Reddit Answers ou les boutons Grok, ainsi que les publications que ces sites signalent comme générées par IA. Pour uBlock Origin et AdGuard.</dd></div>
+        </dl>
       </div>
     </div>
   </section>
@@ -219,62 +226,114 @@
       <h2>Les réglages qui existent déjà</h2>
       <p class="lede text">Aucune extension nécessaire pour ceux-ci. Ils ne sont simplement pas mis en avant. Les noms de menus sont donnés en anglais : votre navigateur les affiche dans votre langue, et ils changent un peu selon les versions.</p>
 
-      <details>
-        <summary>Google Search <span>Obtenir des résultats sans l'Aperçu IA</span></summary>
-        <div class="inside">
-          <h3>Pour une recherche</h3>
-          <ol>
-            <li>Lancez votre recherche comme d'habitude.</li>
-            <li>Dans la rangée d'onglets sous le champ de recherche, choisissez <strong>Web</strong>. Il est parfois rangé sous <strong>Plus</strong>.</li>
-          </ol>
-          <h3>Pour toutes les recherches</h3>
-          <p>L'onglet Web ajoute simplement <code>udm=14</code> à l'adresse. Faites-le faire à votre navigateur à chaque fois en ajoutant un moteur de recherche avec cette adresse, puis en le définissant par défaut :</p>
-          <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
-          <p>Dans Chrome : Paramètres, Moteur de recherche, Gérer les moteurs de recherche et la recherche sur les sites, Ajouter.</p>
-        </div>
-      </details>
-      <details>
-        <summary>DuckDuckGo <span>Il existe une version sans aucune IA</span></summary>
-        <div class="inside">
-          <h3>La voie rapide</h3>
-          <p>Cherchez depuis <a href='https://noai.duckduckgo.com'>noai.duckduckgo.com</a>. Même moteur, toutes les fonctions IA coupées, et les images générées par IA filtrées des résultats d'images.</p>
-          <h3>Ou choisissez ce que vous coupez</h3>
-          <ol>
-            <li>Ouvrez le menu en haut à droite et choisissez <strong>Settings</strong>.</li>
-            <li>Ouvrez <strong>AI Features</strong>.</li>
-            <li>Réglez <strong>Search Assist</strong> sur <strong>Never</strong>, désactivez <strong>Duck.ai</strong>, et activez <strong>Hide AI-Generated Images</strong>.</li>
-          </ol>
-        </div>
-      </details>
-      <details>
-        <summary>Firefox <span>Un seul interrupteur pour les fonctions IA du navigateur</span></summary>
-        <div class="inside">
-          <ol>
-            <li>Ouvrez <strong>Settings</strong>.</li>
-            <li>Choisissez <strong>AI Controls</strong> à gauche.</li>
-            <li>Activez <strong>Block AI enhancements</strong>.</li>
-          </ol>
-          <p>Cela couvre le chatbot de la barre latérale, les aperçus de liens, les suggestions de groupes d'onglets et les fonctions IA que Firefox ajoutera ensuite. Il faut Firefox 148 ou plus récent, sur ordinateur.</p>
-        </div>
-      </details>
-      <details>
-        <summary>Chrome <span>Pas d'interrupteur général : il faut trois arrêts</span></summary>
-        <div class="inside">
-          <ol>
-            <li>Ouvrez <strong>Settings</strong>, puis <strong>AI innovations</strong>, puis <strong>Gemini in Chrome</strong>, et désactivez chaque option, y compris celle qui partage l'onglet en cours.</li>
-            <li>Toujours dans les paramètres, ouvrez <strong>System</strong> et désactivez <strong>On-device AI</strong>. Cela supprime aussi le modèle d'IA que Chrome a téléchargé sur votre ordinateur.</li>
-            <li>Faites un clic droit sur la barre d'adresse et décochez <strong>Always show AI Mode shortcuts</strong>.</li>
-          </ol>
-          <p>Certaines de ces options n'apparaissent que là où Google a déployé la fonction.</p>
-        </div>
-      </details>
-      <details>
-        <summary>Bing <span>Aucun réglage à notre connaissance</span></summary>
-        <div class="inside">
-          <p>Nous n'avons pas trouvé de réglage qui retire l'aperçu IA de Bing. C'est l'un des cas pour lesquels l'<a href='./#extension'>extension</a> existe. Si vous en connaissez un, <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>dites-le-nous</a>.</p>
-        </div>
-      </details>
-      <p class="credit">Étapes vérifiées pour la dernière fois en décembre 2026.</p>
+      <h3 class="gap">Moteurs de recherche et navigateurs</h3>
+      <div class="group">
+        <details>
+          <summary>Google Search <span>Obtenir des résultats sans l'Aperçu IA</span></summary>
+          <div class="inside">
+            <h3>Pour une recherche</h3>
+            <ol>
+              <li>Lancez votre recherche comme d'habitude.</li>
+              <li>Dans la rangée d'onglets sous le champ de recherche, choisissez <strong>Web</strong>. Il est parfois rangé sous <strong>Plus</strong>.</li>
+            </ol>
+            <h3>Pour toutes les recherches</h3>
+            <p>L'onglet Web ajoute simplement <code>udm=14</code> à l'adresse. Faites-le faire à votre navigateur à chaque fois en ajoutant un moteur de recherche avec cette adresse, puis en le définissant par défaut :</p>
+            <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
+            <p>Dans Chrome : Paramètres, Moteur de recherche, Gérer les moteurs de recherche et la recherche sur les sites, Ajouter.</p>
+          </div>
+        </details>
+        <details>
+          <summary>DuckDuckGo <span>Il existe une version sans aucune IA</span></summary>
+          <div class="inside">
+            <h3>La voie rapide</h3>
+            <p>Cherchez depuis <a href='https://noai.duckduckgo.com'>noai.duckduckgo.com</a>. Même moteur, toutes les fonctions IA coupées, et les images générées par IA filtrées des résultats d'images.</p>
+            <h3>Ou choisissez ce que vous coupez</h3>
+            <ol>
+              <li>Ouvrez le menu en haut à droite et choisissez <strong>Settings</strong>.</li>
+              <li>Ouvrez <strong>AI Features</strong>.</li>
+              <li>Réglez <strong>Search Assist</strong> sur <strong>Never</strong>, désactivez <strong>Duck.ai</strong>, et activez <strong>Hide AI-Generated Images</strong>.</li>
+            </ol>
+          </div>
+        </details>
+        <details>
+          <summary>Firefox <span>Un seul interrupteur pour les fonctions IA du navigateur</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Ouvrez <strong>Settings</strong>.</li>
+              <li>Choisissez <strong>AI Controls</strong> à gauche.</li>
+              <li>Activez <strong>Block AI enhancements</strong>.</li>
+            </ol>
+            <p>Cela couvre le chatbot de la barre latérale, les aperçus de liens, les suggestions de groupes d'onglets et les fonctions IA que Firefox ajoutera ensuite. Il faut Firefox 148 ou plus récent, sur ordinateur.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Chrome <span>Pas d'interrupteur général : il faut trois arrêts</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Ouvrez <strong>Settings</strong>, puis <strong>AI innovations</strong>, puis <strong>Gemini in Chrome</strong>, et désactivez chaque option, y compris celle qui partage l'onglet en cours.</li>
+              <li>Toujours dans les paramètres, ouvrez <strong>System</strong> et désactivez <strong>On-device AI</strong>. Cela supprime aussi le modèle d'IA que Chrome a téléchargé sur votre ordinateur.</li>
+              <li>Faites un clic droit sur la barre d'adresse et décochez <strong>Always show AI Mode shortcuts</strong>.</li>
+            </ol>
+            <p>Certaines de ces options n'apparaissent que là où Google a déployé la fonction.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Bing <span>Aucun réglage à notre connaissance</span></summary>
+          <div class="inside">
+            <p>Nous n'avons pas trouvé de réglage qui retire l'aperçu IA de Bing. C'est l'un des cas pour lesquels l'<a href='./#extension'>extension</a> existe. Si vous en connaissez un, <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>dites-le-nous</a>.</p>
+          </div>
+        </details>
+        <p class="credit">Étapes vérifiées pour la dernière fois en décembre 2026.</p>
+      </div>
+
+      <h3 class="gap">Art et musique</h3>
+      <p class="text">Ces réglages ne vont pas plus loin que les étiquettes de chaque plateforme : ce que les auteurs déclarent, ou ce que la plateforme détecte. Attendez-vous à moins d'IA, pas à zéro. Pinterest est cité dans sa version française ; pour ArtStation et pixiv, les noms sont ceux de l'interface anglaise.</p>
+      <div class="group">
+        <details>
+          <summary>Pinterest <span>Moins d'Épingles IA, catégorie par catégorie</span></summary>
+          <div class="inside">
+            <h3>Dans vos réglages</h3>
+            <ol>
+              <li>Sur le web, ouvrez le menu d'options en bas à gauche de l'écran. Dans l'application, touchez votre photo de profil, puis l'icône d'options en haut à droite.</li>
+              <li>Choisissez <strong>Affinez vos recommandations</strong>.</li>
+              <li>Ouvrez l'onglet <strong>Contenu de l'IA</strong> et désactivez les catégories où vous voulez moins d'Épingles générées. Désactiver <strong>Afficher les contenus IA</strong> les coupe toutes d'un coup.</li>
+            </ol>
+            <h3>Depuis une Épingle</h3>
+            <p>Sur une Épingle de votre fil, ouvrez le menu à trois points en bas à droite et choisissez de voir moins d'Épingles IA. L'option n'apparaît que sur les Épingles des catégories couvertes par Pinterest, comme l'art, la beauté, la mode et la décoration.</p>
+            <p>Pinterest montre moins de ces Épingles. Il ne les retire pas.</p>
+          </div>
+        </details>
+        <details>
+          <summary>ArtStation <span>Déjà activé, sauf si vous l'avez changé</span></summary>
+          <div class="inside">
+            <p>Depuis novembre 2026, ArtStation masque par défaut, pour tout le monde, les œuvres déclarées comme IA générative. Pour le vérifier, ou le remettre :</p>
+            <ol>
+              <li>Sur la page d'accueil ou dans Artwork Search, ouvrez <strong>Filters</strong>.</li>
+              <li>Sous <strong>Hide generative AI content</strong>, gardez <strong>Hide AI-generated content</strong>. Ce choix masque aussi les œuvres qui mêlent IA et autres méthodes.</li>
+              <li>Laissez <strong>Potentially AI-generated Tolerance</strong> sur <strong>Strict</strong>. Ce curseur concerne les œuvres que personne n'a déclarées, et les masque dès que quelques signaux pointent vers l'IA.</li>
+            </ol>
+            <p>Ce second filtre s'appuie sur les signalements d'autres utilisateurs : il peut laisser passer une œuvre générée, ou masquer celle d'un humain.</p>
+          </div>
+        </details>
+        <details>
+          <summary>pixiv <span>Un réglage pour afficher moins d'œuvres générées par IA</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Connectez-vous et ouvrez les réglages de votre compte.</li>
+              <li>Sous <strong>AI-generated work</strong>, choisissez <strong>Display fewer</strong>.</li>
+            </ol>
+            <p>Le réglage s'applique aux résultats de recherche et aux autres pages principales de pixiv. Les options de recherche, sur une page de résultats, proposent le même choix. Les deux reposent sur ce que les auteurs déclarent en publiant.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Deezer <span>Un interrupteur annoncé pour la fin 2026</span></summary>
+          <div class="inside">
+            <p>En octobre 2026, Deezer a annoncé un interrupteur qui retire des résultats de recherche les titres et albums entièrement générés par IA, ainsi que leurs artistes, pour tous les utilisateurs avant la fin 2026. Nous ne l'avons pas encore vu sur un compte. Cherchez-le dans les réglages de l'application, et <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>dites-nous</a> où vous le trouvez.</p>
+            <p>Avec ou sans lui, Deezer étiquette déjà la musique qu'il détecte comme entièrement générée par IA et la tient à l'écart de ses recommandations et de ses playlists éditoriales.</p>
+          </div>
+        </details>
+        <p class="credit">D'après les pages d'aide et les annonces de chaque plateforme, décembre 2026.</p>
+      </div>
     </div>
   </section>
 

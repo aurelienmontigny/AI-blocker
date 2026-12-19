@@ -190,3 +190,10 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 /* On a narrow screen the text of a band sits on the photograph itself: darken all of it, not only the left */
 @media (max-width: 52rem) { .band::after { background: linear-gradient(rgba(8, 10, 19, .9), rgba(8, 10, 19, .84)); } }
 @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+
+/* --- block: lists kept by other people, and settings in groups ---------------------------------------- */
+.others { margin: .6rem 0 0; }
+.others div { border-top: 1px solid var(--line); padding: .8rem 0; }
+.others dt { font-weight: 600; color: #fff; }
+.others dd { margin: .15rem 0 0; }
+.group { margin-top: .9rem; }   /* each group of settings closes with its own line */

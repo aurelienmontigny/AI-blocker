@@ -25,7 +25,7 @@
 <link rel="preload" href="../fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=3b41b924">
+<link rel="stylesheet" href="../style.css?v=7497a06d">
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -210,6 +210,13 @@
         <p>Schneller: Auf der <a href='https://github.com/aurelienmontigny/web-for-humans#subscribe-to-the-lists'>GitHub-Seite des Projekts</a> gibt es für jede Liste einen „Subscribe“-Link. uBlock Origin reagiert auf solche Links nur auf wenigen Websites, GitHub gehört dazu.</p>
         <h3>Für ein ganzes Netzwerk</h3>
         <p>Pi-hole, AdGuard Home und die meisten filternden DNS-Dienste akzeptieren die hosts-Version oder die reine Domainliste.</p>
+        <h3 class="gap">Listen von anderen</h3>
+        <p>Für das, was unsere nicht abdecken. Wir haben diese Listen nicht geschrieben und prüfen sie nicht: Ihre Autoren entscheiden, was hineinkommt, und Fehler meldest du ihnen.</p>
+        <dl class="others">
+          <div><dt>EasyList – AI Widgets</dt><dd>Steckt schon in uBlock Origin, ist aber ausgeschaltet. Öffne im Dashboard die Filterlisten, suche sie im Abschnitt für Belästigungen (Annoyances) und setze den Haken. Sie blendet die „Frag die KI“-Kästen und KI-Zusammenfassungen aus, die Websites in ihre eigenen Seiten einbauen.</dd></div>
+          <div><dt><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">Huge AI Blocklist</a></dt><dd>Eine Liste, die laylavish mit Freiwilligen pflegt: mehr als tausend Websites, die generierte Bilder veröffentlichen, entfernt aus den Bildergebnissen von Google, Bing und DuckDuckGo. Für uBlock Origin und uBlacklist. Auf ihrer Seite gibt es einen Ein-Klick-Link zum Abonnieren.</dd></div>
+          <div><dt><a href="https://github.com/Stevoisiak/Stevos-AI-Blocklist">Stevo's AI Blocklist</a></dt><dd>Blendet die KI-Funktionen aus, die große Websites eingebaut haben, etwa YouTube-Zusammenfassungen, Amazons Rezensionszusammenfassungen, Reddit Answers oder Grok-Schaltflächen, außerdem Beiträge, die diese Websites als KI-generiert kennzeichnen. Für uBlock Origin und AdGuard.</dd></div>
+        </dl>
       </div>
     </div>
   </section>
@@ -219,62 +226,114 @@
       <h2>Einstellungen, die es schon gibt</h2>
       <p class="lede text">Dafür braucht es keine Erweiterung. Sie werden nur nicht beworben. Die Menünamen stehen hier auf Englisch: Dein Browser zeigt sie in deiner Sprache, und sie ändern sich von Version zu Version etwas.</p>
 
-      <details>
-        <summary>Google Search <span>Ergebnisse ohne die KI-Übersicht</span></summary>
-        <div class="inside">
-          <h3>Für eine Suche</h3>
-          <ol>
-            <li>Suche wie gewohnt.</li>
-            <li>Wähle in der Reihe der Tabs unter dem Suchfeld <strong>Web</strong>. Manchmal steckt er unter <strong>Mehr</strong>.</li>
-          </ol>
-          <h3>Für jede Suche</h3>
-          <p>Der Tab Web hängt lediglich <code>udm=14</code> an die Adresse an. Lass das deinen Browser jedes Mal tun, indem du eine Suchmaschine mit dieser Adresse hinzufügst und als Standard festlegst:</p>
-          <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
-          <p>In Chrome: Einstellungen, Suchmaschine, Suchmaschinen und Websitesuche verwalten, Hinzufügen.</p>
-        </div>
-      </details>
-      <details>
-        <summary>DuckDuckGo <span>Es gibt eine Version ganz ohne KI</span></summary>
-        <div class="inside">
-          <h3>Der schnelle Weg</h3>
-          <p>Suche über <a href='https://noai.duckduckgo.com'>noai.duckduckgo.com</a>. Dieselbe Suche, alle KI-Funktionen aus, und KI-generierte Bilder aus den Bildergebnissen gefiltert.</p>
-          <h3>Oder wähle, was du abschaltest</h3>
-          <ol>
-            <li>Öffne das Menü oben rechts und wähle <strong>Settings</strong>.</li>
-            <li>Öffne <strong>AI Features</strong>.</li>
-            <li>Stelle <strong>Search Assist</strong> auf <strong>Never</strong>, schalte <strong>Duck.ai</strong> aus und <strong>Hide AI-Generated Images</strong> ein.</li>
-          </ol>
-        </div>
-      </details>
-      <details>
-        <summary>Firefox <span>Ein Schalter für die KI-Funktionen des Browsers</span></summary>
-        <div class="inside">
-          <ol>
-            <li>Öffne <strong>Settings</strong>.</li>
-            <li>Wähle links <strong>AI Controls</strong>.</li>
-            <li>Schalte <strong>Block AI enhancements</strong> ein.</li>
-          </ol>
-          <p>Das umfasst den Chatbot in der Seitenleiste, Linkvorschauen, Vorschläge für Tab-Gruppen und die KI-Funktionen, die Firefox später hinzufügt. Erfordert Firefox 148 oder neuer auf einem Computer.</p>
-        </div>
-      </details>
-      <details>
-        <summary>Chrome <span>Kein Hauptschalter, also drei Stationen</span></summary>
-        <div class="inside">
-          <ol>
-            <li>Öffne <strong>Settings</strong>, dann <strong>AI innovations</strong>, dann <strong>Gemini in Chrome</strong>, und schalte jede Option aus, auch die, die den aktuellen Tab teilt.</li>
-            <li>Öffne, weiterhin in den Einstellungen, <strong>System</strong> und schalte <strong>On-device AI</strong> aus. Das entfernt auch das KI-Modell, das Chrome auf deinen Computer geladen hat.</li>
-            <li>Klicke mit der rechten Maustaste auf die Adressleiste und entferne das Häkchen bei <strong>Always show AI Mode shortcuts</strong>.</li>
-          </ol>
-          <p>Manche dieser Optionen erscheinen nur dort, wo Google die Funktion freigeschaltet hat.</p>
-        </div>
-      </details>
-      <details>
-        <summary>Bing <span>Keine Einstellung, die wir kennen</span></summary>
-        <div class="inside">
-          <p>Wir haben keine Einstellung gefunden, die Bings KI-Übersicht entfernt. Das ist einer der Fälle, für die es die <a href='./#extension'>Erweiterung</a> gibt. Wenn du eine kennst, <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>sag es uns</a>.</p>
-        </div>
-      </details>
-      <p class="credit">Schritte zuletzt geprüft im Dezember 2026.</p>
+      <h3 class="gap">Suchmaschinen und Browser</h3>
+      <div class="group">
+        <details>
+          <summary>Google Search <span>Ergebnisse ohne die KI-Übersicht</span></summary>
+          <div class="inside">
+            <h3>Für eine Suche</h3>
+            <ol>
+              <li>Suche wie gewohnt.</li>
+              <li>Wähle in der Reihe der Tabs unter dem Suchfeld <strong>Web</strong>. Manchmal steckt er unter <strong>Mehr</strong>.</li>
+            </ol>
+            <h3>Für jede Suche</h3>
+            <p>Der Tab Web hängt lediglich <code>udm=14</code> an die Adresse an. Lass das deinen Browser jedes Mal tun, indem du eine Suchmaschine mit dieser Adresse hinzufügst und als Standard festlegst:</p>
+            <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
+            <p>In Chrome: Einstellungen, Suchmaschine, Suchmaschinen und Websitesuche verwalten, Hinzufügen.</p>
+          </div>
+        </details>
+        <details>
+          <summary>DuckDuckGo <span>Es gibt eine Version ganz ohne KI</span></summary>
+          <div class="inside">
+            <h3>Der schnelle Weg</h3>
+            <p>Suche über <a href='https://noai.duckduckgo.com'>noai.duckduckgo.com</a>. Dieselbe Suche, alle KI-Funktionen aus, und KI-generierte Bilder aus den Bildergebnissen gefiltert.</p>
+            <h3>Oder wähle, was du abschaltest</h3>
+            <ol>
+              <li>Öffne das Menü oben rechts und wähle <strong>Settings</strong>.</li>
+              <li>Öffne <strong>AI Features</strong>.</li>
+              <li>Stelle <strong>Search Assist</strong> auf <strong>Never</strong>, schalte <strong>Duck.ai</strong> aus und <strong>Hide AI-Generated Images</strong> ein.</li>
+            </ol>
+          </div>
+        </details>
+        <details>
+          <summary>Firefox <span>Ein Schalter für die KI-Funktionen des Browsers</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Öffne <strong>Settings</strong>.</li>
+              <li>Wähle links <strong>AI Controls</strong>.</li>
+              <li>Schalte <strong>Block AI enhancements</strong> ein.</li>
+            </ol>
+            <p>Das umfasst den Chatbot in der Seitenleiste, Linkvorschauen, Vorschläge für Tab-Gruppen und die KI-Funktionen, die Firefox später hinzufügt. Erfordert Firefox 148 oder neuer auf einem Computer.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Chrome <span>Kein Hauptschalter, also drei Stationen</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Öffne <strong>Settings</strong>, dann <strong>AI innovations</strong>, dann <strong>Gemini in Chrome</strong>, und schalte jede Option aus, auch die, die den aktuellen Tab teilt.</li>
+              <li>Öffne, weiterhin in den Einstellungen, <strong>System</strong> und schalte <strong>On-device AI</strong> aus. Das entfernt auch das KI-Modell, das Chrome auf deinen Computer geladen hat.</li>
+              <li>Klicke mit der rechten Maustaste auf die Adressleiste und entferne das Häkchen bei <strong>Always show AI Mode shortcuts</strong>.</li>
+            </ol>
+            <p>Manche dieser Optionen erscheinen nur dort, wo Google die Funktion freigeschaltet hat.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Bing <span>Keine Einstellung, die wir kennen</span></summary>
+          <div class="inside">
+            <p>Wir haben keine Einstellung gefunden, die Bings KI-Übersicht entfernt. Das ist einer der Fälle, für die es die <a href='./#extension'>Erweiterung</a> gibt. Wenn du eine kennst, <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>sag es uns</a>.</p>
+          </div>
+        </details>
+        <p class="credit">Schritte zuletzt geprüft im Dezember 2026.</p>
+      </div>
+
+      <h3 class="gap">Kunst und Musik</h3>
+      <p class="text">Diese Einstellungen reichen nur so weit wie die Kennzeichnungen der jeweiligen Plattform: was Urheber angeben oder was die Plattform erkennt. Rechne mit weniger KI, nicht mit keiner. Pinterest wird in der deutschen Fassung zitiert; bei ArtStation und pixiv sind es die Namen der englischen Oberfläche.</p>
+      <div class="group">
+        <details>
+          <summary>Pinterest <span>Weniger KI-Pins, Kategorie für Kategorie</span></summary>
+          <div class="inside">
+            <h3>In deinen Einstellungen</h3>
+            <ol>
+              <li>Öffne im Web das Optionsmenü unten links. Tippe in der App auf dein Profilbild und dann oben rechts auf das Optionssymbol.</li>
+              <li>Wähle <strong>Empfehlungen anpassen</strong>.</li>
+              <li>Öffne den Tab <strong>KI-Inhalte</strong> und schalte die Kategorien aus, in denen du weniger generierte Pins sehen willst. Schaltest du <strong>KI-Inhalte anzeigen</strong> aus, gilt das für alle auf einmal.</li>
+            </ol>
+            <h3>Direkt an einem Pin</h3>
+            <p>Öffne bei einem Pin in deinem Feed das Drei-Punkte-Menü unten rechts und wähle, weniger KI-Pins zu sehen. Die Option erscheint nur bei Pins aus den Kategorien, die Pinterest abdeckt, etwa Kunst, Beauty, Mode und Wohnen.</p>
+            <p>Pinterest zeigt weniger dieser Pins. Es entfernt sie nicht.</p>
+          </div>
+        </details>
+        <details>
+          <summary>ArtStation <span>Schon eingeschaltet, sofern du nichts geändert hast</span></summary>
+          <div class="inside">
+            <p>Seit November 2026 blendet ArtStation Arbeiten, die als generative KI deklariert sind, standardmäßig für alle aus. Zum Prüfen oder Zurückstellen:</p>
+            <ol>
+              <li>Öffne auf der Startseite oder in der Artwork Search die <strong>Filters</strong>.</li>
+              <li>Lass unter <strong>Hide generative AI content</strong> die Auswahl <strong>Hide AI-generated content</strong> stehen. Sie blendet auch Arbeiten aus, die KI mit anderen Methoden mischen.</li>
+              <li>Lass <strong>Potentially AI-generated Tolerance</strong> auf <strong>Strict</strong>. Der Regler betrifft Arbeiten, die niemand deklariert hat, und blendet sie aus, sobald wenige Signale auf KI hindeuten.</li>
+            </ol>
+            <p>Dieser zweite Filter stützt sich auf Meldungen anderer Nutzer: Er kann eine generierte Arbeit durchlassen oder die eines Menschen ausblenden.</p>
+          </div>
+        </details>
+        <details>
+          <summary>pixiv <span>Eine Einstellung für weniger KI-generierte Werke</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Melde dich an und öffne die Einstellungen deines Kontos.</li>
+              <li>Wähle unter <strong>AI-generated work</strong> die Option <strong>Display fewer</strong>.</li>
+            </ol>
+            <p>Das gilt für Suchergebnisse und die anderen Hauptseiten von pixiv. Die Suchoptionen auf einer Ergebnisseite bieten dieselbe Wahl. Beides beruht darauf, was Urheber beim Hochladen angeben.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Deezer <span>Ein Schalter, angekündigt für Ende 2026</span></summary>
+          <div class="inside">
+            <p>Im Oktober 2026 hat Deezer einen Schalter angekündigt, der vollständig KI-generierte Titel und Alben samt ihren Künstlern aus den Suchergebnissen heraushält, für alle Nutzer noch vor Ende 2026. Wir haben ihn noch in keinem Konto gesehen. Schau in den Einstellungen der App nach und <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>sag uns</a>, wo du ihn findest.</p>
+            <p>Mit oder ohne ihn kennzeichnet Deezer schon jetzt Musik, die es als vollständig KI-generiert erkennt, und hält sie aus seinen Empfehlungen und redaktionellen Playlists heraus.</p>
+          </div>
+        </details>
+        <p class="credit">Nach den Hilfeseiten und Ankündigungen der jeweiligen Plattform, Dezember 2026.</p>
+      </div>
     </div>
   </section>
 

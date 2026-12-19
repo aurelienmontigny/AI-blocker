@@ -25,7 +25,7 @@
 <link rel="preload" href="fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3b41b924">
+<link rel="stylesheet" href="style.css?v=7497a06d">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -210,6 +210,13 @@
         <p>Faster: the <a href='https://github.com/aurelienmontigny/web-for-humans#subscribe-to-the-lists'>project's GitHub page</a> has a Subscribe link for each list. uBlock Origin only acts on such links on a few sites, and GitHub is one of them.</p>
         <h3>On a whole network</h3>
         <p>Pi-hole, AdGuard Home and most filtering DNS services accept the hosts or plain domain versions.</p>
+        <h3 class="gap">Lists made by others</h3>
+        <p>For what ours do not cover. We did not write these lists and do not check them: their authors decide what goes in, and mistakes are reported to them.</p>
+        <dl class="others">
+          <div><dt>EasyList – AI Widgets</dt><dd>Already inside uBlock Origin, switched off. In its dashboard, open Filter lists, find it under Annoyances and tick it. It hides the “ask AI” boxes and AI summaries that sites add to their own pages.</dd></div>
+          <div><dt><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">Huge AI Blocklist</a></dt><dd>A list kept by laylavish and volunteers: more than a thousand sites that publish AI-generated images, taken out of image results on Google, Bing and DuckDuckGo. For uBlock Origin and uBlacklist. Its page has a one-click subscribe link.</dd></div>
+          <div><dt><a href="https://github.com/Stevoisiak/Stevos-AI-Blocklist">Stevo's AI Blocklist</a></dt><dd>Hides the AI features built into large sites, such as YouTube summaries, Amazon review summaries, Reddit Answers and Grok buttons, along with posts those sites label as AI-generated. For uBlock Origin and AdGuard.</dd></div>
+        </dl>
       </div>
     </div>
   </section>
@@ -219,62 +226,114 @@
       <h2>Settings that already exist</h2>
       <p class="lede text">No extension needed for these. They are just not advertised. Menu names move between versions, so yours may differ slightly.</p>
 
-      <details>
-        <summary>Google Search <span>Get results without the AI Overview</span></summary>
-        <div class="inside">
-          <h3>For one search</h3>
-          <ol>
-            <li>Run your search as usual.</li>
-            <li>In the row of tabs under the search box, choose <strong>Web</strong>. It is sometimes tucked under <strong>More</strong>.</li>
-          </ol>
-          <h3>For every search</h3>
-          <p>The Web tab simply adds <code>udm=14</code> to the address. Make your browser do it each time by adding a search engine with this address and setting it as the default:</p>
-          <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
-          <p>In Chrome: Settings, Search engine, Manage search engines and site search, Add.</p>
-        </div>
-      </details>
-      <details>
-        <summary>DuckDuckGo <span>It has a version with no AI at all</span></summary>
-        <div class="inside">
-          <h3>The quick way</h3>
-          <p>Search from <a href='https://noai.duckduckgo.com'>noai.duckduckgo.com</a>. Same search, every AI feature off, and AI-generated images filtered out of image results.</p>
-          <h3>Or pick what to turn off</h3>
-          <ol>
-            <li>Open the menu at the top right and choose <strong>Settings</strong>.</li>
-            <li>Open <strong>AI Features</strong>.</li>
-            <li>Set <strong>Search Assist</strong> to <strong>Never</strong>, turn off <strong>Duck.ai</strong>, and turn on <strong>Hide AI-Generated Images</strong>.</li>
-          </ol>
-        </div>
-      </details>
-      <details>
-        <summary>Firefox <span>One switch for the browser's own AI features</span></summary>
-        <div class="inside">
-          <ol>
-            <li>Open <strong>Settings</strong>.</li>
-            <li>Choose <strong>AI Controls</strong> on the left.</li>
-            <li>Turn on <strong>Block AI enhancements</strong>.</li>
-          </ol>
-          <p>This covers the sidebar chatbot, link previews, tab group suggestions and the AI features Firefox adds later. Needs Firefox 148 or newer on a computer.</p>
-        </div>
-      </details>
-      <details>
-        <summary>Chrome <span>No master switch, so it takes three stops</span></summary>
-        <div class="inside">
-          <ol>
-            <li>Open <strong>Settings</strong>, then <strong>AI innovations</strong>, then <strong>Gemini in Chrome</strong>, and turn off each option, including the one that shares the current tab.</li>
-            <li>Still in Settings, open <strong>System</strong> and turn off <strong>On-device AI</strong>. This also removes the AI model Chrome downloaded to your computer.</li>
-            <li>Right-click the address bar and untick <strong>Always show AI Mode shortcuts</strong>.</li>
-          </ol>
-          <p>Some of these only appear where Google has rolled the feature out.</p>
-        </div>
-      </details>
-      <details>
-        <summary>Bing <span>No setting that we know of</span></summary>
-        <div class="inside">
-          <p>We have not found a setting that removes Bing's AI Overview. This is one of the cases the <a href='./#extension'>extension</a> exists for. If you know of one, <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>tell us</a>.</p>
-        </div>
-      </details>
-      <p class="credit">Steps last checked in December 2026.</p>
+      <h3 class="gap">Search engines and browsers</h3>
+      <div class="group">
+        <details>
+          <summary>Google Search <span>Get results without the AI Overview</span></summary>
+          <div class="inside">
+            <h3>For one search</h3>
+            <ol>
+              <li>Run your search as usual.</li>
+              <li>In the row of tabs under the search box, choose <strong>Web</strong>. It is sometimes tucked under <strong>More</strong>.</li>
+            </ol>
+            <h3>For every search</h3>
+            <p>The Web tab simply adds <code>udm=14</code> to the address. Make your browser do it each time by adding a search engine with this address and setting it as the default:</p>
+            <p><code>https://www.google.com/search?q=%s&amp;udm=14</code></p>
+            <p>In Chrome: Settings, Search engine, Manage search engines and site search, Add.</p>
+          </div>
+        </details>
+        <details>
+          <summary>DuckDuckGo <span>It has a version with no AI at all</span></summary>
+          <div class="inside">
+            <h3>The quick way</h3>
+            <p>Search from <a href='https://noai.duckduckgo.com'>noai.duckduckgo.com</a>. Same search, every AI feature off, and AI-generated images filtered out of image results.</p>
+            <h3>Or pick what to turn off</h3>
+            <ol>
+              <li>Open the menu at the top right and choose <strong>Settings</strong>.</li>
+              <li>Open <strong>AI Features</strong>.</li>
+              <li>Set <strong>Search Assist</strong> to <strong>Never</strong>, turn off <strong>Duck.ai</strong>, and turn on <strong>Hide AI-Generated Images</strong>.</li>
+            </ol>
+          </div>
+        </details>
+        <details>
+          <summary>Firefox <span>One switch for the browser's own AI features</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Open <strong>Settings</strong>.</li>
+              <li>Choose <strong>AI Controls</strong> on the left.</li>
+              <li>Turn on <strong>Block AI enhancements</strong>.</li>
+            </ol>
+            <p>This covers the sidebar chatbot, link previews, tab group suggestions and the AI features Firefox adds later. Needs Firefox 148 or newer on a computer.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Chrome <span>No master switch, so it takes three stops</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Open <strong>Settings</strong>, then <strong>AI innovations</strong>, then <strong>Gemini in Chrome</strong>, and turn off each option, including the one that shares the current tab.</li>
+              <li>Still in Settings, open <strong>System</strong> and turn off <strong>On-device AI</strong>. This also removes the AI model Chrome downloaded to your computer.</li>
+              <li>Right-click the address bar and untick <strong>Always show AI Mode shortcuts</strong>.</li>
+            </ol>
+            <p>Some of these only appear where Google has rolled the feature out.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Bing <span>No setting that we know of</span></summary>
+          <div class="inside">
+            <p>We have not found a setting that removes Bing's AI Overview. This is one of the cases the <a href='./#extension'>extension</a> exists for. If you know of one, <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>tell us</a>.</p>
+          </div>
+        </details>
+        <p class="credit">Steps last checked in December 2026.</p>
+      </div>
+
+      <h3 class="gap">Art and music</h3>
+      <p class="text">These go only as far as each platform's own labels: what authors declare, or what the platform detects. Expect less AI, not none.</p>
+      <div class="group">
+        <details>
+          <summary>Pinterest <span>Fewer AI Pins, one category at a time</span></summary>
+          <div class="inside">
+            <h3>In your settings</h3>
+            <ol>
+              <li>On the web, open the options menu at the bottom left of the screen. In the app, tap your profile picture, then the options icon at the top right.</li>
+              <li>Choose <strong>Refine your recommendations</strong>.</li>
+              <li>Open the <strong>AI content</strong> tab and switch off the categories where you want fewer generated Pins. Turning off <strong>Show AI content</strong> switches them all off at once.</li>
+            </ol>
+            <h3>From a Pin</h3>
+            <p>On a Pin in your feed, open the three-dot menu at its bottom right and choose to see fewer AI Pins. The option only appears on Pins in the categories Pinterest covers, such as art, beauty, fashion and home decor.</p>
+            <p>Pinterest shows fewer of these Pins. It does not remove them.</p>
+          </div>
+        </details>
+        <details>
+          <summary>ArtStation <span>Already on, unless you changed it</span></summary>
+          <div class="inside">
+            <p>Since November 2026, ArtStation hides work declared as generative AI, for everyone, by default. To check it, or to put it back:</p>
+            <ol>
+              <li>On the homepage or in Artwork Search, open <strong>Filters</strong>.</li>
+              <li>Under <strong>Hide generative AI content</strong>, keep <strong>Hide AI-generated content</strong>. It also hides work that mixes AI with other methods.</li>
+              <li>Leave <strong>Potentially AI-generated Tolerance</strong> on <strong>Strict</strong>. This slider covers work nobody declared, and hides it once a few signals point to AI.</li>
+            </ol>
+            <p>That second filter works from reports by other users: it can let generated work through, or hide a human's.</p>
+          </div>
+        </details>
+        <details>
+          <summary>pixiv <span>A setting to display fewer AI-generated works</span></summary>
+          <div class="inside">
+            <ol>
+              <li>Sign in and open your account settings.</li>
+              <li>Under <strong>AI-generated work</strong>, choose <strong>Display fewer</strong>.</li>
+            </ol>
+            <p>It applies to search results and pixiv's other main pages. The search options on a results page offer the same choice. Both rely on what authors declare when they post.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Deezer <span>A switch announced for the end of 2026</span></summary>
+          <div class="inside">
+            <p>In October 2026 Deezer announced a switch that leaves fully AI-generated tracks and albums, and their artists, out of search results, for all listeners before the end of 2026. We have not seen it on an account yet. Look in the app's settings, and <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>tell us</a> where you find it.</p>
+            <p>With or without it, Deezer already labels the music it detects as fully AI-generated and keeps it out of its recommendations and editorial playlists.</p>
+          </div>
+        </details>
+        <p class="credit">Taken from each platform's help pages and announcements, December 2026.</p>
+      </div>
     </div>
   </section>
 
