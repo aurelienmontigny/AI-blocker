@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.webforhumans.org/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/block</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/block"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/block"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/block"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/block"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/fr/block</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/block"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/block"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/block"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/block"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/es/block</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/block"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/block"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/block"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/block"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/de/block</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/block"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/block"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/block"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/block"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/method</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/method"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/method"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/method"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/method"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/fr/method</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/method"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/method"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/method"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/method"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/es/method</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/method"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/method"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/method"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/method"/>
+  </url>
+  <url>
+    <loc>https://www.webforhumans.org/de/method</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.webforhumans.org/method"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/method"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/method"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/method"/>
+  </url>
+</urlset>

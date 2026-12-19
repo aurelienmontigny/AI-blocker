@@ -1,13 +1,18 @@
 <div class="hero short">
-  <img src="{root}img/insomnie.webp" alt="{{a.ins}}" width="1200" height="1800">
+  <img src="{root}img/insomnie.webp" alt="{{a.ins}}" width="1200" height="1800" fetchpriority="high">
   <div class="wrap">
     <h1>{{b.h1}}</h1>
     <p class="say">{{b.say}}</p>
+    <div class="actions">
+      <a class="button" href="#accounts">{{b.acc_h}}</a>
+      <a class="button" href="#sites">{{b.web_h}}</a>
+      <a class="button" href="#settings">{{b.nav_cfg}}</a>
+    </div>
   </div>
   <p class="credit">{cap:Insomnie 1|Les belles Dystopies|2024}</p>
 </div>
 
-<main>
+<main id="main">
   <section>
     <div class="wrap">
       <h2>{{b.how_h}}</h2>
@@ -23,6 +28,7 @@
     <div class="wrap">
       <h2>{{b.acc_h}}</h2>
       <p class="lede text">{{b.acc_lede}}</p>
+      <p class="text">{{b.acc_tip}}</p>
 {accounts}
       <p class="text after-rows">{{b.acc_rules}}</p>
     </div>
@@ -133,7 +139,7 @@
   </section>
 
   <div class="band">
-    <img src="{root}img/late-shift.webp" alt="" width="2000" height="1333" loading="lazy">
+    <img src="{root}img/late-shift.webp" srcset="{root}img/late-shift-800.webp 800w, {root}img/late-shift.webp 2000w" sizes="(max-width: 52rem) 50vw, 100vw" alt="" width="2000" height="1333" loading="lazy" decoding="async">
     <div class="wrap">
       <div class="text">
         <h2>{{b.band_h}}</h2>

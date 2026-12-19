@@ -10,25 +10,33 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.webforhumans.org/de/">
 <meta property="og:image" content="https://www.webforhumans.org/img/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.webforhumans.org/de/">
 <link rel="alternate" hreflang="en" href="https://www.webforhumans.org/">
 <link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/">
 <link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/">
 <link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/">
 <link rel="alternate" hreflang="x-default" href="https://www.webforhumans.org/">
-<link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080a13">
+<link rel="icon" href="../icon.png?v=86d37d52">
+<link rel="apple-touch-icon" href="../icon.png?v=86d37d52">
+<link rel="preload" href="../fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=f8a3225c">
 </head>
 <body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="nav">
   <div class="wrap">
-    <a href="./" class="brand">Web for Humans</a>
+    <a href="./" class="brand" aria-label="Web for Humans, Start"><img src="../icon.png?v=86d37d52" alt="" width="28" height="28"><span>Web for Humans</span></a>
     <div class="menus">
       <nav aria-label="Web for Humans">
         <ul>
-          <li><a href="./" aria-current="page">Start</a></li>
-          <li><a href="block.html">Blockieren</a></li>
-          <li><a href="method.html">Methode</a></li>
+          <li class="home"><a href="./" aria-current="page">Start</a></li>
+          <li><a href="block">Blockieren</a></li>
+          <li><a href="method">Methode</a></li>
           <li><a href="https://ko-fi.com/aurelienmontigny">Unterstützen</a></li>
         </ul>
       </nav>
@@ -44,19 +52,19 @@
   </div>
 </header>
 <div class="hero">
-  <img src="../img/pit-stop.webp" alt="Eine Tankstelle in der Dämmerung, das Dach von gelbem Neonlicht gesäumt, unter violettem Himmel." width="2000" height="1325">
+  <img src="../img/pit-stop.webp" alt="Eine Tankstelle in der Dämmerung, das Dach von gelbem Neonlicht gesäumt, unter violettem Himmel." width="2000" height="1325" fetchpriority="high">
   <div class="wrap">
     <h1>Web for Humans</h1>
     <p class="say">Nimm die KI aus deinem Surfen heraus. Ein kostenloser Blocker für Chrome und Firefox, Listen von Konten und Websites zum Blockieren, und niemand, der etwas über dich sammelt.</p>
     <div class="actions">
-      <a class="button lit" href="block.html">Jetzt blockieren</a>
+      <a class="button lit" href="block">Jetzt blockieren</a>
       <a class="button" href="#extension">Zur Erweiterung</a>
     </div>
   </div>
-  <p class="credit">Pit Stop, aus der Serie Les belles Dystopies, 2023</p>
+  <p class="credit"><a href="https://aurelienvpm.com" referrerpolicy="origin">Pit Stop, aus der Serie Les belles Dystopies, 2023</a></p>
 </div>
 
-<main>
+<main id="main">
   <section id="why">
     <div class="wrap split">
       <div class="text">
@@ -65,11 +73,12 @@
         <p>Ich fotografiere schöne Dystopien: Tankstellen, die in der Dämmerung leuchten, Kameras, denen Stacheln gewachsen sind, Städte, von denen nur die Lichter bleiben. Philip K. Dick hat diese Orte geschrieben, Ridley Scott hat sie gefilmt, und Edward Hopper hat die Menschen gemalt, die darin warten.</p>
         <p>In diesen Geschichten sind nie die Maschinen das Problem. Es sind die, denen sie gehören, ganz oben, und die entscheiden, was alle sehen, kaufen und in Erinnerung behalten. Genau das sehe ich kommen: Antworten, die niemand geschrieben hat, Feeds, die niemand gefüllt hat, und eine Handvoll Unternehmen, die alles einsammeln, was ins Eingabefeld getippt wird.</p>
         <p>Web for Humans ist meine kleine, fröhliche Weigerung. Es ist kein Krieg gegen die Technik. Es ist ein Schalter: Du entscheidest, wie viel KI in dein Surfen kommt, und niemand legt dafür eine Akte über dich an.</p>
-        <p>Aurélien Montigny</p>
+        <p class="sign">Aurélien Montigny</p>
+        <p class="more"><a href="https://aurelienvpm.com" referrerpolicy="origin">Weitere Fotografien von mir</a> und <a href="https://aurelienvpm.com/salons-tirages" referrerpolicy="origin">Abzüge</a> auf aurelienvpm.com.</p>
       </div>
       <figure>
-        <img src="../img/amphisbene.webp" alt="Zwei Überwachungskameras an einer gefliesten Wand, mit Taubenabwehr-Spikes besetzt, von oben beleuchtet." width="1100" height="1650" loading="lazy">
-        <figcaption class="credit">Amphisbène, aus der Serie Les belles Dystopies, 2023</figcaption>
+        <img src="../img/amphisbene.webp" alt="Zwei Überwachungskameras an einer gefliesten Wand, mit Taubenabwehr-Spikes besetzt, von oben beleuchtet." width="1100" height="1650" loading="lazy" decoding="async">
+        <figcaption class="credit"><a href="https://aurelienvpm.com" referrerpolicy="origin">Amphisbène, aus der Serie Les belles Dystopies, 2023</a></figcaption>
       </figure>
     </div>
   </section>
@@ -88,18 +97,18 @@
         <p class="after-rows">Es ist eine frühe Version, von einer einzelnen Person gemacht, und die Oberfläche ist vorerst auf Englisch. Die Erweiterung ist noch nicht in den Browser-Stores: Die Einreichung läuft, bis dahin wird sie von Hand installiert.</p>
         <div class="actions">
           <a class="button lit" href="https://github.com/aurelienmontigny/web-for-humans#install-from-source">Von GitHub installieren</a>
-          <a class="button" href="block.html#settings">Ohne Installation blockieren</a>
+          <a class="button" href="block#settings">Ohne Installation blockieren</a>
         </div>
       </div>
       <figure>
-        <img src="../img/elysee.webp" alt="Goldene Straßenlichter, die sich nachts über die geschwungene Karosserie eines Autos ziehen." width="1100" height="1650" loading="lazy">
-        <figcaption class="credit">Elysée, aus der Serie Backroom Colors, 2021</figcaption>
+        <img src="../img/elysee.webp" srcset="../img/elysee-700.webp 700w, ../img/elysee.webp 1100w" sizes="(min-width: 52rem) 28rem, calc(100vw - 3rem)" alt="Goldene Straßenlichter, die sich nachts über die geschwungene Karosserie eines Autos ziehen." width="1100" height="1650" loading="lazy" decoding="async">
+        <figcaption class="credit"><a href="https://aurelienvpm.com" referrerpolicy="origin">Elysée, aus der Serie Backroom Colors, 2021</a></figcaption>
       </figure>
     </div>
   </section>
 
   <div class="band" id="support">
-    <img src="../img/late-shift.webp" alt="Ein Bagel-Laden, nachts hell erleuchtet und geöffnet, mit gelbem Schild über einem leeren Gehweg." width="2000" height="1333" loading="lazy">
+    <img src="../img/late-shift.webp" srcset="../img/late-shift-800.webp 800w, ../img/late-shift.webp 2000w" sizes="(max-width: 52rem) 50vw, 100vw" alt="Ein Bagel-Laden, nachts hell erleuchtet und geöffnet, mit gelbem Schild über einem leeren Gehweg." width="2000" height="1333" loading="lazy" decoding="async">
     <div class="wrap">
       <div class="text">
         <h2>Damit das Licht an bleibt</h2>
@@ -108,14 +117,20 @@
         <div class="actions"><a class="button lit" href="https://ko-fi.com/aurelienmontigny">Auf Ko-fi unterstützen</a></div>
       </div>
     </div>
-    <p class="credit">Late shift, aus der Serie Backroom Colors, 2020</p>
+    <p class="credit"><a href="https://aurelienvpm.com" referrerpolicy="origin">Late shift, aus der Serie Backroom Colors, 2020</a></p>
   </div>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Web for Humans ist ein Projekt von Aurélien Montigny. Code unter der GPL-3.0-Lizenz, Fotografien © Aurélien Montigny, alle Rechte vorbehalten.</p>
-    <p><a href="block.html">Blockieren</a>, <a href="method.html">Methode und Korrekturen</a>, <a href="method.html#legal">Impressum</a>, <a href="https://github.com/aurelienmontigny/web-for-humans">Code auf GitHub</a>, <a href="https://ko-fi.com/aurelienmontigny">auf Ko-fi unterstützen</a>.</p>
+    <ul class="foot">
+      <li><a href="block">Blockieren</a></li>
+      <li><a href="method">Methode und Korrekturen</a></li>
+      <li><a href="method#legal">Impressum</a></li>
+      <li><a href="https://github.com/aurelienmontigny/web-for-humans">Code auf GitHub</a></li>
+      <li><a href="https://ko-fi.com/aurelienmontigny">auf Ko-fi unterstützen</a></li>
+    </ul>
+    <p>Web for Humans ist ein Projekt von Aurélien Montigny. Code unter der GPL-3.0-Lizenz, Fotografien © <a href="https://aurelienvpm.com" referrerpolicy="origin">Aurélien Montigny</a>, alle Rechte vorbehalten.</p>
     <p>Diese Website verwendet keine Cookies, keine Skripte und keine Tracker und lädt nichts von anderen Websites.</p>
   </div>
 </footer>

@@ -10,63 +10,82 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.webforhumans.org/fr/method">
 <meta property="og:image" content="https://www.webforhumans.org/img/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.webforhumans.org/fr/method">
 <link rel="alternate" hreflang="en" href="https://www.webforhumans.org/method">
 <link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/method">
 <link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/method">
 <link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/method">
 <link rel="alternate" hreflang="x-default" href="https://www.webforhumans.org/method">
-<link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080a13">
+<link rel="icon" href="../icon.png?v=86d37d52">
+<link rel="apple-touch-icon" href="../icon.png?v=86d37d52">
+<link rel="preload" href="../fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=f8a3225c">
 </head>
 <body>
+<a class="skip" href="#main">Aller au contenu</a>
 <header class="nav">
   <div class="wrap">
-    <a href="./" class="brand">Web for Humans</a>
+    <a href="./" class="brand" aria-label="Web for Humans, Accueil"><img src="../icon.png?v=86d37d52" alt="" width="28" height="28"><span>Web for Humans</span></a>
     <div class="menus">
       <nav aria-label="Web for Humans">
         <ul>
-          <li><a href="./">Accueil</a></li>
-          <li><a href="block.html">Bloquer</a></li>
-          <li><a href="method.html" aria-current="page">Méthode</a></li>
+          <li class="home"><a href="./">Accueil</a></li>
+          <li><a href="block">Bloquer</a></li>
+          <li><a href="method" aria-current="page">Méthode</a></li>
           <li><a href="https://ko-fi.com/aurelienmontigny">Soutenir</a></li>
         </ul>
       </nav>
       <nav aria-label="Langue">
         <ul class="langs">
-          <li><a href="../method.html" lang="en" hreflang="en" title="English">EN</a></li>
-          <li><a href="../fr/method.html" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a></li>
-          <li><a href="../es/method.html" lang="es" hreflang="es" title="Español">ES</a></li>
-          <li><a href="../de/method.html" lang="de" hreflang="de" title="Deutsch">DE</a></li>
+          <li><a href="../method" lang="en" hreflang="en" title="English">EN</a></li>
+          <li><a href="../fr/method" lang="fr" hreflang="fr" title="Français" aria-current="true">FR</a></li>
+          <li><a href="../es/method" lang="es" hreflang="es" title="Español">ES</a></li>
+          <li><a href="../de/method" lang="de" hreflang="de" title="Deutsch">DE</a></li>
         </ul>
       </nav>
     </div>
   </div>
 </header>
 <div class="hero short">
-  <img src="../img/not-all-moments-are-lost.webp" alt="Les piles d'un viaduc ferroviaire qui sortent d'un brouillard doré au petit matin." width="1100" height="1650">
+  <img src="../img/not-all-moments-are-lost.webp" alt="Les piles d'un viaduc ferroviaire qui sortent d'un brouillard doré au petit matin." width="1100" height="1650" fetchpriority="high">
   <div class="wrap">
     <h1>Méthode</h1>
     <p class="say">Une liste qui nomme des comptes et des sites doit dire comment elle est faite, et comment on en sort.</p>
   </div>
-  <p class="credit">Not all moments are lost, série Aquæ Sextiæ, 2022</p>
+  <p class="credit"><a href="https://aurelienvpm.com" referrerpolicy="origin">Not all moments are lost, série Aquæ Sextiæ, 2022</a></p>
 </div>
 
-<main>
+<main id="main">
   <section>
     <div class="wrap text centered">
-      <h2>Ce qui est listé</h2>
+      <nav class="toc" aria-label="Sur cette page">
+        <p>Sur cette page</p>
+        <ul>
+          <li><a href="#listed">Ce qui est listé</a></li>
+          <li><a href="#not-listed">Ce qui ne l'est pas</a></li>
+          <li><a href="#reasons">Chaque entrée porte sa raison</a></li>
+          <li><a href="#corrections">Corrections, retrait et droit de réponse</a></li>
+          <li><a href="#privacy">Vie privée</a></li>
+          <li><a href="#legal">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <h2 id="listed">Ce qui est listé</h2>
       <dl class="rows">
         <div><dt>Comptes d'entreprises et de produits</dt><dd>Le compte officiel d'une entreprise dont l'activité principale est l'IA générative, ou de l'un de ses produits d'IA.</dd></div>
         <div><dt>Comptes qui le disent eux-mêmes</dt><dd>Un compte dont la bio, le nom ou les étiquettes indiquent que son contenu est généré par IA.</dd></div>
         <div><dt>Sites web</dt><dd>Les outils d'IA générative, les adresses des services d'IA que les pages appellent en arrière-plan, et les sites qui publient du contenu généré à grande échelle et le disent, ou dont une source nommée l'a documenté.</dd></div>
       </dl>
 
-      <h2 class="next">Ce qui ne l'est pas</h2>
+      <h2 class="next" id="not-listed">Ce qui ne l'est pas</h2>
       <p>Personne n'est listé parce que ses textes, ses dessins ou ses photos « ressemblent à de l'IA ». Ce jugement se trompe trop souvent, et il tombe sur de vraies personnes. Deviner n'est pas une source.</p>
       <p>Les particuliers ne sont pas listés du tout. Utiliser un outil d'IA ne met personne sur une liste.</p>
 
-      <h2 class="next">Chaque entrée porte sa raison</h2>
+      <h2 class="next" id="reasons">Chaque entrée porte sa raison</h2>
       <p>Chaque entrée indique ce qu'elle est, pourquoi elle est là et quand elle a été ajoutée. Les fichiers de données sont publics dans le <a href='https://github.com/aurelienmontigny/web-for-humans'>dépôt du projet</a>, avec tout leur historique : chacun peut vérifier un changement.</p>
       <p>Un compte n'est publié qu'une fois rattaché à l'entreprise : soit le site de l'entreprise renvoie vers lui, soit le profil est certifié par la plateforme et renvoie vers ce site. La page qui a servi de preuve est enregistrée avec l'entrée.</p>
 
@@ -81,15 +100,21 @@
       <h2 class="next" id="legal">Mentions légales</h2>
       <p>Éditeur : Aurélien Montigny. Contact : <a href="mailto:aurelien@lcars.fr">aurelien@lcars.fr</a>.</p>
       <p>Hébergement : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States, <a href="https://vercel.com">vercel.com</a>.</p>
-      <p>Le code de l'extension est publié sous licence GPL-3.0. Les photographies de ce site sont d'Aurélien Montigny, tous droits réservés.</p>
+      <p>Le code de l'extension est publié sous licence GPL-3.0. Les photographies de ce site sont d'<a href="https://aurelienvpm.com" referrerpolicy="origin">Aurélien Montigny</a>, tous droits réservés.</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Web for Humans est réalisé par Aurélien Montigny. Code sous licence GPL-3.0, photographies © Aurélien Montigny, tous droits réservés.</p>
-    <p><a href="block.html">Bloquer</a>, <a href="method.html">méthode et corrections</a>, <a href="method.html#legal">mentions légales</a>, <a href="https://github.com/aurelienmontigny/web-for-humans">code sur GitHub</a>, <a href="https://ko-fi.com/aurelienmontigny">soutenir sur Ko-fi</a>.</p>
+    <ul class="foot">
+      <li><a href="block">Bloquer</a></li>
+      <li><a href="method">méthode et corrections</a></li>
+      <li><a href="method#legal">mentions légales</a></li>
+      <li><a href="https://github.com/aurelienmontigny/web-for-humans">code sur GitHub</a></li>
+      <li><a href="https://ko-fi.com/aurelienmontigny">soutenir sur Ko-fi</a></li>
+    </ul>
+    <p>Web for Humans est réalisé par Aurélien Montigny. Code sous licence GPL-3.0, photographies © <a href="https://aurelienvpm.com" referrerpolicy="origin">Aurélien Montigny</a>, tous droits réservés.</p>
     <p>Ce site n'utilise ni cookies, ni scripts, ni traceurs, et ne charge rien depuis d'autres sites.</p>
   </div>
 </footer>

@@ -1,5 +1,5 @@
 <div class="hero short">
-  <img src="{root}img/not-all-moments-are-lost.webp" alt="{{a.via}}" width="1100" height="1650">
+  <img src="{root}img/not-all-moments-are-lost.webp" alt="{{a.via}}" width="1100" height="1650" fetchpriority="high">
   <div class="wrap">
     <h1>{{m.h1}}</h1>
     <p class="say">{{m.say}}</p>
@@ -7,21 +7,32 @@
   <p class="credit">{cap:Not all moments are lost|Aquæ Sextiæ|2022}</p>
 </div>
 
-<main>
+<main id="main">
   <section>
     <div class="wrap text centered">
-      <h2>{{m.in_h}}</h2>
+      <nav class="toc" aria-label="{{c.onpage}}">
+        <p>{{c.onpage}}</p>
+        <ul>
+          <li><a href="#listed">{{m.in_h}}</a></li>
+          <li><a href="#not-listed">{{m.out_h}}</a></li>
+          <li><a href="#reasons">{{m.why_h}}</a></li>
+          <li><a href="#corrections">{{m.cor_h}}</a></li>
+          <li><a href="#privacy">{{m.priv_h}}</a></li>
+          <li><a href="#legal">{{m.leg_h}}</a></li>
+        </ul>
+      </nav>
+      <h2 id="listed">{{m.in_h}}</h2>
       <dl class="rows">
         <div><dt>{{m.in1_t}}</dt><dd>{{m.in1_d}}</dd></div>
         <div><dt>{{m.in2_t}}</dt><dd>{{m.in2_d}}</dd></div>
         <div><dt>{{m.in3_t}}</dt><dd>{{m.in3_d}}</dd></div>
       </dl>
 
-      <h2 class="next">{{m.out_h}}</h2>
+      <h2 class="next" id="not-listed">{{m.out_h}}</h2>
       <p>{{m.out_p1}}</p>
       <p>{{m.out_p2}}</p>
 
-      <h2 class="next">{{m.why_h}}</h2>
+      <h2 class="next" id="reasons">{{m.why_h}}</h2>
       <p>{{m.why_p}}</p>
       <p>{{m.why_p2}}</p>
 

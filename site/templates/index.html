@@ -1,17 +1,17 @@
 <div class="hero">
-  <img src="{root}img/pit-stop.webp" alt="{{a.pit}}" width="2000" height="1325">
+  <img src="{root}img/pit-stop.webp" alt="{{a.pit}}" width="2000" height="1325" fetchpriority="high">
   <div class="wrap">
     <h1>Web for Humans</h1>
     <p class="say">{{i.say}}</p>
     <div class="actions">
-      <a class="button lit" href="block.html">{{i.cta1}}</a>
+      <a class="button lit" href="{block}">{{i.cta1}}</a>
       <a class="button" href="#extension">{{i.cta2}}</a>
     </div>
   </div>
   <p class="credit">{cap:Pit Stop|Les belles Dystopies|2023}</p>
 </div>
 
-<main>
+<main id="main">
   <section id="why">
     <div class="wrap split">
       <div class="text">
@@ -20,10 +20,11 @@
         <p>{{i.why_p1}}</p>
         <p>{{i.why_p2}}</p>
         <p>{{i.why_p3}}</p>
-        <p>Aurélien Montigny</p>
+        <p class="sign">Aurélien Montigny</p>
+        <p class="more">{{i.why_more}}</p>
       </div>
       <figure>
-        <img src="{root}img/amphisbene.webp" alt="{{a.amph}}" width="1100" height="1650" loading="lazy">
+        <img src="{root}img/amphisbene.webp" alt="{{a.amph}}" width="1100" height="1650" loading="lazy" decoding="async">
         <figcaption class="credit">{cap:Amphisbène|Les belles Dystopies|2023}</figcaption>
       </figure>
     </div>
@@ -43,18 +44,18 @@
         <p class="after-rows">{{i.ext_status}}</p>
         <div class="actions">
           <a class="button lit" href="{repo}#install-from-source">{{i.ext_install}}</a>
-          <a class="button" href="block.html#settings">{{i.ext_nosetup}}</a>
+          <a class="button" href="{block}#settings">{{i.ext_nosetup}}</a>
         </div>
       </div>
       <figure>
-        <img src="{root}img/elysee.webp" alt="{{a.ely}}" width="1100" height="1650" loading="lazy">
+        <img src="{root}img/elysee.webp" srcset="{root}img/elysee-700.webp 700w, {root}img/elysee.webp 1100w" sizes="(min-width: 52rem) 28rem, calc(100vw - 3rem)" alt="{{a.ely}}" width="1100" height="1650" loading="lazy" decoding="async">
         <figcaption class="credit">{cap:Elysée|Backroom Colors|2021}</figcaption>
       </figure>
     </div>
   </section>
 
   <div class="band" id="support">
-    <img src="{root}img/late-shift.webp" alt="{{a.late}}" width="2000" height="1333" loading="lazy">
+    <img src="{root}img/late-shift.webp" srcset="{root}img/late-shift-800.webp 800w, {root}img/late-shift.webp 2000w" sizes="(max-width: 52rem) 50vw, 100vw" alt="{{a.late}}" width="2000" height="1333" loading="lazy" decoding="async">
     <div class="wrap">
       <div class="text">
         <h2>{{i.sup_h}}</h2>

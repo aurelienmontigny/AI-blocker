@@ -1,6 +1,6 @@
 ! Title: Web for Humans - AI tool websites
 ! Homepage: https://www.webforhumans.org/block
-! Last modified: 2026-12-17
+! Last modified: 2026-12-19
 ! Entries: 39
 ! License: GPL-3.0-or-later
 

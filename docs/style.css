@@ -32,8 +32,7 @@ strong { font-weight: 600; color: #fff; }
 .text { max-width: 36rem; }
 
 /* Navigation sits on top of the photograph */
-.nav { position: absolute; inset: 0 0 auto 0; z-index: 2; }
-.nav .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; padding-block: 1.4rem; }
+.nav .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
 .nav a { color: var(--fog); text-decoration: none; font: 500 1.25rem/1 var(--display); letter-spacing: .04em; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--amber); }
 .nav ul { display: flex; flex-wrap: wrap; gap: .4rem 1.75rem; list-style: none; margin: 0; padding: 0; }
@@ -83,8 +82,6 @@ figure img { width: 100%; }
 .steps li::before { content: counter(step); display: block; font: 300 3.5rem/1 var(--display); color: var(--amber); }
 .steps b { display: block; font: 500 1.5rem/1.15 var(--display); color: #fff; margin: .2rem 0 .3rem; }
 
-.platforms { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; margin: 1.5rem 0; list-style: none; font: 500 1.35rem/1.2 var(--display); letter-spacing: .03em; }
-.platforms span { color: rgba(234, 223, 196, .55); }
 table { width: 100%; border-collapse: collapse; margin: 1rem 0 0; }
 th { text-align: left; font: 500 1.1rem/1.2 var(--display); letter-spacing: .05em; color: rgba(234, 223, 196, .7); padding: 0 1rem .5rem 0; }
 td { padding: .7rem 1rem .7rem 0; border-top: 1px solid var(--line); vertical-align: top; }
@@ -129,3 +126,65 @@ h2.next { margin-top: 3.5rem; }
 .nav .langs a { font-size: 1.05rem; color: rgba(234, 223, 196, .7); }
 .nav .langs a[aria-current="true"] { color: var(--amber); }
 .nav .menus { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2.25rem; }
+
+/* --- navigation: a bar that stays in reach ------------------------------------------------------ */
+:root { --nav-h: 3.5rem; }
+html { scroll-padding-top: calc(var(--nav-h) + 1.25rem); }
+section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a jump lands on the heading, not on the empty space above it */
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 20; padding: .6rem 1rem; background: var(--amber); color: var(--night); font: 500 1.2rem/1 var(--display); text-decoration: none; }
+.skip:focus { top: .6rem; }
+.nav { position: fixed; inset: 0 0 auto 0; z-index: 10; view-transition-name: site-nav; min-height: var(--nav-h); background: rgba(8, 10, 19, .86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.nav .wrap { align-items: center; padding-block: .7rem; min-height: var(--nav-h); }
+.nav .menus { align-items: center; }
+.brand { display: inline-flex; align-items: center; gap: .6rem; }
+.brand img { width: 1.75rem; height: 1.75rem; }
+/* Where the browser can follow the scroll, the bar starts clear over the photograph and darkens as the page moves */
+@supports (animation-timeline: scroll()) {
+  .nav { animation: nav-in linear both; animation-timeline: scroll(root); animation-range: 0 10rem; }
+  @keyframes nav-in { from { background-color: rgba(8, 10, 19, 0); -webkit-backdrop-filter: blur(0); backdrop-filter: blur(0); } }
+}
+@media (max-width: 44rem) {
+  html { scroll-padding-top: 6.25rem; }   /* the bar may take two lines here */
+  .brand span, .nav li.home { display: none; }  /* on a phone the mark is the way home, and the bar fits on one line */
+  .nav .wrap { flex-wrap: nowrap; gap: .5rem .8rem; width: min(100% - 2rem, 68rem); }
+  .nav .menus { flex: 1; flex-wrap: wrap; justify-content: space-between; gap: .1rem .8rem; }
+  .nav ul { flex-wrap: nowrap; gap: .4rem .9rem; }
+  .nav a { font-size: 1.1rem; }
+  .nav .langs { gap: .6rem; }
+  .nav .langs a { font-size: .95rem; }
+  .hero.short .actions { gap: .5rem; }
+  .hero.short .button { font-size: 1.2rem; padding: .5em .8em .55em; }
+}
+
+/* --- accounts: one closed block per platform -------------------------------------------------------- */
+.platforms { margin-top: 1.75rem; }
+.platform table { margin: 0 0 1.5rem; }
+.platform.waiting { margin: 0; padding: 1rem 0; border-top: 1px solid var(--line); font: 500 1.6rem/1.15 var(--display); color: rgba(234, 223, 196, .55); }
+.platform.waiting span { display: block; font: 400 1rem/1.4 var(--body); }
+.platform td a:visited { color: #8a8474; }   /* an account already opened */
+@media (max-width: 40rem) {
+  .platform tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem 1rem; align-items: baseline; }
+  .platform td:last-child { grid-column: 1 / -1; font-size: .9rem; color: rgba(234, 223, 196, .7); }
+}
+.files code { -webkit-user-select: all; user-select: all; }   /* one click selects the whole address, ready to copy */
+@media (min-width: 52rem) {   /* label, address and link on one line */
+  .files li { display: grid; grid-template-columns: 9rem minmax(0, 1fr) auto; gap: 1.5rem; align-items: baseline; }
+  .files code { margin: 0; }
+}
+
+/* --- method: where things are on the page ------------------------------------------------------------ */
+.toc { margin-bottom: 3rem; padding: 1.1rem 0 1.2rem; border-block: 1px solid var(--line); }
+.toc p { margin: 0 0 .4rem; font: 500 1.1rem/1.2 var(--display); letter-spacing: .05em; color: rgba(234, 223, 196, .7); }
+.toc ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; }
+
+/* --- small things --------------------------------------------------------------------------------- */
+.sign { margin-bottom: .2rem; color: #fff; }
+.more { font-size: 1rem; }
+.credit a { color: inherit; text-decoration: none; }
+.credit a:hover { color: #fff; text-decoration: underline; }
+.foot { list-style: none; margin: 0 0 1.2rem; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; font: 500 1.2rem/1.2 var(--display); letter-spacing: .03em; }
+.foot a { display: inline-block; text-decoration: none; }
+.foot a::first-letter { text-transform: uppercase; }
+/* On a narrow screen the text of a band sits on the photograph itself: darken all of it, not only the left */
+@media (max-width: 52rem) { .band::after { background: linear-gradient(rgba(8, 10, 19, .9), rgba(8, 10, 19, .84)); } }
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }

@@ -10,56 +10,69 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.webforhumans.org/es/block">
 <meta property="og:image" content="https://www.webforhumans.org/img/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.webforhumans.org/es/block">
 <link rel="alternate" hreflang="en" href="https://www.webforhumans.org/block">
 <link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/block">
 <link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/block">
 <link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/block">
 <link rel="alternate" hreflang="x-default" href="https://www.webforhumans.org/block">
-<link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080a13">
+<link rel="icon" href="../icon.png?v=86d37d52">
+<link rel="apple-touch-icon" href="../icon.png?v=86d37d52">
+<link rel="preload" href="../fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=f8a3225c">
 </head>
 <body>
+<a class="skip" href="#main">Saltar al contenido</a>
 <header class="nav">
   <div class="wrap">
-    <a href="./" class="brand">Web for Humans</a>
+    <a href="./" class="brand" aria-label="Web for Humans, Inicio"><img src="../icon.png?v=86d37d52" alt="" width="28" height="28"><span>Web for Humans</span></a>
     <div class="menus">
       <nav aria-label="Web for Humans">
         <ul>
-          <li><a href="./">Inicio</a></li>
-          <li><a href="block.html" aria-current="page">Bloquear</a></li>
-          <li><a href="method.html">Método</a></li>
+          <li class="home"><a href="./">Inicio</a></li>
+          <li><a href="block" aria-current="page">Bloquear</a></li>
+          <li><a href="method">Método</a></li>
           <li><a href="https://ko-fi.com/aurelienmontigny">Apoyar</a></li>
         </ul>
       </nav>
       <nav aria-label="Idioma">
         <ul class="langs">
-          <li><a href="../block.html" lang="en" hreflang="en" title="English">EN</a></li>
-          <li><a href="../fr/block.html" lang="fr" hreflang="fr" title="Français">FR</a></li>
-          <li><a href="../es/block.html" lang="es" hreflang="es" title="Español" aria-current="true">ES</a></li>
-          <li><a href="../de/block.html" lang="de" hreflang="de" title="Deutsch">DE</a></li>
+          <li><a href="../block" lang="en" hreflang="en" title="English">EN</a></li>
+          <li><a href="../fr/block" lang="fr" hreflang="fr" title="Français">FR</a></li>
+          <li><a href="../es/block" lang="es" hreflang="es" title="Español" aria-current="true">ES</a></li>
+          <li><a href="../de/block" lang="de" hreflang="de" title="Deutsch">DE</a></li>
         </ul>
       </nav>
     </div>
   </div>
 </header>
 <div class="hero short">
-  <img src="../img/insomnie.webp" alt="Luces de ciudad azules y rojas, desenfocadas, reflejadas en una acera mojada." width="1200" height="1800">
+  <img src="../img/insomnie.webp" alt="Luces de ciudad azules y rojas, desenfocadas, reflejadas en una acera mojada." width="1200" height="1800" fetchpriority="high">
   <div class="wrap">
     <h1>Bloquear</h1>
     <p class="say">Cuentas, sitios y ajustes. Bloqueas tú, desde tu cuenta y tu navegador. Nosotros mantenemos las listas.</p>
+    <div class="actions">
+      <a class="button" href="#accounts">Cuentas</a>
+      <a class="button" href="#sites">Sitios web</a>
+      <a class="button" href="#settings">Ajustes</a>
+    </div>
   </div>
-  <p class="credit">Insomnie 1, de la serie Les belles Dystopies, 2024</p>
+  <p class="credit"><a href="https://aurelienvpm.com" referrerpolicy="origin">Insomnie 1, de la serie Les belles Dystopies, 2024</a></p>
 </div>
 
-<main>
+<main id="main">
   <section>
     <div class="wrap">
       <h2>Cómo funciona</h2>
       <ol class="steps">
-        <li><b>Elige lo que te molesta</b>Cuentas de empresas en tu muro, sitios de IA en tus resultados o las funciones de IA integradas en tu navegador y tu buscador.</li>
+        <li><b>Elige lo que te molesta</b><a href='#accounts'>Cuentas de empresas en tu muro</a>, <a href='#sites'>sitios de IA en tus resultados</a> o <a href='#settings'>las funciones de IA integradas en tu navegador y tu buscador</a>.</li>
         <li><b>Bloquéalo tú</b>Abre una cuenta y bloquéala, suscríbete a una lista en el bloqueador que ya usas o cambia un ajuste. Nada aquí actúa en tu nombre.</li>
-        <li><b>Dinos qué falta</b>Las listas se escriben a mano. <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>Propón una entrada o avisa de un error</a>, y lee <a href='method.html'>cómo se eligen las entradas</a>.</li>
+        <li><b>Dinos qué falta</b>Las listas se escriben a mano. <a href='https://github.com/aurelienmontigny/web-for-humans/issues'>Propón una entrada o avisa de un error</a>, y lee <a href='method'>cómo se eligen las entradas</a>.</li>
       </ol>
     </div>
   </section>
@@ -68,101 +81,107 @@
     <div class="wrap">
       <h2>Cuentas</h2>
       <p class="lede text">Cuentas oficiales de empresas y productos de IA. Abre una y usa la función Bloquear o Silenciar de la propia plataforma.</p>
-      <ul class="platforms">
-        <li><a href="#x">X 24</a></li>
-        <li><a href="#instagram">Instagram 10</a></li>
-        <li><a href="#facebook">Facebook 3</a></li>
-        <li><a href="#tiktok">TikTok 6</a></li>
-        <li><a href="#youtube">YouTube 14</a></li>
-      </ul>
-      <h3 id="x" class="gap">X</h3>
-      <table>
-        <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
-        <tbody>
-          <tr><td>OpenAI</td><td><a href="https://x.com/OpenAI" rel="noopener nofollow">@OpenAI</a></td><td>Cuenta oficial de la empresa de IA OpenAI</td></tr>
-          <tr><td>ChatGPT</td><td><a href="https://x.com/ChatGPT" rel="noopener nofollow">@ChatGPT</a></td><td>Cuenta oficial de ChatGPT, producto de IA de OpenAI</td></tr>
-          <tr><td>Anthropic</td><td><a href="https://x.com/AnthropicAI" rel="noopener nofollow">@AnthropicAI</a></td><td>Cuenta oficial de la empresa de IA Anthropic</td></tr>
-          <tr><td>Claude</td><td><a href="https://x.com/claudeai" rel="noopener nofollow">@claudeai</a></td><td>Cuenta oficial de Claude, producto de IA de Anthropic</td></tr>
-          <tr><td>Google DeepMind</td><td><a href="https://x.com/GoogleDeepMind" rel="noopener nofollow">@GoogleDeepMind</a></td><td>Cuenta oficial de la empresa de IA Google DeepMind</td></tr>
-          <tr><td>Google Gemini</td><td><a href="https://x.com/GeminiApp" rel="noopener nofollow">@GeminiApp</a></td><td>Cuenta oficial de Google Gemini, producto de IA de Google</td></tr>
-          <tr><td>Google AI</td><td><a href="https://x.com/GoogleAI" rel="noopener nofollow">@GoogleAI</a></td><td>Cuenta oficial de IA de Google</td></tr>
-          <tr><td>Microsoft Copilot</td><td><a href="https://x.com/MSFTCopilot" rel="noopener nofollow">@MSFTCopilot</a></td><td>Cuenta oficial de Microsoft Copilot, producto de IA de Microsoft</td></tr>
-          <tr><td>AI at Meta</td><td><a href="https://x.com/AIatMeta" rel="noopener nofollow">@AIatMeta</a></td><td>Cuenta oficial de IA de Meta</td></tr>
-          <tr><td>SpaceX Super Intelligence</td><td><a href="https://x.com/SpaceXSI" rel="noopener nofollow">@SpaceXSI</a></td><td>Cuenta oficial de la empresa de IA SpaceX Super Intelligence</td></tr>
-          <tr><td>Grok</td><td><a href="https://x.com/grok" rel="noopener nofollow">@grok</a></td><td>Cuenta oficial de Grok, producto de IA de SpaceX</td></tr>
-          <tr><td>Mistral</td><td><a href="https://x.com/MistralAI" rel="noopener nofollow">@MistralAI</a></td><td>Cuenta oficial de la empresa de IA Mistral</td></tr>
-          <tr><td>Perplexity</td><td><a href="https://x.com/perplexity_ai" rel="noopener nofollow">@perplexity_ai</a></td><td>Cuenta oficial de la empresa de IA Perplexity</td></tr>
-          <tr><td>DeepSeek</td><td><a href="https://x.com/deepseek_ai" rel="noopener nofollow">@deepseek_ai</a></td><td>Cuenta oficial de la empresa de IA DeepSeek</td></tr>
-          <tr><td>Midjourney</td><td><a href="https://x.com/midjourney" rel="noopener nofollow">@midjourney</a></td><td>Cuenta oficial de la empresa de IA Midjourney</td></tr>
-          <tr><td>Stability AI</td><td><a href="https://x.com/StabilityAI" rel="noopener nofollow">@StabilityAI</a></td><td>Cuenta oficial de la empresa de IA Stability AI</td></tr>
-          <tr><td>Runway</td><td><a href="https://x.com/runwayml" rel="noopener nofollow">@runwayml</a></td><td>Cuenta oficial de la empresa de IA Runway</td></tr>
-          <tr><td>Pika</td><td><a href="https://x.com/pika_labs" rel="noopener nofollow">@pika_labs</a></td><td>Cuenta oficial de la empresa de IA Pika</td></tr>
-          <tr><td>Luma AI</td><td><a href="https://x.com/LumaLabsAI" rel="noopener nofollow">@LumaLabsAI</a></td><td>Cuenta oficial de la empresa de IA Luma AI</td></tr>
-          <tr><td>ElevenLabs</td><td><a href="https://x.com/ElevenLabs" rel="noopener nofollow">@ElevenLabs</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
-          <tr><td>Udio</td><td><a href="https://x.com/udiomusic" rel="noopener nofollow">@udiomusic</a></td><td>Cuenta oficial de la empresa de IA Udio</td></tr>
-          <tr><td>Character.AI</td><td><a href="https://x.com/character_ai" rel="noopener nofollow">@character_ai</a></td><td>Cuenta oficial de la empresa de IA Character.AI</td></tr>
-          <tr><td>HeyGen</td><td><a href="https://x.com/HeyGen" rel="noopener nofollow">@HeyGen</a></td><td>Cuenta oficial de la empresa de IA HeyGen</td></tr>
-          <tr><td>Synthesia</td><td><a href="https://x.com/synthesiaIO" rel="noopener nofollow">@synthesiaIO</a></td><td>Cuenta oficial de la empresa de IA Synthesia</td></tr>
-        </tbody>
-      </table>
-      <h3 id="instagram" class="gap">Instagram</h3>
-      <table>
-        <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
-        <tbody>
-          <tr><td>OpenAI</td><td><a href="https://www.instagram.com/openai/" rel="noopener nofollow">@openai</a></td><td>Cuenta oficial de la empresa de IA OpenAI</td></tr>
-          <tr><td>Google DeepMind</td><td><a href="https://www.instagram.com/googledeepmind/" rel="noopener nofollow">@googledeepmind</a></td><td>Cuenta oficial de la empresa de IA Google DeepMind</td></tr>
-          <tr><td>Perplexity</td><td><a href="https://www.instagram.com/perplexity/" rel="noopener nofollow">@perplexity</a></td><td>Cuenta oficial de la empresa de IA Perplexity</td></tr>
-          <tr><td>Runway</td><td><a href="https://www.instagram.com/runwayapp/" rel="noopener nofollow">@runwayapp</a></td><td>Cuenta oficial de la empresa de IA Runway</td></tr>
-          <tr><td>Pika</td><td><a href="https://www.instagram.com/pika_labs/" rel="noopener nofollow">@pika_labs</a></td><td>Cuenta oficial de la empresa de IA Pika</td></tr>
-          <tr><td>Luma AI</td><td><a href="https://www.instagram.com/lumalabsai/" rel="noopener nofollow">@lumalabsai</a></td><td>Cuenta oficial de la empresa de IA Luma AI</td></tr>
-          <tr><td>ElevenLabs</td><td><a href="https://www.instagram.com/elevenlabs/" rel="noopener nofollow">@elevenlabs</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
-          <tr><td>Character.AI</td><td><a href="https://www.instagram.com/characterai/" rel="noopener nofollow">@characterai</a></td><td>Cuenta oficial de la empresa de IA Character.AI</td></tr>
-          <tr><td>HeyGen</td><td><a href="https://www.instagram.com/heygen_official/" rel="noopener nofollow">@heygen_official</a></td><td>Cuenta oficial de la empresa de IA HeyGen</td></tr>
-          <tr><td>Udio</td><td><a href="https://www.instagram.com/udiomusic/" rel="noopener nofollow">@udiomusic</a></td><td>Cuenta oficial de la empresa de IA Udio</td></tr>
-        </tbody>
-      </table>
-      <h3 id="facebook" class="gap">Facebook</h3>
-      <table>
-        <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
-        <tbody>
-          <tr><td>AI at Meta</td><td><a href="https://www.facebook.com/AIatMeta" rel="noopener nofollow">@AIatMeta</a></td><td>Cuenta oficial de IA de Meta</td></tr>
-          <tr><td>Pika</td><td><a href="https://www.facebook.com/pikalabs" rel="noopener nofollow">@pikalabs</a></td><td>Cuenta oficial de la empresa de IA Pika</td></tr>
-          <tr><td>ElevenLabs</td><td><a href="https://www.facebook.com/elevenlabsio" rel="noopener nofollow">@elevenlabsio</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
-        </tbody>
-      </table>
-      <h3 id="tiktok" class="gap">TikTok</h3>
-      <table>
-        <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
-        <tbody>
-          <tr><td>OpenAI</td><td><a href="https://www.tiktok.com/@openai" rel="noopener nofollow">@openai</a></td><td>Cuenta oficial de la empresa de IA OpenAI</td></tr>
-          <tr><td>Luma AI</td><td><a href="https://www.tiktok.com/@lumalabsai" rel="noopener nofollow">@lumalabsai</a></td><td>Cuenta oficial de la empresa de IA Luma AI</td></tr>
-          <tr><td>ElevenLabs</td><td><a href="https://www.tiktok.com/@elevenlabs" rel="noopener nofollow">@elevenlabs</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
-          <tr><td>Character.AI</td><td><a href="https://www.tiktok.com/@characterai" rel="noopener nofollow">@characterai</a></td><td>Cuenta oficial de la empresa de IA Character.AI</td></tr>
-          <tr><td>HeyGen</td><td><a href="https://www.tiktok.com/@heygen.com" rel="noopener nofollow">@heygen.com</a></td><td>Cuenta oficial de la empresa de IA HeyGen</td></tr>
-          <tr><td>Udio</td><td><a href="https://www.tiktok.com/@udiomusic" rel="noopener nofollow">@udiomusic</a></td><td>Cuenta oficial de la empresa de IA Udio</td></tr>
-        </tbody>
-      </table>
-      <h3 id="youtube" class="gap">YouTube</h3>
-      <table>
-        <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
-        <tbody>
-          <tr><td>OpenAI</td><td><a href="https://www.youtube.com/OpenAI" rel="noopener nofollow">@OpenAI</a></td><td>Cuenta oficial de la empresa de IA OpenAI</td></tr>
-          <tr><td>Anthropic</td><td><a href="https://www.youtube.com/@anthropic-ai" rel="noopener nofollow">@anthropic-ai</a></td><td>Cuenta oficial de la empresa de IA Anthropic</td></tr>
-          <tr><td>Google DeepMind</td><td><a href="https://www.youtube.com/@googledeepmind" rel="noopener nofollow">@googledeepmind</a></td><td>Cuenta oficial de la empresa de IA Google DeepMind</td></tr>
-          <tr><td>AI at Meta</td><td><a href="https://www.youtube.com/@aiatmeta" rel="noopener nofollow">@aiatmeta</a></td><td>Cuenta oficial de IA de Meta</td></tr>
-          <tr><td>Mistral</td><td><a href="https://www.youtube.com/@MistralAIOfficial" rel="noopener nofollow">@MistralAIOfficial</a></td><td>Cuenta oficial de la empresa de IA Mistral</td></tr>
-          <tr><td>Perplexity</td><td><a href="https://www.youtube.com/channel/UCYqxnCFtaC4-iC_bwt2bRLg" rel="noopener nofollow">YouTube</a></td><td>Cuenta oficial de la empresa de IA Perplexity</td></tr>
-          <tr><td>Stability AI</td><td><a href="https://www.youtube.com/@Stability_AI" rel="noopener nofollow">@Stability_AI</a></td><td>Cuenta oficial de la empresa de IA Stability AI</td></tr>
-          <tr><td>Runway</td><td><a href="https://www.youtube.com/runwayml" rel="noopener nofollow">@runwayml</a></td><td>Cuenta oficial de la empresa de IA Runway</td></tr>
-          <tr><td>Pika</td><td><a href="https://www.youtube.com/@pika_labs" rel="noopener nofollow">@pika_labs</a></td><td>Cuenta oficial de la empresa de IA Pika</td></tr>
-          <tr><td>Luma AI</td><td><a href="https://www.youtube.com/@lumalabsai" rel="noopener nofollow">@lumalabsai</a></td><td>Cuenta oficial de la empresa de IA Luma AI</td></tr>
-          <tr><td>ElevenLabs</td><td><a href="https://www.youtube.com/@elevenlabs" rel="noopener nofollow">@elevenlabs</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
-          <tr><td>Character.AI</td><td><a href="https://www.youtube.com/channel/UCGacRFAnHX9LJaDe56qVGnQ" rel="noopener nofollow">YouTube</a></td><td>Cuenta oficial de la empresa de IA Character.AI</td></tr>
-          <tr><td>HeyGen</td><td><a href="https://www.youtube.com/@heygen_official" rel="noopener nofollow">@heygen_official</a></td><td>Cuenta oficial de la empresa de IA HeyGen</td></tr>
-          <tr><td>Synthesia</td><td><a href="https://www.youtube.com/channel/UC0Rqs6pyPoGaMT5HFMFdslg" rel="noopener nofollow">YouTube</a></td><td>Cuenta oficial de la empresa de IA Synthesia</td></tr>
-        </tbody>
-      </table>
-      <p class="text after-rows">No se incluye a nadie por «parecer IA». Una cuenta solo se añade si pertenece a una empresa o producto de IA, o si ella misma declara que su contenido es generado. <a href='method.html'>Las reglas y cómo pedir una corrección.</a></p>
+      <p class="text">Cada enlace se abre en una pestaña nueva. Los que ya has abierto se vuelven grises, para que veas por dónde ibas.</p>
+      <div class="platforms">
+      <details class="platform" id="x">
+        <summary>X <span>24 cuentas</span></summary>
+        <table>
+          <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
+          <tbody>
+            <tr><td>OpenAI</td><td><a href="https://x.com/OpenAI" target="_blank" rel="noopener nofollow">@OpenAI</a></td><td>Cuenta oficial de la empresa de IA OpenAI</td></tr>
+            <tr><td>ChatGPT</td><td><a href="https://x.com/ChatGPT" target="_blank" rel="noopener nofollow">@ChatGPT</a></td><td>Cuenta oficial de ChatGPT, producto de IA de OpenAI</td></tr>
+            <tr><td>Anthropic</td><td><a href="https://x.com/AnthropicAI" target="_blank" rel="noopener nofollow">@AnthropicAI</a></td><td>Cuenta oficial de la empresa de IA Anthropic</td></tr>
+            <tr><td>Claude</td><td><a href="https://x.com/claudeai" target="_blank" rel="noopener nofollow">@claudeai</a></td><td>Cuenta oficial de Claude, producto de IA de Anthropic</td></tr>
+            <tr><td>Google DeepMind</td><td><a href="https://x.com/GoogleDeepMind" target="_blank" rel="noopener nofollow">@GoogleDeepMind</a></td><td>Cuenta oficial de la empresa de IA Google DeepMind</td></tr>
+            <tr><td>Google Gemini</td><td><a href="https://x.com/GeminiApp" target="_blank" rel="noopener nofollow">@GeminiApp</a></td><td>Cuenta oficial de Google Gemini, producto de IA de Google</td></tr>
+            <tr><td>Google AI</td><td><a href="https://x.com/GoogleAI" target="_blank" rel="noopener nofollow">@GoogleAI</a></td><td>Cuenta oficial de IA de Google</td></tr>
+            <tr><td>Microsoft Copilot</td><td><a href="https://x.com/MSFTCopilot" target="_blank" rel="noopener nofollow">@MSFTCopilot</a></td><td>Cuenta oficial de Microsoft Copilot, producto de IA de Microsoft</td></tr>
+            <tr><td>AI at Meta</td><td><a href="https://x.com/AIatMeta" target="_blank" rel="noopener nofollow">@AIatMeta</a></td><td>Cuenta oficial de IA de Meta</td></tr>
+            <tr><td>SpaceX Super Intelligence</td><td><a href="https://x.com/SpaceXSI" target="_blank" rel="noopener nofollow">@SpaceXSI</a></td><td>Cuenta oficial de la empresa de IA SpaceX Super Intelligence</td></tr>
+            <tr><td>Grok</td><td><a href="https://x.com/grok" target="_blank" rel="noopener nofollow">@grok</a></td><td>Cuenta oficial de Grok, producto de IA de SpaceX</td></tr>
+            <tr><td>Mistral</td><td><a href="https://x.com/MistralAI" target="_blank" rel="noopener nofollow">@MistralAI</a></td><td>Cuenta oficial de la empresa de IA Mistral</td></tr>
+            <tr><td>Perplexity</td><td><a href="https://x.com/perplexity_ai" target="_blank" rel="noopener nofollow">@perplexity_ai</a></td><td>Cuenta oficial de la empresa de IA Perplexity</td></tr>
+            <tr><td>DeepSeek</td><td><a href="https://x.com/deepseek_ai" target="_blank" rel="noopener nofollow">@deepseek_ai</a></td><td>Cuenta oficial de la empresa de IA DeepSeek</td></tr>
+            <tr><td>Midjourney</td><td><a href="https://x.com/midjourney" target="_blank" rel="noopener nofollow">@midjourney</a></td><td>Cuenta oficial de la empresa de IA Midjourney</td></tr>
+            <tr><td>Stability AI</td><td><a href="https://x.com/StabilityAI" target="_blank" rel="noopener nofollow">@StabilityAI</a></td><td>Cuenta oficial de la empresa de IA Stability AI</td></tr>
+            <tr><td>Runway</td><td><a href="https://x.com/runwayml" target="_blank" rel="noopener nofollow">@runwayml</a></td><td>Cuenta oficial de la empresa de IA Runway</td></tr>
+            <tr><td>Pika</td><td><a href="https://x.com/pika_labs" target="_blank" rel="noopener nofollow">@pika_labs</a></td><td>Cuenta oficial de la empresa de IA Pika</td></tr>
+            <tr><td>Luma AI</td><td><a href="https://x.com/LumaLabsAI" target="_blank" rel="noopener nofollow">@LumaLabsAI</a></td><td>Cuenta oficial de la empresa de IA Luma AI</td></tr>
+            <tr><td>ElevenLabs</td><td><a href="https://x.com/ElevenLabs" target="_blank" rel="noopener nofollow">@ElevenLabs</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
+            <tr><td>Udio</td><td><a href="https://x.com/udiomusic" target="_blank" rel="noopener nofollow">@udiomusic</a></td><td>Cuenta oficial de la empresa de IA Udio</td></tr>
+            <tr><td>Character.AI</td><td><a href="https://x.com/character_ai" target="_blank" rel="noopener nofollow">@character_ai</a></td><td>Cuenta oficial de la empresa de IA Character.AI</td></tr>
+            <tr><td>HeyGen</td><td><a href="https://x.com/HeyGen" target="_blank" rel="noopener nofollow">@HeyGen</a></td><td>Cuenta oficial de la empresa de IA HeyGen</td></tr>
+            <tr><td>Synthesia</td><td><a href="https://x.com/synthesiaIO" target="_blank" rel="noopener nofollow">@synthesiaIO</a></td><td>Cuenta oficial de la empresa de IA Synthesia</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <details class="platform" id="instagram">
+        <summary>Instagram <span>10 cuentas</span></summary>
+        <table>
+          <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
+          <tbody>
+            <tr><td>OpenAI</td><td><a href="https://www.instagram.com/openai/" target="_blank" rel="noopener nofollow">@openai</a></td><td>Cuenta oficial de la empresa de IA OpenAI</td></tr>
+            <tr><td>Google DeepMind</td><td><a href="https://www.instagram.com/googledeepmind/" target="_blank" rel="noopener nofollow">@googledeepmind</a></td><td>Cuenta oficial de la empresa de IA Google DeepMind</td></tr>
+            <tr><td>Perplexity</td><td><a href="https://www.instagram.com/perplexity/" target="_blank" rel="noopener nofollow">@perplexity</a></td><td>Cuenta oficial de la empresa de IA Perplexity</td></tr>
+            <tr><td>Runway</td><td><a href="https://www.instagram.com/runwayapp/" target="_blank" rel="noopener nofollow">@runwayapp</a></td><td>Cuenta oficial de la empresa de IA Runway</td></tr>
+            <tr><td>Pika</td><td><a href="https://www.instagram.com/pika_labs/" target="_blank" rel="noopener nofollow">@pika_labs</a></td><td>Cuenta oficial de la empresa de IA Pika</td></tr>
+            <tr><td>Luma AI</td><td><a href="https://www.instagram.com/lumalabsai/" target="_blank" rel="noopener nofollow">@lumalabsai</a></td><td>Cuenta oficial de la empresa de IA Luma AI</td></tr>
+            <tr><td>ElevenLabs</td><td><a href="https://www.instagram.com/elevenlabs/" target="_blank" rel="noopener nofollow">@elevenlabs</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
+            <tr><td>Character.AI</td><td><a href="https://www.instagram.com/characterai/" target="_blank" rel="noopener nofollow">@characterai</a></td><td>Cuenta oficial de la empresa de IA Character.AI</td></tr>
+            <tr><td>HeyGen</td><td><a href="https://www.instagram.com/heygen_official/" target="_blank" rel="noopener nofollow">@heygen_official</a></td><td>Cuenta oficial de la empresa de IA HeyGen</td></tr>
+            <tr><td>Udio</td><td><a href="https://www.instagram.com/udiomusic/" target="_blank" rel="noopener nofollow">@udiomusic</a></td><td>Cuenta oficial de la empresa de IA Udio</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <details class="platform" id="facebook">
+        <summary>Facebook <span>3 cuentas</span></summary>
+        <table>
+          <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
+          <tbody>
+            <tr><td>AI at Meta</td><td><a href="https://www.facebook.com/AIatMeta" target="_blank" rel="noopener nofollow">@AIatMeta</a></td><td>Cuenta oficial de IA de Meta</td></tr>
+            <tr><td>Pika</td><td><a href="https://www.facebook.com/pikalabs" target="_blank" rel="noopener nofollow">@pikalabs</a></td><td>Cuenta oficial de la empresa de IA Pika</td></tr>
+            <tr><td>ElevenLabs</td><td><a href="https://www.facebook.com/elevenlabsio" target="_blank" rel="noopener nofollow">@elevenlabsio</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <details class="platform" id="tiktok">
+        <summary>TikTok <span>6 cuentas</span></summary>
+        <table>
+          <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
+          <tbody>
+            <tr><td>OpenAI</td><td><a href="https://www.tiktok.com/@openai" target="_blank" rel="noopener nofollow">@openai</a></td><td>Cuenta oficial de la empresa de IA OpenAI</td></tr>
+            <tr><td>Luma AI</td><td><a href="https://www.tiktok.com/@lumalabsai" target="_blank" rel="noopener nofollow">@lumalabsai</a></td><td>Cuenta oficial de la empresa de IA Luma AI</td></tr>
+            <tr><td>ElevenLabs</td><td><a href="https://www.tiktok.com/@elevenlabs" target="_blank" rel="noopener nofollow">@elevenlabs</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
+            <tr><td>Character.AI</td><td><a href="https://www.tiktok.com/@characterai" target="_blank" rel="noopener nofollow">@characterai</a></td><td>Cuenta oficial de la empresa de IA Character.AI</td></tr>
+            <tr><td>HeyGen</td><td><a href="https://www.tiktok.com/@heygen.com" target="_blank" rel="noopener nofollow">@heygen.com</a></td><td>Cuenta oficial de la empresa de IA HeyGen</td></tr>
+            <tr><td>Udio</td><td><a href="https://www.tiktok.com/@udiomusic" target="_blank" rel="noopener nofollow">@udiomusic</a></td><td>Cuenta oficial de la empresa de IA Udio</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <details class="platform" id="youtube">
+        <summary>YouTube <span>14 cuentas</span></summary>
+        <table>
+          <thead><tr><th>Cuenta</th><th>Usuario</th><th>Por qué está en la lista</th></tr></thead>
+          <tbody>
+            <tr><td>OpenAI</td><td><a href="https://www.youtube.com/OpenAI" target="_blank" rel="noopener nofollow">@OpenAI</a></td><td>Cuenta oficial de la empresa de IA OpenAI</td></tr>
+            <tr><td>Anthropic</td><td><a href="https://www.youtube.com/@anthropic-ai" target="_blank" rel="noopener nofollow">@anthropic-ai</a></td><td>Cuenta oficial de la empresa de IA Anthropic</td></tr>
+            <tr><td>Google DeepMind</td><td><a href="https://www.youtube.com/@googledeepmind" target="_blank" rel="noopener nofollow">@googledeepmind</a></td><td>Cuenta oficial de la empresa de IA Google DeepMind</td></tr>
+            <tr><td>AI at Meta</td><td><a href="https://www.youtube.com/@aiatmeta" target="_blank" rel="noopener nofollow">@aiatmeta</a></td><td>Cuenta oficial de IA de Meta</td></tr>
+            <tr><td>Mistral</td><td><a href="https://www.youtube.com/@MistralAIOfficial" target="_blank" rel="noopener nofollow">@MistralAIOfficial</a></td><td>Cuenta oficial de la empresa de IA Mistral</td></tr>
+            <tr><td>Perplexity</td><td><a href="https://www.youtube.com/channel/UCYqxnCFtaC4-iC_bwt2bRLg" target="_blank" rel="noopener nofollow">YouTube</a></td><td>Cuenta oficial de la empresa de IA Perplexity</td></tr>
+            <tr><td>Stability AI</td><td><a href="https://www.youtube.com/@Stability_AI" target="_blank" rel="noopener nofollow">@Stability_AI</a></td><td>Cuenta oficial de la empresa de IA Stability AI</td></tr>
+            <tr><td>Runway</td><td><a href="https://www.youtube.com/runwayml" target="_blank" rel="noopener nofollow">@runwayml</a></td><td>Cuenta oficial de la empresa de IA Runway</td></tr>
+            <tr><td>Pika</td><td><a href="https://www.youtube.com/@pika_labs" target="_blank" rel="noopener nofollow">@pika_labs</a></td><td>Cuenta oficial de la empresa de IA Pika</td></tr>
+            <tr><td>Luma AI</td><td><a href="https://www.youtube.com/@lumalabsai" target="_blank" rel="noopener nofollow">@lumalabsai</a></td><td>Cuenta oficial de la empresa de IA Luma AI</td></tr>
+            <tr><td>ElevenLabs</td><td><a href="https://www.youtube.com/@elevenlabs" target="_blank" rel="noopener nofollow">@elevenlabs</a></td><td>Cuenta oficial de la empresa de IA ElevenLabs</td></tr>
+            <tr><td>Character.AI</td><td><a href="https://www.youtube.com/channel/UCGacRFAnHX9LJaDe56qVGnQ" target="_blank" rel="noopener nofollow">YouTube</a></td><td>Cuenta oficial de la empresa de IA Character.AI</td></tr>
+            <tr><td>HeyGen</td><td><a href="https://www.youtube.com/@heygen_official" target="_blank" rel="noopener nofollow">@heygen_official</a></td><td>Cuenta oficial de la empresa de IA HeyGen</td></tr>
+            <tr><td>Synthesia</td><td><a href="https://www.youtube.com/channel/UC0Rqs6pyPoGaMT5HFMFdslg" target="_blank" rel="noopener nofollow">YouTube</a></td><td>Cuenta oficial de la empresa de IA Synthesia</td></tr>
+          </tbody>
+        </table>
+      </details>
+      </div>
+      <p class="text after-rows">No se incluye a nadie por «parecer IA». Una cuenta solo se añade si pertenece a una empresa o producto de IA, o si ella misma declara que su contenido es generado. <a href='method'>Las reglas y cómo pedir una corrección.</a></p>
     </div>
   </section>
 
@@ -171,14 +190,14 @@
       <h2>Sitios web</h2>
       <p class="lede text">Las mismas listas que usa la extensión, en formatos que entienden otros bloqueadores. Suscríbete una vez y recibes las actualizaciones.</p>
       <h3 class="gap">Sitios de herramientas de IA</h3>
-      <p class="text">Chatbots y generadores de imágenes, vídeo y voz. 39 entradas, actualizada el 2026-12-17.</p>
+      <p class="text">Chatbots y generadores de imágenes, vídeo y voz. 39 entradas, actualizada el 2026-12-19.</p>
       <ul class="files">
         <li>uBlock Origin <code>https://www.webforhumans.org/lists/ai-tools.ublock.txt</code> <a href="../lists/ai-tools.ublock.txt">Abrir</a></li>
         <li>hosts <code>https://www.webforhumans.org/lists/ai-tools.hosts.txt</code> <a href="../lists/ai-tools.hosts.txt">Abrir</a></li>
         <li>solo dominios <code>https://www.webforhumans.org/lists/ai-tools.domains.txt</code> <a href="../lists/ai-tools.domains.txt">Abrir</a></li>
       </ul>
       <h3 class="gap">Servicios de IA a los que llaman las páginas</h3>
-      <p class="text">Direcciones que las páginas contactan en segundo plano para llegar a un proveedor de IA. 17 entradas, actualizada el 2026-12-17.</p>
+      <p class="text">Direcciones que las páginas contactan en segundo plano para llegar a un proveedor de IA. 17 entradas, actualizada el 2026-12-19.</p>
       <ul class="files">
         <li>uBlock Origin <code>https://www.webforhumans.org/lists/ai-services.ublock.txt</code> <a href="../lists/ai-services.ublock.txt">Abrir</a></li>
         <li>hosts <code>https://www.webforhumans.org/lists/ai-services.hosts.txt</code> <a href="../lists/ai-services.hosts.txt">Abrir</a></li>
@@ -284,7 +303,7 @@
   </section>
 
   <div class="band">
-    <img src="../img/late-shift.webp" alt="" width="2000" height="1333" loading="lazy">
+    <img src="../img/late-shift.webp" srcset="../img/late-shift-800.webp 800w, ../img/late-shift.webp 2000w" sizes="(max-width: 52rem) 50vw, 100vw" alt="" width="2000" height="1333" loading="lazy" decoding="async">
     <div class="wrap">
       <div class="text">
         <h2>Las listas se revisan a mano</h2>
@@ -292,14 +311,20 @@
         <div class="actions"><a class="button lit" href="https://ko-fi.com/aurelienmontigny">Apoyar en Ko-fi</a></div>
       </div>
     </div>
-    <p class="credit">Late shift, de la serie Backroom Colors, 2020</p>
+    <p class="credit"><a href="https://aurelienvpm.com" referrerpolicy="origin">Late shift, de la serie Backroom Colors, 2020</a></p>
   </div>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Web for Humans es obra de Aurélien Montigny. Código bajo licencia GPL-3.0, fotografías © Aurélien Montigny, todos los derechos reservados.</p>
-    <p><a href="block.html">Bloquear</a>, <a href="method.html">método y correcciones</a>, <a href="method.html#legal">aviso legal</a>, <a href="https://github.com/aurelienmontigny/web-for-humans">código en GitHub</a>, <a href="https://ko-fi.com/aurelienmontigny">apoyar en Ko-fi</a>.</p>
+    <ul class="foot">
+      <li><a href="block">Bloquear</a></li>
+      <li><a href="method">método y correcciones</a></li>
+      <li><a href="method#legal">aviso legal</a></li>
+      <li><a href="https://github.com/aurelienmontigny/web-for-humans">código en GitHub</a></li>
+      <li><a href="https://ko-fi.com/aurelienmontigny">apoyar en Ko-fi</a></li>
+    </ul>
+    <p>Web for Humans es obra de Aurélien Montigny. Código bajo licencia GPL-3.0, fotografías © <a href="https://aurelienvpm.com" referrerpolicy="origin">Aurélien Montigny</a>, todos los derechos reservados.</p>
     <p>Este sitio no usa cookies, scripts ni rastreadores, y no carga nada desde otros sitios.</p>
   </div>
 </footer>

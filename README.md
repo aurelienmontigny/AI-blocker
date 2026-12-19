@@ -78,7 +78,12 @@ The pages in `docs/` are generated. Edit the sources instead, then rebuild:
 ```sh
 npm run site             # rebuilds every page in every language, and docs/lists/
 npm run site -- --draft  # same, but also shows accounts nobody has checked yet (preview only)
+npm run site -- --local  # same, with .html kept in the links, to open the pages straight from the folder
 ```
+
+Links between pages are written without `.html` (`/block`, not `/block.html`), because the host serves them that way and would otherwise answer each click with a redirect. Use `--local` for a build you can browse as plain files, and do not commit it.
+
+Before pushing, `python3 scripts/check-site.py docs` checks every link and anchor on every page, and that nothing is loaded from another site.
 
 To add a language, copy `site/i18n/en.json`, translate it, and add its code to `LANGS` in `scripts/build-site.mjs`.
 
@@ -100,6 +105,8 @@ src/
   rules/cosmetic.json      curated element hiding rules
 scripts/build.mjs          builds both targets, generates the network rulesets
 scripts/test-chrome.py     end-to-end check of the Chrome build, run before a release
+scripts/build-site.mjs     builds the site in docs/ from site/ and data/
+scripts/check-site.py      checks the links and the rules of the built site
 store/                     store images and the publishing guide (PUBLISHING.md)
 ```
 
@@ -109,4 +116,4 @@ Copyright (C) 2026 Aurélien Montigny <aurelien@lcars.fr>
 
 Web for Humans is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It is distributed without any warranty. See [LICENSE](LICENSE) for the full text.
 
-The photographs in `docs/img/` are not covered by this licence: they are by Aurélien Montigny, all rights reserved. The fonts in `docs/fonts/` are Barlow, under the SIL Open Font License.
+The photographs in `docs/img/` are not covered by this licence: they are by Aurélien Montigny, all rights reserved. More of them at [aurelienvpm.com](https://aurelienvpm.com). The fonts in `docs/fonts/` are Barlow, under the SIL Open Font License.

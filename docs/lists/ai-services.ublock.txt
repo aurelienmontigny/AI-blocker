@@ -1,6 +1,6 @@
 ! Title: Web for Humans - AI services called by pages
 ! Homepage: https://www.webforhumans.org/block
-! Last modified: 2026-12-17
+! Last modified: 2026-12-19
 ! Entries: 17
 ! License: GPL-3.0-or-later
 

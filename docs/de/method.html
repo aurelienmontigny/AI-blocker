@@ -10,63 +10,82 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.webforhumans.org/de/method">
 <meta property="og:image" content="https://www.webforhumans.org/img/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.webforhumans.org/de/method">
 <link rel="alternate" hreflang="en" href="https://www.webforhumans.org/method">
 <link rel="alternate" hreflang="fr" href="https://www.webforhumans.org/fr/method">
 <link rel="alternate" hreflang="es" href="https://www.webforhumans.org/es/method">
 <link rel="alternate" hreflang="de" href="https://www.webforhumans.org/de/method">
 <link rel="alternate" hreflang="x-default" href="https://www.webforhumans.org/method">
-<link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080a13">
+<link rel="icon" href="../icon.png?v=86d37d52">
+<link rel="apple-touch-icon" href="../icon.png?v=86d37d52">
+<link rel="preload" href="../fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=f8a3225c">
 </head>
 <body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="nav">
   <div class="wrap">
-    <a href="./" class="brand">Web for Humans</a>
+    <a href="./" class="brand" aria-label="Web for Humans, Start"><img src="../icon.png?v=86d37d52" alt="" width="28" height="28"><span>Web for Humans</span></a>
     <div class="menus">
       <nav aria-label="Web for Humans">
         <ul>
-          <li><a href="./">Start</a></li>
-          <li><a href="block.html">Blockieren</a></li>
-          <li><a href="method.html" aria-current="page">Methode</a></li>
+          <li class="home"><a href="./">Start</a></li>
+          <li><a href="block">Blockieren</a></li>
+          <li><a href="method" aria-current="page">Methode</a></li>
           <li><a href="https://ko-fi.com/aurelienmontigny">Unterstützen</a></li>
         </ul>
       </nav>
       <nav aria-label="Sprache">
         <ul class="langs">
-          <li><a href="../method.html" lang="en" hreflang="en" title="English">EN</a></li>
-          <li><a href="../fr/method.html" lang="fr" hreflang="fr" title="Français">FR</a></li>
-          <li><a href="../es/method.html" lang="es" hreflang="es" title="Español">ES</a></li>
-          <li><a href="../de/method.html" lang="de" hreflang="de" title="Deutsch" aria-current="true">DE</a></li>
+          <li><a href="../method" lang="en" hreflang="en" title="English">EN</a></li>
+          <li><a href="../fr/method" lang="fr" hreflang="fr" title="Français">FR</a></li>
+          <li><a href="../es/method" lang="es" hreflang="es" title="Español">ES</a></li>
+          <li><a href="../de/method" lang="de" hreflang="de" title="Deutsch" aria-current="true">DE</a></li>
         </ul>
       </nav>
     </div>
   </div>
 </header>
 <div class="hero short">
-  <img src="../img/not-all-moments-are-lost.webp" alt="Die Pfeiler eines Eisenbahnviadukts, die aus goldenem Morgennebel aufragen." width="1100" height="1650">
+  <img src="../img/not-all-moments-are-lost.webp" alt="Die Pfeiler eines Eisenbahnviadukts, die aus goldenem Morgennebel aufragen." width="1100" height="1650" fetchpriority="high">
   <div class="wrap">
     <h1>Methode</h1>
     <p class="say">Eine Liste, die Konten und Websites nennt, muss sagen, wie sie entsteht und wie man wieder herunterkommt.</p>
   </div>
-  <p class="credit">Not all moments are lost, aus der Serie Aquæ Sextiæ, 2022</p>
+  <p class="credit"><a href="https://aurelienvpm.com" referrerpolicy="origin">Not all moments are lost, aus der Serie Aquæ Sextiæ, 2022</a></p>
 </div>
 
-<main>
+<main id="main">
   <section>
     <div class="wrap text centered">
-      <h2>Was gelistet wird</h2>
+      <nav class="toc" aria-label="Auf dieser Seite">
+        <p>Auf dieser Seite</p>
+        <ul>
+          <li><a href="#listed">Was gelistet wird</a></li>
+          <li><a href="#not-listed">Was nicht</a></li>
+          <li><a href="#reasons">Jeder Eintrag trägt seinen Grund</a></li>
+          <li><a href="#corrections">Korrekturen, Entfernung und Recht auf Gegendarstellung</a></li>
+          <li><a href="#privacy">Datenschutz</a></li>
+          <li><a href="#legal">Impressum</a></li>
+        </ul>
+      </nav>
+      <h2 id="listed">Was gelistet wird</h2>
       <dl class="rows">
         <div><dt>Konten von Unternehmen und Produkten</dt><dd>Das offizielle Konto eines Unternehmens, dessen Hauptgeschäft generative KI ist, oder eines seiner KI-Produkte.</dd></div>
         <div><dt>Konten, die es selbst sagen</dt><dd>Ein Konto, dessen eigene Bio, dessen Name oder dessen Kennzeichnungen angeben, dass seine Inhalte von KI generiert sind.</dd></div>
         <div><dt>Websites</dt><dd>Werkzeuge für generative KI, die Adressen von KI-Diensten, die Seiten im Hintergrund aufrufen, und Websites, die in großem Umfang generierte Inhalte veröffentlichen und das sagen, oder bei denen eine namentlich genannte Quelle es belegt hat.</dd></div>
       </dl>
 
-      <h2 class="next">Was nicht</h2>
+      <h2 class="next" id="not-listed">Was nicht</h2>
       <p>Niemand wird gelistet, weil seine Texte, seine Kunst oder seine Fotos „nach KI aussehen“. Dieses Urteil liegt zu oft falsch, und es trifft echte Menschen. Raten ist keine Quelle.</p>
       <p>Privatpersonen werden gar nicht gelistet. Wer ein KI-Werkzeug benutzt, landet dadurch auf keiner Liste.</p>
 
-      <h2 class="next">Jeder Eintrag trägt seinen Grund</h2>
+      <h2 class="next" id="reasons">Jeder Eintrag trägt seinen Grund</h2>
       <p>Jeder Eintrag hält fest, was er ist, warum er dort steht und wann er hinzugefügt wurde. Die Datendateien sind im <a href='https://github.com/aurelienmontigny/web-for-humans'>Repository des Projekts</a> öffentlich, mit ihrer gesamten Historie, sodass jeder eine Änderung nachprüfen kann.</p>
       <p>Ein Konto wird erst veröffentlicht, wenn es dem Unternehmen zugeordnet ist: Entweder verlinkt die eigene Website des Unternehmens darauf, oder das Profil ist von der Plattform verifiziert und verlinkt zurück auf diese Website. Die Seite, die als Beleg diente, wird mit dem Eintrag gespeichert.</p>
 
@@ -81,15 +100,21 @@
       <h2 class="next" id="legal">Impressum</h2>
       <p>Herausgeber: Aurélien Montigny. Kontakt: <a href="mailto:aurelien@lcars.fr">aurelien@lcars.fr</a>.</p>
       <p>Hosting: Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States, <a href="https://vercel.com">vercel.com</a>.</p>
-      <p>Der Code der Erweiterung steht unter der GPL-3.0-Lizenz. Die Fotografien auf dieser Website stammen von Aurélien Montigny, alle Rechte vorbehalten.</p>
+      <p>Der Code der Erweiterung steht unter der GPL-3.0-Lizenz. Die Fotografien auf dieser Website stammen von <a href="https://aurelienvpm.com" referrerpolicy="origin">Aurélien Montigny</a>, alle Rechte vorbehalten.</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Web for Humans ist ein Projekt von Aurélien Montigny. Code unter der GPL-3.0-Lizenz, Fotografien © Aurélien Montigny, alle Rechte vorbehalten.</p>
-    <p><a href="block.html">Blockieren</a>, <a href="method.html">Methode und Korrekturen</a>, <a href="method.html#legal">Impressum</a>, <a href="https://github.com/aurelienmontigny/web-for-humans">Code auf GitHub</a>, <a href="https://ko-fi.com/aurelienmontigny">auf Ko-fi unterstützen</a>.</p>
+    <ul class="foot">
+      <li><a href="block">Blockieren</a></li>
+      <li><a href="method">Methode und Korrekturen</a></li>
+      <li><a href="method#legal">Impressum</a></li>
+      <li><a href="https://github.com/aurelienmontigny/web-for-humans">Code auf GitHub</a></li>
+      <li><a href="https://ko-fi.com/aurelienmontigny">auf Ko-fi unterstützen</a></li>
+    </ul>
+    <p>Web for Humans ist ein Projekt von Aurélien Montigny. Code unter der GPL-3.0-Lizenz, Fotografien © <a href="https://aurelienvpm.com" referrerpolicy="origin">Aurélien Montigny</a>, alle Rechte vorbehalten.</p>
     <p>Diese Website verwendet keine Cookies, keine Skripte und keine Tracker und lädt nichts von anderen Websites.</p>
   </div>
 </footer>
