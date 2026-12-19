@@ -50,7 +50,7 @@ for p, x in parsed.items():
         if not resolve(p, src): print('PROBLEM', p, 'missing asset', src); bad += 1
     for a in x.links:
         h = a['href']; n_links += 1
-        if h.startswith(('mailto:',)): continue
+        if h.startswith(('mailto:', 'tel:')): continue
         if re.match(r'^https?://', h):
             host = h.split('/')[2]; ext_hosts[host] = ext_hosts.get(host, 0) + 1
             if a.get('target') == '_blank' and 'noopener' not in (a.get('rel') or ''): print('PROBLEM', p, 'new tab without noopener', h); bad += 1

@@ -213,3 +213,4 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 .tag { display: inline-block; margin-left: .4rem; padding: 0 .35rem; border: 1px solid var(--line); font: 500 .8rem/1.5 var(--display); letter-spacing: .08em; color: rgba(234, 223, 196, .75); vertical-align: .1em; }
 .plain { margin: 0 0 1.1em; padding-left: 1.2rem; }
 .plain li { margin-bottom: .45rem; }
+.links .note { margin-top: .3rem; }   /* where else to find them */

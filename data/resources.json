@@ -1,5 +1,5 @@
 {
-  "_comment": "People and tools linked from the Resources page. One line of description per entry lives in site/i18n (key r.e_<id>). Creators are grouped by the language they publish in, tools by what they are for.",
+  "_comment": "People, guides and tools linked from the Resources page. One line of description per entry lives in site/i18n (key r.e_<id>). Creators are grouped by the language they publish in, tools by what they are for. helpFr is shown on the French page only: the French contacts that stand in for the American helplines named in the guides (descriptions in fr.json, key r.h_<id>).",
   "updated": "2026-12-19",
   "creatorGroups": [
     "cre_en",
@@ -15,25 +15,25 @@
   ],
   "entries": [
     {
-      "id": "zitron",
+      "id": "liz",
       "group": "cre_en",
-      "name": "Ed Zitron",
-      "work": "Where's Your Ed At",
-      "url": "https://www.wheresyoured.at/"
-    },
-    {
-      "id": "doctorow",
-      "group": "cre_en",
-      "name": "Cory Doctorow",
-      "work": "Pluralistic",
-      "url": "https://pluralistic.net/"
-    },
-    {
-      "id": "maiht3k",
-      "group": "cre_en",
-      "name": "Emily M. Bender & Alex Hanna",
-      "work": "Mystery AI Hype Theater 3000",
-      "url": "https://www.dair-institute.org/maiht3k/"
+      "name": "Liz Howard",
+      "work": "lizTheDeveloper",
+      "url": "https://www.lizthe.dev/",
+      "more": [
+        {
+          "label": "YouTube",
+          "url": "https://youtube.com/@LizTheDeveloper"
+        },
+        {
+          "label": "TikTok",
+          "url": "https://tiktok.com/@LizTheDeveloper"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://instagram.com/LizTheDeveloper"
+        }
+      ]
     },
     {
       "id": "marx",
@@ -76,22 +76,10 @@
       "url": "https://grisebouille.net/"
     },
     {
-      "id": "sebsauvage",
-      "group": "cre_fr",
-      "name": "sebsauvage",
-      "url": "https://sebsauvage.net/links/"
-    },
-    {
       "id": "derrac",
       "group": "cre_fr",
       "name": "Louis Derrac",
       "url": "https://louisderrac.com/"
-    },
-    {
-      "id": "korben",
-      "group": "cre_fr",
-      "name": "Korben",
-      "url": "https://korben.info/"
     },
     {
       "id": "ublock",
@@ -190,6 +178,71 @@
       "group": "local",
       "name": "LM Studio",
       "url": "https://lmstudio.ai/"
+    },
+    {
+      "id": "reset",
+      "group": "guides",
+      "name": "Digital Security Reset",
+      "work": "Complete OPSEC & Emotional Wellness Checklist",
+      "url": "https://themultiverse.school/x/digital-security-reset"
+    },
+    {
+      "id": "sixroses",
+      "group": "guides",
+      "name": "Six Roses",
+      "work": "A Digital Safety Guide for Domestic Violence Survivors",
+      "url": "https://themultiverse.school/x/six-roses"
+    }
+  ],
+  "helpFr": [
+    {
+      "id": "17",
+      "name": "17",
+      "tel": "17"
+    },
+    {
+      "id": "114",
+      "name": "114"
+    },
+    {
+      "id": "3919",
+      "name": "3919",
+      "tel": "3919"
+    },
+    {
+      "id": "tchat",
+      "name": "Tchat avec la police ou la gendarmerie",
+      "url": "https://www.service-public.fr/cmi"
+    },
+    {
+      "id": "116006",
+      "name": "116 006",
+      "tel": "116006"
+    },
+    {
+      "id": "memo",
+      "name": "Mémo de Vie",
+      "url": "https://www.france-victimes.fr/index.php/nos-engagements/memo-de-vie"
+    },
+    {
+      "id": "17cyber",
+      "name": "17Cyber",
+      "url": "https://www.cybermalveillance.gouv.fr/17cyber"
+    },
+    {
+      "id": "3018",
+      "name": "3018",
+      "tel": "3018"
+    },
+    {
+      "id": "traces",
+      "name": "Effacer ses traces",
+      "url": "https://arretonslesviolences.gouv.fr/comment-effacer-mes-traces"
+    },
+    {
+      "id": "echap",
+      "name": "Echap",
+      "url": "https://echap.eu.org/"
     }
   ]
 }

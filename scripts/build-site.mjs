@@ -110,21 +110,34 @@ ${p.rows.map((a) => `            <tr><td>${esc(a.name)}</td><td><a href="${esc(a
       </details>` : `      <p class="platform waiting">${esc(p.name)} <span>${t('b.acc_checking')}</span></p>`)).join('\n');
   const accountsHtml = `      <div class="platforms">\n${blocks}\n      </div>${shown.length ? '' : `\n      <p class="text">${t('b.acc_empty')}</p>`}`;
 
-  // Resources: creators by the language they publish in (the page's own language first), tools by what they are for.
-  const row = (e) => `          <div><dt><a href="${esc(e.url)}">${esc(e.name)}</a>${e.work ? ` <span class="work">${esc(e.work)}</span>` : ''}${e.tag ? ` <span class="tag">${esc(e.tag)}</span>` : ''}</dt><dd>${t(`r.e_${e.id}`)}</dd></div>`;
+  // Resources: creators by the language they publish in (the page's own language first), guides, then tools by what they are for.
+  const also = (e) => (e.more ? `<span class="note">${e.more.map((m) => `<a href="${esc(m.url)}">${esc(m.label)}</a>`).join(', ')}</span>` : '');
+  const row = (e) => `          <div><dt><a href="${esc(e.url)}">${esc(e.name)}</a>${e.work ? ` <span class="work">${esc(e.work)}</span>` : ''}${e.tag ? ` <span class="tag">${esc(e.tag)}</span>` : ''}</dt><dd>${t(`r.e_${e.id}`)}${also(e)}</dd></div>`;
+  const rows = (g) => `        <dl class="others links">
+${resources.entries.filter((e) => e.group === g).map(row).join('\n')}
+        </dl>`;
   const group = (g) => `      <div class="text">
         <h3 class="gap">${t(`r.g_${g}`)}</h3>${en[`r.g_${g}_p`] ? `\n        <p>${t(`r.g_${g}_p`)}</p>` : ''}
-        <dl class="others links">
-${resources.entries.filter((e) => e.group === g).map(row).join('\n')}
-        </dl>
+${rows(g)}
       </div>`;
   const creatorsHtml = [...resources.creatorGroups].sort((a, b) => (b === `cre_${lang}`) - (a === `cre_${lang}`)).map(group).join('\n');
   const toolsHtml = resources.toolGroups.map(group).join('\n');
+  // The guides name American helplines. The French page gives the French contacts instead; the numbers can be dialled from a phone.
+  const contact = (h) => (h.url ? `<a href="${esc(h.url)}">${esc(h.name)}</a>` : h.tel ? `<a href="tel:${h.tel}">${esc(h.name)}</a>` : esc(h.name));
+  const helpHtml = lang !== 'fr' ? '' : `
+      <div class="text">
+        <h3 class="gap">${t('r.help_h')}</h3>
+        <dl class="others links">
+${resources.helpFr.map((h) => `          <div><dt>${contact(h)}</dt><dd>${t(`r.h_${h.id}`)}</dd></div>`).join('\n')}
+        </dl>
+        <p class="credit">${t('r.help_note')}</p>
+      </div>`;
+  const guidesHtml = `      <div class="text">\n${rows('guides')}\n      </div>${helpHtml}`;
 
   for (const page of PAGES) {
     const file = page.id === 'index' ? '' : `${page.id}${ext}`;
     const href = (id) => (id === 'index' ? './' : `${id}${ext}`);
-    const body = render(read(`site/templates/${page.id}.html`)).replace('{accounts}', accountsHtml).replace('{sites}', sitesHtml).replace('{creators}', creatorsHtml).replace('{tools}', toolsHtml);
+    const body = render(read(`site/templates/${page.id}.html`)).replace('{accounts}', accountsHtml).replace('{sites}', sitesHtml).replace('{creators}', creatorsHtml).replace('{guides}', guidesHtml).replace('{tools}', toolsHtml);
     const alternates = [...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${cleanUrl(l, page.id)}">`),
       `<link rel="alternate" hreflang="x-default" href="${cleanUrl(LANGS[0], page.id)}">`].join('\n');
     const html = `<!doctype html>

@@ -5,6 +5,7 @@
     <p class="say">{{r.say}}</p>
     <div class="actions">
       <a class="button" href="#creators">{{r.cre_h}}</a>
+      <a class="button" href="#guides">{{r.guide_h}}</a>
       <a class="button" href="#tools">{{r.tool_h}}</a>
     </div>
   </div>
@@ -17,6 +18,16 @@
       <h2>{{r.cre_h}}</h2>
       <p class="lede text">{{r.cre_lede}}</p>
 {creators}
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <h2>{{r.guide_h}}</h2>
+      <p class="lede text">{{r.guide_lede}}</p>
+      <p class="text">{{r.guide_safe}}</p>
+{guides}
+      <p class="text after-rows">{{r.guide_more}}</p>
     </div>
   </section>
 
