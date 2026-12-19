@@ -136,6 +136,8 @@ section[id] { scroll-margin-top: calc(-1 * clamp(1.5rem, 5vw, 4rem)); }   /* a j
 .nav { position: fixed; inset: 0 0 auto 0; z-index: 10; view-transition-name: site-nav; min-height: var(--nav-h); background: rgba(8, 10, 19, .86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .nav .wrap { align-items: center; padding-block: .7rem; min-height: var(--nav-h); }
 .nav .menus { align-items: center; }
+.hero .wrap { padding-top: calc(var(--nav-h) + 2rem); }   /* in a short window the title must not slide under the bar */
+@media (max-width: 44rem) { .hero .wrap { padding-top: calc(var(--nav-h) + 3rem); } }
 .brand { display: inline-flex; align-items: center; gap: .6rem; }
 .brand img { width: 1.75rem; height: 1.75rem; }
 /* Where the browser can follow the scroll, the bar starts clear over the photograph and darkens as the page moves */

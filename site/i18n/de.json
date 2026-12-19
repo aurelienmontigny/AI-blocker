@@ -14,7 +14,7 @@
   "f.legal": "Impressum",
   "f.code": "Code auf GitHub",
   "f.kofi": "auf Ko-fi unterstützen",
-  "f.claim": "Diese Website verwendet keine Cookies, keine Skripte und keine Tracker und lädt nichts von anderen Websites.",
+  "f.claim": "Diese Website verwendet keine Cookies, keine Skripte und keine Tracker, lädt nichts von anderen Websites und <a href='{root}robots.txt'>bittet KI-Crawler, draußen zu bleiben</a>.",
 
   "a.pit": "Eine Tankstelle in der Dämmerung, das Dach von gelbem Neonlicht gesäumt, unter violettem Himmel.",
   "a.amph": "Zwei Überwachungskameras an einer gefliesten Wand, mit Taubenabwehr-Spikes besetzt, von oben beleuchtet.",
@@ -91,6 +91,7 @@
   "b.fmt_domains": "nur Domains",
   "b.ub_h": "In uBlock Origin",
   "b.ub_p": "Öffne das Dashboard, gehe zu Filterlisten, dann ganz unten zu Importieren, und füge die Adresse einer uBlock-Liste ein.",
+  "b.ub_one": "Schneller: Auf der <a href='{repo}#subscribe-to-the-lists'>GitHub-Seite des Projekts</a> gibt es für jede Liste einen „Subscribe“-Link. uBlock Origin reagiert auf solche Links nur auf wenigen Websites, GitHub gehört dazu.",
   "b.net_h": "Für ein ganzes Netzwerk",
   "b.net_p": "Pi-hole, AdGuard Home und die meisten filternden DNS-Dienste akzeptieren die hosts-Version oder die reine Domainliste.",
   "b.cfg_h": "Einstellungen, die es schon gibt",

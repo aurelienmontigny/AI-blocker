@@ -42,6 +42,15 @@ You can also help without spending anything:
 - [reporting](https://github.com/aurelienmontigny/web-for-humans/issues) an AI feature that is not blocked, or a rule that broke;
 - telling people who would want this.
 
+## Subscribe to the lists
+
+The same lists the extension uses are published for other blockers. With uBlock Origin installed, each link below adds a list in one click: a tab opens with the list, and a Subscribe button at the top right confirms it.
+
+- [Subscribe to "AI tool websites"](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fwww.webforhumans.org%2Flists%2Fai-tools.ublock.txt&title=Web%20for%20Humans%20-%20AI%20tool%20websites)
+- [Subscribe to "AI services called by pages"](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fwww.webforhumans.org%2Flists%2Fai-services.ublock.txt&title=Web%20for%20Humans%20-%20AI%20services%20called%20by%20pages)
+
+uBlock Origin only acts on such links on a few sites, GitHub among them, which is why they live here. The addresses to paste by hand, and the hosts and plain domain versions, are on [webforhumans.org/block](https://www.webforhumans.org/block#sites).
+
 ## Privacy
 
 Web for Humans collects nothing and makes no network requests of its own. Details in [PRIVACY.md](PRIVACY.md).
@@ -89,6 +98,8 @@ To add a language, copy `site/i18n/en.json`, translate it, and add its code to `
 
 Accounts live in `data/accounts.json`. An account is only published once a human has opened the profile and set its `checked` date.
 
+The site's `robots.txt` asks AI crawlers to stay out. Their names come from the community list [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt), kept in `data/ai-crawlers.json`; `npm run crawlers` refreshes it. The names under `allow` in that file are never blocked.
+
 ## Project layout
 
 ```
@@ -107,6 +118,7 @@ scripts/build.mjs          builds both targets, generates the network rulesets
 scripts/test-chrome.py     end-to-end check of the Chrome build, run before a release
 scripts/build-site.mjs     builds the site in docs/ from site/ and data/
 scripts/check-site.py      checks the links and the rules of the built site
+scripts/update-crawlers.mjs refreshes the list of AI crawlers the site's robots.txt turns away
 store/                     store images and the publishing guide (PUBLISHING.md)
 ```
 

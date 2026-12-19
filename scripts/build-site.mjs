@@ -29,6 +29,7 @@ const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k]
 
 const domains = readJson('src/rules/domains.json');
 const { platforms, accounts } = readJson('data/accounts.json');
+const crawlers = readJson('data/ai-crawlers.json');
 const en = readJson('site/i18n/en.json');
 
 // --- public lists (the same for every language) -----------------------------------------------
@@ -55,12 +56,15 @@ for (const set of sets) {
 // Links to the photography site send this site's address as referrer, and nothing else, so its owner can see where visitors come from.
 const out = (html) => html.replace(/<a href=(['"])(https:\/\/aurelienvpm\.com[^'"]*)\1>/g, '<a href="$2" referrerpolicy="origin">');
 const css = `style.css?v=${stamp('docs/style.css')}`; // the stylesheet is cached for a long time, so its address changes with its content
-const icon = `icon.png?v=${stamp('docs/icon.png')}`;
+const icon = `icon.svg?v=${stamp('docs/icon.svg')}`; // the mark, drawn once: sharp at any size
+const iconPng = `icon.png?v=${stamp('docs/icon.png')}`; // for browsers that want a bitmap
+const iconTouch = `icon-touch.png?v=${stamp('docs/icon-touch.png')}`; // phone home screens: square, they round it themselves
 // What every page shares in its <head>. base is the path back to the site root.
 const head = (base) => `<meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#080a13">
-<link rel="icon" href="${base}${icon}">
-<link rel="apple-touch-icon" href="${base}${icon}">
+<link rel="icon" href="${base}${iconPng}" sizes="128x128" type="image/png">
+<link rel="icon" href="${base}${icon}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${base}${iconTouch}">
 <link rel="preload" href="${base}fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${base}fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${base}fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -205,8 +209,28 @@ ${LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${clea
   </url>`)).join('\n')}
 </urlset>
 `);
-writeFileSync(join(root, 'docs/robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// robots.txt: search engines are welcome, AI crawlers are asked to stay out. A request, not a lock: a crawler may ignore it.
+const blocked = crawlers.agents.filter((a) => !crawlers.allow.includes(a));
+writeFileSync(join(root, 'docs/robots.txt'), `# Web for Humans asks AI crawlers to stay out.
+# Search engines are welcome. These pages are not offered for training AI models or for writing AI answers.
+#
+# The signals below follow the Content Signals convention (contentsignals.org):
+#   search    listing pages in search results
+#   ai-input  feeding pages to an AI model so that it can answer a question
+#   ai-train  training or fine-tuning AI models
 
-console.log(`site: ${LANGS.length} languages x ${PAGES.length} pages, ${shown.length} accounts published${draft ? ' (DRAFT, includes unchecked)' : ''}, ${sets.map((s) => `${s.list.length} ${s.id}`).join(', ')}`);
+User-agent: *
+Content-Signal: search=yes, ai-input=no, ai-train=no
+Allow: /
+
+# Known AI crawlers and agents, from the community list at ${crawlers.source}
+# (${crawlers.licence} licence), as of ${crawlers.updated}. Left out on purpose: ${crawlers.allow.join(', ')}.
+${blocked.map((a) => `User-agent: ${a}`).join('\n')}
+Disallow: /
+
+Sitemap: ${SITE}/sitemap.xml
+`);
+
+console.log(`site: ${LANGS.length} languages x ${PAGES.length} pages, ${shown.length} accounts published${draft ? ' (DRAFT, includes unchecked)' : ''}, ${sets.map((s) => `${s.list.length} ${s.id}`).join(', ')}, ${blocked.length} AI crawlers asked to stay out`);
 if (missing.length) console.log(`warning: ${missing.length} missing translations (English used instead):\n  ${[...new Set(missing)].join('\n  ')}`);
 if (unchecked.length) console.log(`note: ${unchecked.length} accounts are waiting for a human check (set "checked" to a date in data/accounts.json)`);

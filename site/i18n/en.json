@@ -14,7 +14,7 @@
   "f.legal": "legal notice",
   "f.code": "code on GitHub",
   "f.kofi": "support on Ko-fi",
-  "f.claim": "This site uses no cookies, no scripts and no trackers, and loads nothing from other sites.",
+  "f.claim": "This site uses no cookies, no scripts and no trackers, loads nothing from other sites, and <a href='{root}robots.txt'>asks AI crawlers to stay out</a>.",
 
   "a.pit": "A petrol station at dusk, its canopy edged in yellow neon under a violet sky.",
   "a.amph": "Two surveillance cameras on a tiled wall, bristling with anti-bird spikes, lit from above.",
@@ -91,6 +91,7 @@
   "b.fmt_domains": "plain domains",
   "b.ub_h": "In uBlock Origin",
   "b.ub_p": "Open its dashboard, go to Filter lists, then Import at the bottom, and paste the address of a uBlock list.",
+  "b.ub_one": "Faster: the <a href='{repo}#subscribe-to-the-lists'>project's GitHub page</a> has a Subscribe link for each list. uBlock Origin only acts on such links on a few sites, and GitHub is one of them.",
   "b.net_h": "On a whole network",
   "b.net_p": "Pi-hole, AdGuard Home and most filtering DNS services accept the hosts or plain domain versions.",
   "b.cfg_h": "Settings that already exist",
