@@ -99,6 +99,8 @@ src/
   rules/domains.json       curated domain lists
   rules/cosmetic.json      curated element hiding rules
 scripts/build.mjs          builds both targets, generates the network rulesets
+scripts/test-chrome.py     end-to-end check of the Chrome build, run before a release
+store/                     store images and the publishing guide (PUBLISHING.md)
 ```
 
 ## License
